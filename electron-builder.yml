@@ -1,0 +1,25 @@
+appId: app.deutschweg
+productName: Deutschweg
+copyright: MIT licence
+directories: { output: dist, buildResources: desktop }
+files:
+  - desktop/main.cjs
+  - desktop/icon.png
+  - app/index.html
+  - app/app.js
+  - app/app.css
+  - app/icon.svg
+  - app/data/**
+  - app/fonts/**
+  - app/audio/**
+  - "!node_modules/**"
+extraMetadata: { main: desktop/main.cjs, type: commonjs }
+asar: true
+electronLanguages: [en-US, de]
+win:
+  icon: desktop/icon.ico
+  target:
+    - { target: nsis, arch: [x64] }
+    - { target: portable, arch: [x64] }
+nsis: { oneClick: false, perMachine: false, allowToChangeInstallationDirectory: true, artifactName: "Deutschweg-Setup-${version}.exe", deleteAppDataOnUninstall: false }
+portable: { artifactName: "Deutschweg-Portable-${version}.exe" }

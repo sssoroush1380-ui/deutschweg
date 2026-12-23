@@ -1,0 +1,2147 @@
+[
+{
+"i": "anfangen",
+"en": "to begin",
+"p": [
+"fange an",
+"fängst an",
+"fängt an",
+"fangen an",
+"fangt an",
+"fangen an"
+],
+"past": "fing an",
+"aux": "hat",
+"part": "angefangen"
+},
+{
+"i": "ankommen",
+"en": "to arrive",
+"p": [
+"komme an",
+"kommst an",
+"kommt an",
+"kommen an",
+"kommt an",
+"kommen an"
+],
+"past": "kam an",
+"aux": "ist",
+"part": "angekommen"
+},
+{
+"i": "anrufen",
+"en": "to phone",
+"p": [
+"rufe an",
+"rufst an",
+"ruft an",
+"rufen an",
+"ruft an",
+"rufen an"
+],
+"past": "rief an",
+"aux": "hat",
+"part": "angerufen"
+},
+{
+"i": "aufstehen",
+"en": "to get up",
+"p": [
+"stehe auf",
+"stehst auf",
+"steht auf",
+"stehen auf",
+"steht auf",
+"stehen auf"
+],
+"past": "stand auf",
+"aux": "ist",
+"part": "aufgestanden"
+},
+{
+"i": "backen",
+"en": "to bake",
+"p": [
+"backe",
+"backst",
+"backt",
+"backen",
+"backt",
+"backen"
+],
+"past": "backte",
+"aux": "hat",
+"part": "gebacken"
+},
+{
+"i": "beginnen",
+"en": "to begin",
+"p": [
+"beginne",
+"beginnst",
+"beginnt",
+"beginnen",
+"beginnt",
+"beginnen"
+],
+"past": "begann",
+"aux": "hat",
+"part": "begonnen"
+},
+{
+"i": "bekommen",
+"en": "to get, to receive",
+"p": [
+"bekomme",
+"bekommst",
+"bekommt",
+"bekommen",
+"bekommt",
+"bekommen"
+],
+"past": "bekam",
+"aux": "hat",
+"part": "bekommen"
+},
+{
+"i": "bieten",
+"en": "to offer",
+"p": [
+"biete",
+"bietest",
+"bietet",
+"bieten",
+"bietet",
+"bieten"
+],
+"past": "bot",
+"aux": "hat",
+"part": "geboten"
+},
+{
+"i": "bitten",
+"en": "to ask, to request",
+"p": [
+"bitte",
+"bittest",
+"bittet",
+"bitten",
+"bittet",
+"bitten"
+],
+"past": "bat",
+"aux": "hat",
+"part": "gebeten"
+},
+{
+"i": "bleiben",
+"en": "to stay, to remain",
+"p": [
+"bleibe",
+"bleibst",
+"bleibt",
+"bleiben",
+"bleibt",
+"bleiben"
+],
+"past": "blieb",
+"aux": "ist",
+"part": "geblieben"
+},
+{
+"i": "braten",
+"en": "to fry, to roast",
+"p": [
+"brate",
+"brätst",
+"brät",
+"braten",
+"bratet",
+"braten"
+],
+"past": "briet",
+"aux": "hat",
+"part": "gebraten"
+},
+{
+"i": "bringen",
+"en": "to bring",
+"p": [
+"bringe",
+"bringst",
+"bringt",
+"bringen",
+"bringt",
+"bringen"
+],
+"past": "brachte",
+"aux": "hat",
+"part": "gebracht"
+},
+{
+"i": "denken",
+"en": "to think",
+"p": [
+"denke",
+"denkst",
+"denkt",
+"denken",
+"denkt",
+"denken"
+],
+"past": "dachte",
+"aux": "hat",
+"part": "gedacht"
+},
+{
+"i": "dürfen",
+"en": "may, to be allowed to",
+"p": [
+"darf",
+"darfst",
+"darf",
+"dürfen",
+"dürft",
+"dürfen"
+],
+"past": "durfte",
+"aux": "hat",
+"part": "gedurft"
+},
+{
+"i": "einladen",
+"en": "to invite",
+"p": [
+"lade ein",
+"lädst ein",
+"lädt ein",
+"laden ein",
+"ladet ein",
+"laden ein"
+],
+"past": "lud ein",
+"aux": "hat",
+"part": "eingeladen"
+},
+{
+"i": "empfehlen",
+"en": "to recommend",
+"p": [
+"empfehle",
+"empfiehlst",
+"empfiehlt",
+"empfehlen",
+"empfehlt",
+"empfehlen"
+],
+"past": "empfahl",
+"aux": "hat",
+"part": "empfohlen"
+},
+{
+"i": "entscheiden",
+"en": "to decide",
+"p": [
+"entscheide",
+"entscheidest",
+"entscheidet",
+"entscheiden",
+"entscheidet",
+"entscheiden"
+],
+"past": "entschied",
+"aux": "hat",
+"part": "entschieden"
+},
+{
+"i": "essen",
+"en": "to eat",
+"p": [
+"esse",
+"isst",
+"isst",
+"essen",
+"esst",
+"essen"
+],
+"past": "aß",
+"aux": "hat",
+"part": "gegessen"
+},
+{
+"i": "fahren",
+"en": "to go (by vehicle), to drive",
+"p": [
+"fahre",
+"fährst",
+"fährt",
+"fahren",
+"fahrt",
+"fahren"
+],
+"past": "fuhr",
+"aux": "ist",
+"part": "gefahren"
+},
+{
+"i": "fallen",
+"en": "to fall",
+"p": [
+"falle",
+"fällst",
+"fällt",
+"fallen",
+"fallt",
+"fallen"
+],
+"past": "fiel",
+"aux": "ist",
+"part": "gefallen"
+},
+{
+"i": "finden",
+"en": "to find",
+"p": [
+"finde",
+"findest",
+"findet",
+"finden",
+"findet",
+"finden"
+],
+"past": "fand",
+"aux": "hat",
+"part": "gefunden"
+},
+{
+"i": "fliegen",
+"en": "to fly",
+"p": [
+"fliege",
+"fliegst",
+"fliegt",
+"fliegen",
+"fliegt",
+"fliegen"
+],
+"past": "flog",
+"aux": "ist",
+"part": "geflogen"
+},
+{
+"i": "geben",
+"en": "to give",
+"p": [
+"gebe",
+"gibst",
+"gibt",
+"geben",
+"gebt",
+"geben"
+],
+"past": "gab",
+"aux": "hat",
+"part": "gegeben"
+},
+{
+"i": "gefallen",
+"en": "to please, to like",
+"p": [
+"gefalle",
+"gefällst",
+"gefällt",
+"gefallen",
+"gefallt",
+"gefallen"
+],
+"past": "gefiel",
+"aux": "hat",
+"part": "gefallen"
+},
+{
+"i": "gehen",
+"en": "to go, to walk",
+"p": [
+"gehe",
+"gehst",
+"geht",
+"gehen",
+"geht",
+"gehen"
+],
+"past": "ging",
+"aux": "ist",
+"part": "gegangen"
+},
+{
+"i": "genießen",
+"en": "to enjoy",
+"p": [
+"genieße",
+"genießt",
+"genießt",
+"genießen",
+"genießt",
+"genießen"
+],
+"past": "genoss",
+"aux": "hat",
+"part": "genossen"
+},
+{
+"i": "gewinnen",
+"en": "to win",
+"p": [
+"gewinne",
+"gewinnst",
+"gewinnt",
+"gewinnen",
+"gewinnt",
+"gewinnen"
+],
+"past": "gewann",
+"aux": "hat",
+"part": "gewonnen"
+},
+{
+"i": "haben",
+"en": "to have",
+"p": [
+"habe",
+"hast",
+"hat",
+"haben",
+"habt",
+"haben"
+],
+"past": "hatte",
+"aux": "hat",
+"part": "gehabt"
+},
+{
+"i": "halten",
+"en": "to stop; to hold",
+"p": [
+"halte",
+"hältst",
+"hält",
+"halten",
+"haltet",
+"halten"
+],
+"past": "hielt",
+"aux": "hat",
+"part": "gehalten"
+},
+{
+"i": "hängen",
+"en": "to hang",
+"p": [
+"hänge",
+"hängst",
+"hängt",
+"hängen",
+"hängt",
+"hängen"
+],
+"past": "hing",
+"aux": "hat",
+"part": "gehangen"
+},
+{
+"i": "heißen",
+"en": "to be called",
+"p": [
+"heiße",
+"heißt",
+"heißt",
+"heißen",
+"heißt",
+"heißen"
+],
+"past": "hieß",
+"aux": "hat",
+"part": "geheißen"
+},
+{
+"i": "helfen",
+"en": "to help",
+"p": [
+"helfe",
+"hilfst",
+"hilft",
+"helfen",
+"helft",
+"helfen"
+],
+"past": "half",
+"aux": "hat",
+"part": "geholfen"
+},
+{
+"i": "kennen",
+"en": "to know (be familiar with)",
+"p": [
+"kenne",
+"kennst",
+"kennt",
+"kennen",
+"kennt",
+"kennen"
+],
+"past": "kannte",
+"aux": "hat",
+"part": "gekannt"
+},
+{
+"i": "kommen",
+"en": "to come",
+"p": [
+"komme",
+"kommst",
+"kommt",
+"kommen",
+"kommt",
+"kommen"
+],
+"past": "kam",
+"aux": "ist",
+"part": "gekommen"
+},
+{
+"i": "können",
+"en": "can, to be able to",
+"p": [
+"kann",
+"kannst",
+"kann",
+"können",
+"könnt",
+"können"
+],
+"past": "konnte",
+"aux": "hat",
+"part": "gekonnt"
+},
+{
+"i": "lassen",
+"en": "to let, to leave; to have done",
+"p": [
+"lasse",
+"lässt",
+"lässt",
+"lassen",
+"lasst",
+"lassen"
+],
+"past": "ließ",
+"aux": "hat",
+"part": "gelassen"
+},
+{
+"i": "laufen",
+"en": "to run, to walk",
+"p": [
+"laufe",
+"läufst",
+"läuft",
+"laufen",
+"lauft",
+"laufen"
+],
+"past": "lief",
+"aux": "ist",
+"part": "gelaufen"
+},
+{
+"i": "leihen",
+"en": "to lend, to borrow",
+"p": [
+"leihe",
+"leihst",
+"leiht",
+"leihen",
+"leiht",
+"leihen"
+],
+"past": "lieh",
+"aux": "hat",
+"part": "geliehen"
+},
+{
+"i": "lesen",
+"en": "to read",
+"p": [
+"lese",
+"liest",
+"liest",
+"lesen",
+"lest",
+"lesen"
+],
+"past": "las",
+"aux": "hat",
+"part": "gelesen"
+},
+{
+"i": "liegen",
+"en": "to lie, to be located",
+"p": [
+"liege",
+"liegst",
+"liegt",
+"liegen",
+"liegt",
+"liegen"
+],
+"past": "lag",
+"aux": "hat",
+"part": "gelegen"
+},
+{
+"i": "lügen",
+"en": "to lie (tell lies)",
+"p": [
+"lüge",
+"lügst",
+"lügt",
+"lügen",
+"lügt",
+"lügen"
+],
+"past": "log",
+"aux": "hat",
+"part": "gelogen"
+},
+{
+"i": "mögen",
+"en": "to like",
+"p": [
+"mag",
+"magst",
+"mag",
+"mögen",
+"mögt",
+"mögen"
+],
+"past": "mochte",
+"aux": "hat",
+"part": "gemocht"
+},
+{
+"i": "müssen",
+"en": "must, to have to",
+"p": [
+"muss",
+"musst",
+"muss",
+"müssen",
+"müsst",
+"müssen"
+],
+"past": "musste",
+"aux": "hat",
+"part": "gemusst"
+},
+{
+"i": "nehmen",
+"en": "to take",
+"p": [
+"nehme",
+"nimmst",
+"nimmt",
+"nehmen",
+"nehmt",
+"nehmen"
+],
+"past": "nahm",
+"aux": "hat",
+"part": "genommen"
+},
+{
+"i": "nennen",
+"en": "to name, to call",
+"p": [
+"nenne",
+"nennst",
+"nennt",
+"nennen",
+"nennt",
+"nennen"
+],
+"past": "nannte",
+"aux": "hat",
+"part": "genannt"
+},
+{
+"i": "rennen",
+"en": "to run (fast)",
+"p": [
+"renne",
+"rennst",
+"rennt",
+"rennen",
+"rennt",
+"rennen"
+],
+"past": "rannte",
+"aux": "ist",
+"part": "gerannt"
+},
+{
+"i": "riechen",
+"en": "to smell",
+"p": [
+"rieche",
+"riechst",
+"riecht",
+"riechen",
+"riecht",
+"riechen"
+],
+"past": "roch",
+"aux": "hat",
+"part": "gerochen"
+},
+{
+"i": "rufen",
+"en": "to call, to shout",
+"p": [
+"rufe",
+"rufst",
+"ruft",
+"rufen",
+"ruft",
+"rufen"
+],
+"past": "rief",
+"aux": "hat",
+"part": "gerufen"
+},
+{
+"i": "scheinen",
+"en": "to shine; to seem",
+"p": [
+"scheine",
+"scheinst",
+"scheint",
+"scheinen",
+"scheint",
+"scheinen"
+],
+"past": "schien",
+"aux": "hat",
+"part": "geschienen"
+},
+{
+"i": "schlafen",
+"en": "to sleep",
+"p": [
+"schlafe",
+"schläfst",
+"schläft",
+"schlafen",
+"schlaft",
+"schlafen"
+],
+"past": "schlief",
+"aux": "hat",
+"part": "geschlafen"
+},
+{
+"i": "schließen",
+"en": "to close",
+"p": [
+"schließe",
+"schließt",
+"schließt",
+"schließen",
+"schließt",
+"schließen"
+],
+"past": "schloss",
+"aux": "hat",
+"part": "geschlossen"
+},
+{
+"i": "schneiden",
+"en": "to cut",
+"p": [
+"schneide",
+"schneidest",
+"schneidet",
+"schneiden",
+"schneidet",
+"schneiden"
+],
+"past": "schnitt",
+"aux": "hat",
+"part": "geschnitten"
+},
+{
+"i": "schreiben",
+"en": "to write",
+"p": [
+"schreibe",
+"schreibst",
+"schreibt",
+"schreiben",
+"schreibt",
+"schreiben"
+],
+"past": "schrieb",
+"aux": "hat",
+"part": "geschrieben"
+},
+{
+"i": "schwimmen",
+"en": "to swim",
+"p": [
+"schwimme",
+"schwimmst",
+"schwimmt",
+"schwimmen",
+"schwimmt",
+"schwimmen"
+],
+"past": "schwamm",
+"aux": "ist",
+"part": "geschwommen"
+},
+{
+"i": "sehen",
+"en": "to see",
+"p": [
+"sehe",
+"siehst",
+"sieht",
+"sehen",
+"seht",
+"sehen"
+],
+"past": "sah",
+"aux": "hat",
+"part": "gesehen"
+},
+{
+"i": "sein",
+"en": "to be",
+"p": [
+"bin",
+"bist",
+"ist",
+"sind",
+"seid",
+"sind"
+],
+"past": "war",
+"aux": "ist",
+"part": "gewesen"
+},
+{
+"i": "singen",
+"en": "to sing",
+"p": [
+"singe",
+"singst",
+"singt",
+"singen",
+"singt",
+"singen"
+],
+"past": "sang",
+"aux": "hat",
+"part": "gesungen"
+},
+{
+"i": "sitzen",
+"en": "to sit",
+"p": [
+"sitze",
+"sitzt",
+"sitzt",
+"sitzen",
+"sitzt",
+"sitzen"
+],
+"past": "saß",
+"aux": "hat",
+"part": "gesessen"
+},
+{
+"i": "sprechen",
+"en": "to speak",
+"p": [
+"spreche",
+"sprichst",
+"spricht",
+"sprechen",
+"sprecht",
+"sprechen"
+],
+"past": "sprach",
+"aux": "hat",
+"part": "gesprochen"
+},
+{
+"i": "springen",
+"en": "to jump",
+"p": [
+"springe",
+"springst",
+"springt",
+"springen",
+"springt",
+"springen"
+],
+"past": "sprang",
+"aux": "ist",
+"part": "gesprungen"
+},
+{
+"i": "stehen",
+"en": "to stand",
+"p": [
+"stehe",
+"stehst",
+"steht",
+"stehen",
+"steht",
+"stehen"
+],
+"past": "stand",
+"aux": "hat",
+"part": "gestanden"
+},
+{
+"i": "steigen",
+"en": "to climb, to rise",
+"p": [
+"steige",
+"steigst",
+"steigt",
+"steigen",
+"steigt",
+"steigen"
+],
+"past": "stieg",
+"aux": "ist",
+"part": "gestiegen"
+},
+{
+"i": "sterben",
+"en": "to die",
+"p": [
+"sterbe",
+"stirbst",
+"stirbt",
+"sterben",
+"sterbt",
+"sterben"
+],
+"past": "starb",
+"aux": "ist",
+"part": "gestorben"
+},
+{
+"i": "tragen",
+"en": "to carry, to wear",
+"p": [
+"trage",
+"trägst",
+"trägt",
+"tragen",
+"tragt",
+"tragen"
+],
+"past": "trug",
+"aux": "hat",
+"part": "getragen"
+},
+{
+"i": "treffen",
+"en": "to meet",
+"p": [
+"treffe",
+"triffst",
+"trifft",
+"treffen",
+"trefft",
+"treffen"
+],
+"past": "traf",
+"aux": "hat",
+"part": "getroffen"
+},
+{
+"i": "trinken",
+"en": "to drink",
+"p": [
+"trinke",
+"trinkst",
+"trinkt",
+"trinken",
+"trinkt",
+"trinken"
+],
+"past": "trank",
+"aux": "hat",
+"part": "getrunken"
+},
+{
+"i": "tun",
+"en": "to do",
+"p": [
+"tue",
+"tust",
+"tut",
+"tun",
+"tut",
+"tun"
+],
+"past": "tat",
+"aux": "hat",
+"part": "getan"
+},
+{
+"i": "umziehen",
+"en": "to move house",
+"p": [
+"ziehe um",
+"ziehst um",
+"zieht um",
+"ziehen um",
+"zieht um",
+"ziehen um"
+],
+"past": "zog um",
+"aux": "ist",
+"part": "umgezogen"
+},
+{
+"i": "verbieten",
+"en": "to forbid",
+"p": [
+"verbiete",
+"verbietest",
+"verbietet",
+"verbieten",
+"verbietet",
+"verbieten"
+],
+"past": "verbot",
+"aux": "hat",
+"part": "verboten"
+},
+{
+"i": "vergessen",
+"en": "to forget",
+"p": [
+"vergesse",
+"vergisst",
+"vergisst",
+"vergessen",
+"vergesst",
+"vergessen"
+],
+"past": "vergaß",
+"aux": "hat",
+"part": "vergessen"
+},
+{
+"i": "vergleichen",
+"en": "to compare",
+"p": [
+"vergleiche",
+"vergleichst",
+"vergleicht",
+"vergleichen",
+"vergleicht",
+"vergleichen"
+],
+"past": "verglich",
+"aux": "hat",
+"part": "verglichen"
+},
+{
+"i": "verlieren",
+"en": "to lose",
+"p": [
+"verliere",
+"verlierst",
+"verliert",
+"verlieren",
+"verliert",
+"verlieren"
+],
+"past": "verlor",
+"aux": "hat",
+"part": "verloren"
+},
+{
+"i": "verstehen",
+"en": "to understand",
+"p": [
+"verstehe",
+"verstehst",
+"versteht",
+"verstehen",
+"versteht",
+"verstehen"
+],
+"past": "verstand",
+"aux": "hat",
+"part": "verstanden"
+},
+{
+"i": "wachsen",
+"en": "to grow",
+"p": [
+"wachse",
+"wächst",
+"wächst",
+"wachsen",
+"wachst",
+"wachsen"
+],
+"past": "wuchs",
+"aux": "ist",
+"part": "gewachsen"
+},
+{
+"i": "waschen",
+"en": "to wash",
+"p": [
+"wasche",
+"wäschst",
+"wäscht",
+"waschen",
+"wascht",
+"waschen"
+],
+"past": "wusch",
+"aux": "hat",
+"part": "gewaschen"
+},
+{
+"i": "werden",
+"en": "to become; will (future)",
+"p": [
+"werde",
+"wirst",
+"wird",
+"werden",
+"werdet",
+"werden"
+],
+"past": "wurde",
+"aux": "ist",
+"part": "geworden"
+},
+{
+"i": "werfen",
+"en": "to throw",
+"p": [
+"werfe",
+"wirfst",
+"wirft",
+"werfen",
+"werft",
+"werfen"
+],
+"past": "warf",
+"aux": "hat",
+"part": "geworfen"
+},
+{
+"i": "wissen",
+"en": "to know (a fact)",
+"p": [
+"weiß",
+"weißt",
+"weiß",
+"wissen",
+"wisst",
+"wissen"
+],
+"past": "wusste",
+"aux": "hat",
+"part": "gewusst"
+},
+{
+"i": "wollen",
+"en": "to want",
+"p": [
+"will",
+"willst",
+"will",
+"wollen",
+"wollt",
+"wollen"
+],
+"past": "wollte",
+"aux": "hat",
+"part": "gewollt"
+},
+{
+"i": "ziehen",
+"en": "to pull",
+"p": [
+"ziehe",
+"ziehst",
+"zieht",
+"ziehen",
+"zieht",
+"ziehen"
+],
+"past": "zog",
+"aux": "hat",
+"part": "gezogen"
+},
+{
+"i": "sollen",
+"en": "should, to be supposed to",
+"p": [
+"soll",
+"sollst",
+"soll",
+"sollen",
+"sollt",
+"sollen"
+],
+"past": "sollte",
+"aux": "hat",
+"part": "gesollt"
+},
+{
+"i": "machen",
+"en": "to do, to make",
+"p": [
+"mache",
+"machst",
+"macht",
+"machen",
+"macht",
+"machen"
+],
+"past": "machte",
+"aux": "hat",
+"part": "gemacht"
+},
+{
+"i": "lernen",
+"en": "to learn, to study",
+"p": [
+"lerne",
+"lernst",
+"lernt",
+"lernen",
+"lernt",
+"lernen"
+],
+"past": "lernte",
+"aux": "hat",
+"part": "gelernt"
+},
+{
+"i": "wohnen",
+"en": "to live (reside)",
+"p": [
+"wohne",
+"wohnst",
+"wohnt",
+"wohnen",
+"wohnt",
+"wohnen"
+],
+"past": "wohnte",
+"aux": "hat",
+"part": "gewohnt"
+},
+{
+"i": "arbeiten",
+"en": "to work",
+"p": [
+"arbeite",
+"arbeitest",
+"arbeitet",
+"arbeiten",
+"arbeitet",
+"arbeiten"
+],
+"past": "arbeitete",
+"aux": "hat",
+"part": "gearbeitet"
+},
+{
+"i": "kaufen",
+"en": "to buy",
+"p": [
+"kaufe",
+"kaufst",
+"kauft",
+"kaufen",
+"kauft",
+"kaufen"
+],
+"past": "kaufte",
+"aux": "hat",
+"part": "gekauft"
+},
+{
+"i": "spielen",
+"en": "to play",
+"p": [
+"spiele",
+"spielst",
+"spielt",
+"spielen",
+"spielt",
+"spielen"
+],
+"past": "spielte",
+"aux": "hat",
+"part": "gespielt"
+},
+{
+"i": "kochen",
+"en": "to cook, to boil",
+"p": [
+"koche",
+"kochst",
+"kocht",
+"kochen",
+"kocht",
+"kochen"
+],
+"past": "kochte",
+"aux": "hat",
+"part": "gekocht"
+},
+{
+"i": "hören",
+"en": "to hear, to listen",
+"p": [
+"höre",
+"hörst",
+"hört",
+"hören",
+"hört",
+"hören"
+],
+"past": "hörte",
+"aux": "hat",
+"part": "gehört"
+},
+{
+"i": "fragen",
+"en": "to ask",
+"p": [
+"frage",
+"fragst",
+"fragt",
+"fragen",
+"fragt",
+"fragen"
+],
+"past": "fragte",
+"aux": "hat",
+"part": "gefragt"
+},
+{
+"i": "antworten",
+"en": "to answer",
+"p": [
+"antworte",
+"antwortest",
+"antwortet",
+"antworten",
+"antwortet",
+"antworten"
+],
+"past": "antwortete",
+"aux": "hat",
+"part": "geantwortet"
+},
+{
+"i": "sagen",
+"en": "to say",
+"p": [
+"sage",
+"sagst",
+"sagt",
+"sagen",
+"sagt",
+"sagen"
+],
+"past": "sagte",
+"aux": "hat",
+"part": "gesagt"
+},
+{
+"i": "brauchen",
+"en": "to need",
+"p": [
+"brauche",
+"brauchst",
+"braucht",
+"brauchen",
+"braucht",
+"brauchen"
+],
+"past": "brauchte",
+"aux": "hat",
+"part": "gebraucht"
+},
+{
+"i": "suchen",
+"en": "to look for",
+"p": [
+"suche",
+"suchst",
+"sucht",
+"suchen",
+"sucht",
+"suchen"
+],
+"past": "suchte",
+"aux": "hat",
+"part": "gesucht"
+},
+{
+"i": "kosten",
+"en": "to cost",
+"p": [
+"koste",
+"kostest",
+"kostet",
+"kosten",
+"kostet",
+"kosten"
+],
+"past": "kostete",
+"aux": "hat",
+"part": "gekostet"
+},
+{
+"i": "leben",
+"en": "to live",
+"p": [
+"lebe",
+"lebst",
+"lebt",
+"leben",
+"lebt",
+"leben"
+],
+"past": "lebte",
+"aux": "hat",
+"part": "gelebt"
+},
+{
+"i": "lieben",
+"en": "to love",
+"p": [
+"liebe",
+"liebst",
+"liebt",
+"lieben",
+"liebt",
+"lieben"
+],
+"past": "liebte",
+"aux": "hat",
+"part": "geliebt"
+},
+{
+"i": "warten",
+"en": "to wait",
+"p": [
+"warte",
+"wartest",
+"wartet",
+"warten",
+"wartet",
+"warten"
+],
+"past": "wartete",
+"aux": "hat",
+"part": "gewartet"
+},
+{
+"i": "öffnen",
+"en": "to open",
+"p": [
+"öffne",
+"öffnest",
+"öffnet",
+"öffnen",
+"öffnet",
+"öffnen"
+],
+"past": "öffnete",
+"aux": "hat",
+"part": "geöffnet"
+},
+{
+"i": "putzen",
+"en": "to clean",
+"p": [
+"putze",
+"putzt",
+"putzt",
+"putzen",
+"putzt",
+"putzen"
+],
+"past": "putzte",
+"aux": "hat",
+"part": "geputzt"
+},
+{
+"i": "duschen",
+"en": "to shower",
+"p": [
+"dusche",
+"duschst",
+"duscht",
+"duschen",
+"duscht",
+"duschen"
+],
+"past": "duschte",
+"aux": "hat",
+"part": "geduscht"
+},
+{
+"i": "frühstücken",
+"en": "to have breakfast",
+"p": [
+"frühstücke",
+"frühstückst",
+"frühstückt",
+"frühstücken",
+"frühstückt",
+"frühstücken"
+],
+"past": "frühstückte",
+"aux": "hat",
+"part": "gefrühstückt"
+},
+{
+"i": "einkaufen",
+"en": "to shop",
+"p": [
+"kaufe ein",
+"kaufst ein",
+"kauft ein",
+"kaufen ein",
+"kauft ein",
+"kaufen ein"
+],
+"past": "kaufte ein",
+"aux": "hat",
+"part": "eingekauft"
+},
+{
+"i": "aufräumen",
+"en": "to tidy up",
+"p": [
+"räume auf",
+"räumst auf",
+"räumt auf",
+"räumen auf",
+"räumt auf",
+"räumen auf"
+],
+"past": "räumte auf",
+"aux": "hat",
+"part": "aufgeräumt"
+},
+{
+"i": "aufwachen",
+"en": "to wake up",
+"p": [
+"wache auf",
+"wachst auf",
+"wacht auf",
+"wachen auf",
+"wacht auf",
+"wachen auf"
+],
+"past": "wachte auf",
+"aux": "ist",
+"part": "aufgewacht"
+},
+{
+"i": "bezahlen",
+"en": "to pay",
+"p": [
+"bezahle",
+"bezahlst",
+"bezahlt",
+"bezahlen",
+"bezahlt",
+"bezahlen"
+],
+"past": "bezahlte",
+"aux": "hat",
+"part": "bezahlt"
+},
+{
+"i": "besuchen",
+"en": "to visit",
+"p": [
+"besuche",
+"besuchst",
+"besucht",
+"besuchen",
+"besucht",
+"besuchen"
+],
+"past": "besuchte",
+"aux": "hat",
+"part": "besucht"
+},
+{
+"i": "reisen",
+"en": "to travel",
+"p": [
+"reise",
+"reist",
+"reist",
+"reisen",
+"reist",
+"reisen"
+],
+"past": "reiste",
+"aux": "ist",
+"part": "gereist"
+},
+{
+"i": "tanzen",
+"en": "to dance",
+"p": [
+"tanze",
+"tanzt",
+"tanzt",
+"tanzen",
+"tanzt",
+"tanzen"
+],
+"past": "tanzte",
+"aux": "hat",
+"part": "getanzt"
+},
+{
+"i": "lachen",
+"en": "to laugh",
+"p": [
+"lache",
+"lachst",
+"lacht",
+"lachen",
+"lacht",
+"lachen"
+],
+"past": "lachte",
+"aux": "hat",
+"part": "gelacht"
+},
+{
+"i": "weinen",
+"en": "to cry",
+"p": [
+"weine",
+"weinst",
+"weint",
+"weinen",
+"weint",
+"weinen"
+],
+"past": "weinte",
+"aux": "hat",
+"part": "geweint"
+},
+{
+"i": "glauben",
+"en": "to believe, to think",
+"p": [
+"glaube",
+"glaubst",
+"glaubt",
+"glauben",
+"glaubt",
+"glauben"
+],
+"past": "glaubte",
+"aux": "hat",
+"part": "geglaubt"
+},
+{
+"i": "hoffen",
+"en": "to hope",
+"p": [
+"hoffe",
+"hoffst",
+"hofft",
+"hoffen",
+"hofft",
+"hoffen"
+],
+"past": "hoffte",
+"aux": "hat",
+"part": "gehofft"
+},
+{
+"i": "zeigen",
+"en": "to show",
+"p": [
+"zeige",
+"zeigst",
+"zeigt",
+"zeigen",
+"zeigt",
+"zeigen"
+],
+"past": "zeigte",
+"aux": "hat",
+"part": "gezeigt"
+},
+{
+"i": "erklären",
+"en": "to explain",
+"p": [
+"erkläre",
+"erklärst",
+"erklärt",
+"erklären",
+"erklärt",
+"erklären"
+],
+"past": "erklärte",
+"aux": "hat",
+"part": "erklärt"
+},
+{
+"i": "üben",
+"en": "to practise",
+"p": [
+"übe",
+"übst",
+"übt",
+"üben",
+"übt",
+"üben"
+],
+"past": "übte",
+"aux": "hat",
+"part": "geübt"
+},
+{
+"i": "wiederholen",
+"en": "to repeat",
+"p": [
+"wiederhole",
+"wiederholst",
+"wiederholt",
+"wiederholen",
+"wiederholt",
+"wiederholen"
+],
+"past": "wiederholte",
+"aux": "hat",
+"part": "wiederholt"
+},
+{
+"i": "telefonieren",
+"en": "to talk on the phone",
+"p": [
+"telefoniere",
+"telefonierst",
+"telefoniert",
+"telefonieren",
+"telefoniert",
+"telefonieren"
+],
+"past": "telefonierte",
+"aux": "hat",
+"part": "telefoniert"
+},
+{
+"i": "studieren",
+"en": "to study (at university)",
+"p": [
+"studiere",
+"studierst",
+"studiert",
+"studieren",
+"studiert",
+"studieren"
+],
+"past": "studierte",
+"aux": "hat",
+"part": "studiert"
+},
+{
+"i": "reservieren",
+"en": "to reserve",
+"p": [
+"reserviere",
+"reservierst",
+"reserviert",
+"reservieren",
+"reserviert",
+"reservieren"
+],
+"past": "reservierte",
+"aux": "hat",
+"part": "reserviert"
+},
+{
+"i": "passieren",
+"en": "to happen",
+"p": [
+"passiere",
+"passierst",
+"passiert",
+"passieren",
+"passiert",
+"passieren"
+],
+"past": "passierte",
+"aux": "ist",
+"part": "passiert"
+},
+{
+"i": "bestellen",
+"en": "to order",
+"p": [
+"bestelle",
+"bestellst",
+"bestellt",
+"bestellen",
+"bestellt",
+"bestellen"
+],
+"past": "bestellte",
+"aux": "hat",
+"part": "bestellt"
+},
+{
+"i": "mieten",
+"en": "to rent",
+"p": [
+"miete",
+"mietest",
+"mietet",
+"mieten",
+"mietet",
+"mieten"
+],
+"past": "mietete",
+"aux": "hat",
+"part": "gemietet"
+},
+{
+"i": "abholen",
+"en": "to pick up",
+"p": [
+"hole ab",
+"holst ab",
+"holt ab",
+"holen ab",
+"holt ab",
+"holen ab"
+],
+"past": "holte ab",
+"aux": "hat",
+"part": "abgeholt"
+},
+{
+"i": "aufhören",
+"en": "to stop",
+"p": [
+"höre auf",
+"hörst auf",
+"hört auf",
+"hören auf",
+"hört auf",
+"hören auf"
+],
+"past": "hörte auf",
+"aux": "hat",
+"part": "aufgehört"
+},
+{
+"i": "schmecken",
+"en": "to taste",
+"p": [
+"schmecke",
+"schmeckst",
+"schmeckt",
+"schmecken",
+"schmeckt",
+"schmecken"
+],
+"past": "schmeckte",
+"aux": "hat",
+"part": "geschmeckt"
+},
+{
+"i": "danken",
+"en": "to thank",
+"p": [
+"danke",
+"dankst",
+"dankt",
+"danken",
+"dankt",
+"danken"
+],
+"past": "dankte",
+"aux": "hat",
+"part": "gedankt"
+},
+{
+"i": "gehören",
+"en": "to belong to",
+"p": [
+"gehöre",
+"gehörst",
+"gehört",
+"gehören",
+"gehört",
+"gehören"
+],
+"past": "gehörte",
+"aux": "hat",
+"part": "gehört"
+},
+{
+"i": "holen",
+"en": "to fetch, to get",
+"p": [
+"hole",
+"holst",
+"holt",
+"holen",
+"holt",
+"holen"
+],
+"past": "holte",
+"aux": "hat",
+"part": "geholt"
+},
+{
+"i": "legen",
+"en": "to lay, to put (flat)",
+"p": [
+"lege",
+"legst",
+"legt",
+"legen",
+"legt",
+"legen"
+],
+"past": "legte",
+"aux": "hat",
+"part": "gelegt"
+},
+{
+"i": "stellen",
+"en": "to put (upright)",
+"p": [
+"stelle",
+"stellst",
+"stellt",
+"stellen",
+"stellt",
+"stellen"
+],
+"past": "stellte",
+"aux": "hat",
+"part": "gestellt"
+},
+{
+"i": "setzen",
+"en": "to set, to seat",
+"p": [
+"setze",
+"setzt",
+"setzt",
+"setzen",
+"setzt",
+"setzen"
+],
+"past": "setzte",
+"aux": "hat",
+"part": "gesetzt"
+},
+{
+"i": "feiern",
+"en": "to celebrate",
+"p": [
+"feiere",
+"feierst",
+"feiert",
+"feiern",
+"feiert",
+"feiern"
+],
+"past": "feierte",
+"aux": "hat",
+"part": "gefeiert"
+},
+{
+"i": "schenken",
+"en": "to give (as a present)",
+"p": [
+"schenke",
+"schenkst",
+"schenkt",
+"schenken",
+"schenkt",
+"schenken"
+],
+"past": "schenkte",
+"aux": "hat",
+"part": "geschenkt"
+},
+{
+"i": "erzählen",
+"en": "to tell",
+"p": [
+"erzähle",
+"erzählst",
+"erzählt",
+"erzählen",
+"erzählt",
+"erzählen"
+],
+"past": "erzählte",
+"aux": "hat",
+"part": "erzählt"
+},
+{
+"i": "reden",
+"en": "to talk",
+"p": [
+"rede",
+"redest",
+"redet",
+"reden",
+"redet",
+"reden"
+],
+"past": "redete",
+"aux": "hat",
+"part": "geredet"
+},
+{
+"i": "verdienen",
+"en": "to earn; to deserve",
+"p": [
+"verdiene",
+"verdienst",
+"verdient",
+"verdienen",
+"verdient",
+"verdienen"
+],
+"past": "verdiente",
+"aux": "hat",
+"part": "verdient"
+},
+{
+"i": "verkaufen",
+"en": "to sell",
+"p": [
+"verkaufe",
+"verkaufst",
+"verkauft",
+"verkaufen",
+"verkauft",
+"verkaufen"
+],
+"past": "verkaufte",
+"aux": "hat",
+"part": "verkauft"
+},
+{
+"i": "wandern",
+"en": "to hike",
+"p": [
+"wandere",
+"wanderst",
+"wandert",
+"wandern",
+"wandert",
+"wandern"
+],
+"past": "wanderte",
+"aux": "ist",
+"part": "gewandert"
+},
+{
+"i": "klettern",
+"en": "to climb",
+"p": [
+"klettere",
+"kletterst",
+"klettert",
+"klettern",
+"klettert",
+"klettern"
+],
+"past": "kletterte",
+"aux": "ist",
+"part": "geklettert"
+},
+{
+"i": "landen",
+"en": "to land",
+"p": [
+"lande",
+"landest",
+"landet",
+"landen",
+"landet",
+"landen"
+],
+"past": "landete",
+"aux": "ist",
+"part": "gelandet"
+},
+{
+"i": "zumachen",
+"en": "to close",
+"p": [
+"mache zu",
+"machst zu",
+"macht zu",
+"machen zu",
+"macht zu",
+"machen zu"
+],
+"past": "machte zu",
+"aux": "hat",
+"part": "zugemacht"
+},
+{
+"i": "aufmachen",
+"en": "to open",
+"p": [
+"mache auf",
+"machst auf",
+"macht auf",
+"machen auf",
+"macht auf",
+"machen auf"
+],
+"past": "machte auf",
+"aux": "hat",
+"part": "aufgemacht"
+}
+]

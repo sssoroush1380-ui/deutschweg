@@ -1,0 +1,14 @@
+node_modules/
+dist/
+app/app.js
+app/app.css
+app/fonts/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.jks
+*.keystore
+*.apk
+__pycache__/
+release/

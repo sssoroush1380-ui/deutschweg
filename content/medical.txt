@@ -1,0 +1,46 @@
+# German | English | Persian, grouped by "## title | Persian title"
+## Greeting and complaint | سلام و شکایت اصلی
+Guten Tag, mein Name ist Doktor Karimi. Ich bin hier die Ärztin. | Hello, my name is Dr Karimi. I'm the doctor here. | روز بخیر، من دکتر کریمی هستم، پزشک اینجا.
+Was führt Sie zu uns? | What brings you to us? | چه مشکلی شما را به اینجا آورده؟
+Seit wann haben Sie die Beschwerden? | How long have you had the symptoms? | از کی این ناراحتی را دارید؟
+Hatten Sie das schon einmal? | Have you had this before? | قبلاً هم این را داشته‌اید؟
+Darf ich Ihnen ein paar Fragen stellen? | May I ask you a few questions? | اجازه هست چند سؤال بپرسم؟
+Wie alt sind Sie und wie viel wiegen Sie? | How old are you and how much do you weigh? | چند ساله هستید و وزنتان چقدر است؟
+## Pain | درد
+Wo genau tut es weh? | Where exactly does it hurt? | دقیقاً کجا درد می‌کند؟
+Wie stark sind die Schmerzen auf einer Skala von eins bis zehn? | How bad is the pain on a scale from one to ten? | شدت درد از یک تا ده چند است؟
+Sind die Schmerzen stechend, dumpf oder brennend? | Is the pain stabbing, dull or burning? | درد تیرکشنده است، مبهم یا سوزشی؟
+Strahlen die Schmerzen aus? | Does the pain radiate? | درد به جای دیگری تیر می‌کشد؟
+Wann haben die Schmerzen begonnen? | When did the pain begin? | درد کی شروع شد؟
+Was macht die Schmerzen besser oder schlimmer? | What makes the pain better or worse? | چه چیزی درد را بهتر یا بدتر می‌کند؟
+## General symptoms | علائم عمومی
+Haben Sie Fieber oder Schüttelfrost? | Do you have a fever or chills? | تب یا لرز دارید؟
+Ist Ihnen übel? Mussten Sie sich übergeben? | Do you feel sick? Have you vomited? | حالت تهوع دارید؟ استفراغ کرده‌اید؟
+Haben Sie Durchfall oder Verstopfung? | Do you have diarrhoea or constipation? | اسهال یا یبوست دارید؟
+Bekommen Sie schlecht Luft? | Do you have trouble breathing? | تنگی نفس دارید؟
+Haben Sie ungewollt abgenommen? | Have you lost weight without trying? | ناخواسته وزن کم کرده‌اید؟
+Wie ist Ihr Appetit? | How is your appetite? | اشتهایتان چطور است؟
+Schlafen Sie gut? | Do you sleep well? | خوب می‌خوابید؟
+## History | سابقه
+Haben Sie Vorerkrankungen? | Do you have any previous illnesses? | بیماری قبلی دارید؟
+Sind Sie schon einmal operiert worden? | Have you ever had an operation? | تا به حال عمل جراحی شده‌اید؟
+Nehmen Sie regelmäßig Medikamente? | Do you take medicine regularly? | به طور منظم دارو مصرف می‌کنید؟
+Haben Sie Allergien, zum Beispiel gegen Penicillin? | Do you have allergies, for example to penicillin? | آلرژی دارید، مثلاً به پنی‌سیلین؟
+Rauchen Sie? Trinken Sie Alkohol? | Do you smoke? Do you drink alcohol? | سیگار می‌کشید؟ الکل می‌نوشید؟
+Gibt es Krankheiten in der Familie? | Are there any illnesses in the family? | در خانواده بیماری خاصی هست؟
+Sind Sie schwanger? | Are you pregnant? | باردار هستید؟
+## Examination | معاینه
+Ich möchte Sie jetzt untersuchen. | I'd like to examine you now. | حالا می‌خواهم معاینه‌تان کنم.
+Machen Sie bitte den Oberkörper frei. | Please undress to the waist. | لطفاً بالاتنه را لخت کنید.
+Atmen Sie bitte tief ein und aus. | Breathe in and out deeply, please. | نفس عمیق بکشید و بیرون بدهید.
+Bitte legen Sie sich hin. | Please lie down. | لطفاً دراز بکشید.
+Sagen Sie bitte, wenn es wehtut. | Please tell me if it hurts. | اگر درد گرفت بگویید.
+Ich messe jetzt Ihren Blutdruck. | I'm going to take your blood pressure now. | الان فشار خونتان را می‌گیرم.
+Wir müssen Ihnen Blut abnehmen. | We need to take some blood. | باید از شما خون بگیریم.
+## Explaining and comforting | توضیح و دلداری
+Sie müssen keine Angst haben. | You don't need to be afraid. | لازم نیست بترسید.
+Ich erkläre Ihnen alles Schritt für Schritt. | I'll explain everything to you step by step. | همه‌چیز را قدم‌به‌قدم برایتان توضیح می‌دهم.
+Nehmen Sie die Tabletten dreimal täglich nach dem Essen. | Take the tablets three times a day after meals. | قرص‌ها را روزی سه بار بعد از غذا بخورید.
+Wenn es schlimmer wird, kommen Sie bitte sofort wieder. | If it gets worse, please come back immediately. | اگر بدتر شد، فوراً دوباره بیایید.
+Haben Sie noch Fragen? | Do you have any more questions? | سؤال دیگری دارید؟
+Gute Besserung! | Get well soon! | زود خوب شوید!

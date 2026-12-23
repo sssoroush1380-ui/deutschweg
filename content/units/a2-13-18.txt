@@ -1,0 +1,623 @@
+=== 13 | A2 | Arbeit und Beruf | Jobs, CV and the past | کار و شغل | 46
+goal: talk about your job and your career so far
+goal: use the perfect tense with haben and sein
+goal: use war, hatte and the modal verbs in the past
+--- gram perfekt2 | The perfect tense 2: with *sein* | ماضی نقلی با sein
+p: Most verbs use *haben*. **sein** is used for verbs of **movement from A to B** and **change of state**, plus the three verbs *sein, bleiben, passieren*.
+fa: با sein: حرکت از جایی به جای دیگر (gehen, fahren, fliegen)، تغییر حالت (aufwachen, sterben, werden) و سه فعل sein، bleiben و passieren. بقیه با haben.
+t: Group | Infinitive | Perfekt
+t: movement | gehen, fahren, fliegen, kommen, laufen | ich **bin** gegangen, gefahren, geflogen, gekommen, gelaufen
+t: movement, separable | ankommen, umziehen, einsteigen | ich **bin** angekommen, umgezogen, eingestiegen
+t: change of state | aufstehen, aufwachen, einschlafen, werden, wachsen, sterben | er **ist** aufgestanden, aufgewacht, eingeschlafen, geworden, gewachsen, gestorben
+t: special | sein, bleiben, passieren | ich **bin** gewesen, geblieben; es **ist** passiert
+ex: Ich bin 2023 nach Deutschland gekommen. | I came to Germany in 2023.
+ex: Wir sind mit dem Zug gefahren. | We went by train.
+ex: Was ist passiert? | What happened?
+ex: Heute bin ich spät aufgestanden. | I got up late today.
+warn: *Ich bin **im Park** gelaufen* and *Ich **habe** im Park gesessen*: sitting, standing and lying are not movement, so they take *haben*.
+? mc: Ich ___ nach Berlin gefahren. | *bin | habe | hat
+? mc: Er ___ Pizza gegessen. | *hat | ist | bin
+? mc: ___ ihr zu Hause geblieben? | *Seid | Habt | Sind >> bleiben → sein
+? mc: Wir ___ lange auf den Bus gewartet. | *haben | sind | seid
+? mc: Was ___ gestern passiert? | *ist | hat | war
+? gap: Wann bist du heute ___? (aufstehen) | aufgestanden
+? gap: Sie ist gestern in Köln ___. (ankommen) | angekommen
+? gap: Wir sind durch die Stadt ___. (gehen) | gegangen
+? gap: Das Kind ist sofort ___. (einschlafen) | eingeschlafen
+? gap: Er ist Arzt ___. (werden) | geworden
+? ord: Ich bin letztes Jahr nach Leipzig umgezogen. // Letztes Jahr bin ich nach Leipzig umgezogen. | I moved to Leipzig last year.
+? tr: We flew to Vienna. | Wir sind nach Wien geflogen.
+--- gram war | *war, hatte* and the modals in the past | گذشتهٔ sein، haben و وجهی‌ها
+p: For *sein, haben* and the modal verbs, Germans prefer the **Präteritum** (simple past), also when speaking: *Ich **war** krank* sounds more natural than *Ich bin krank gewesen*.
+fa: برای sein و haben و فعل‌های وجهی در گفتگو هم از Präteritum استفاده کنید: war، hatte، konnte، musste … در این فعل‌ها اوملاوت می‌افتد: können → konnte.
+t: | sein | haben | können | müssen | wollen
+t: ich, er / sie / es | war | hatte | konnte | musste | wollte
+t: du | warst | hattest | konntest | musstest | wolltest
+t: wir, sie / Sie | waren | hatten | konnten | mussten | wollten
+t: ihr | wart | hattet | konntet | musstet | wolltet
+p: Likewise: *dürfen → durfte, sollen → sollte, mögen → mochte*. And *möchten* in the past is **wollte**.
+ex: Ich war gestern krank. | I was ill yesterday.
+ex: Wir hatten keine Zeit. | We had no time.
+ex: Als Kind wollte ich Pilotin werden. | As a child I wanted to become a pilot.
+ex: Gestern musste ich lange arbeiten. | Yesterday I had to work late.
+ex: Er konnte nicht kommen. | He couldn't come.
+? gap: Wo ___ du gestern? (sein) | warst
+? gap: Ich ___ gestern keine Zeit. (haben) | hatte
+? gap: Wir ___ im Urlaub in Italien. (sein) | waren
+? gap: Er ___ am Samstag arbeiten. (müssen) | musste
+? gap: Mina ___ als Kind Ärztin werden. (wollen) | wollte
+? gap: Früher ___ ich nicht schwimmen. (können) | konnte
+? gap: ___ ihr viel Arbeit? (haben) | Hattet
+? mc: Als Kind ___ ich keine Cola trinken. (dürfen) | *durfte | dürfte | darf >> no umlaut in the past
+? tr: Yesterday I was at home. | Gestern war ich zu Hause. | Ich war gestern zu Hause.
+? tr: She couldn't come. | Sie konnte nicht kommen.
+? ord: Wir mussten zwei Stunden warten. | We had to wait for two hours.
+--- dialog Das Vorstellungsgespräch | Mina applies for a job at a hospital.
+f Frau Schulz: Guten Tag, Frau Karimi. Nehmen Sie bitte Platz. | Hello, Ms Karimi. Please take a seat.
+f Mina: Guten Tag. Vielen Dank für die Einladung. | Hello. Thank you for inviting me.
+f Frau Schulz: Erzählen Sie bitte etwas über sich. | Please tell me something about yourself.
+f Mina: Ich habe in Schiras Medizin studiert und dort zwei Jahre im Krankenhaus gearbeitet. | I studied medicine in Shiraz and worked in a hospital there for two years.
+f Frau Schulz: Und seit wann sind Sie in Deutschland? | And how long have you been in Germany?
+f Mina: Seit acht Monaten. Ich bin im März nach Leipzig gekommen. | For eight months. I came to Leipzig in March.
+f Frau Schulz: Hatten Sie schon ein Praktikum in Deutschland? | Have you had a placement in Germany yet?
+f Mina: Nein, ich musste zuerst Deutsch lernen. Jetzt möchte ich anfangen. | No, I had to learn German first. Now I'd like to start.
+f Frau Schulz: Sehr gut. Können Sie auch am Wochenende arbeiten? | Very good. Can you also work at weekends?
+f Mina: Ja, das ist kein Problem. | Yes, that's no problem.
+f Frau Schulz: Schön. Dann beginnen Sie am ersten November mit einem Praktikum. | Great. Then you'll start a placement on the first of November.
+? mc: Was hat Mina studiert? | *Medizin | Deutsch | Biologie
+? mc: Wann ist sie nach Leipzig gekommen? | *im März | im Mai | im November
+? tf: Mina möchte am Wochenende nicht arbeiten. | falsch >> „Das ist kein Problem.“
+--- read Der Lebenslauf von Jonas | 
+Jonas Weber ist 1994 in Dresden geboren. | Jonas Weber was born in Dresden in 1994.
+Dort ist er auch zur Schule gegangen. | He went to school there too.
+Als Kind wollte er Busfahrer werden. | As a child he wanted to be a bus driver.
+Nach dem Abitur hat er ein Jahr in Kanada gearbeitet. | After his school-leaving exams he worked in Canada for a year.
+Dann hat er in Leipzig Informatik studiert. | Then he studied computer science in Leipzig.
+Das Studium war nicht leicht, denn er musste abends in einer Bar arbeiten. | Studying wasn't easy because he had to work in a bar in the evenings.
+2019 hat er seine erste Stelle bekommen. | In 2019 he got his first job.
+Die Kollegen waren nett, aber der Weg zur Arbeit war zu lang. | The colleagues were nice, but the commute was too long.
+Deshalb hat er 2022 die Firma gewechselt. | That's why he changed companies in 2022.
+Heute arbeitet er oft zu Hause und ist sehr zufrieden. | Today he often works from home and is very happy.
+? mc: Was wollte Jonas als Kind werden? | *Busfahrer | Informatiker | Lehrer
+? mc: Wo war er nach dem Abitur? | *in Kanada | in Leipzig | in England
+? tf: Er hat abends in einer Bar gearbeitet. | richtig
+? mc: Warum hat er die Firma gewechselt? | *Der Weg war zu lang. | Die Kollegen waren nicht nett. | Das Gehalt war zu niedrig.
+--- phrases
+Was sind Sie von Beruf? | What do you do for a living? | شغل شما چیست؟
+Ich arbeite als Arzt. | I work as a doctor. | من به عنوان پزشک کار می‌کنم.
+Ich habe zwei Jahre im Krankenhaus gearbeitet. | I worked in a hospital for two years. | دو سال در بیمارستان کار کرده‌ام.
+Wie sind die Arbeitszeiten? | What are the working hours? | ساعت‌های کاری چگونه است؟
+Ich möchte mich um die Stelle bewerben. | I'd like to apply for the job. | می‌خواهم برای این شغل درخواست بدهم.
+Ich habe schon Erfahrung. | I already have experience. | تجربه دارم.
+Wann kann ich anfangen? | When can I start? | کی می‌توانم شروع کنم؟
+Heute habe ich Spätdienst. | I'm on the late shift today. | امروز شیفت عصر هستم.
+--- write Mein Lebenslauf | 45
+task: Write a short text about your life and career so far.
+point: Where and when you were born
+point: School and studies or training
+point: What work you have done
+point: What you wanted to be as a child
+model: Ich bin 1998 in Teheran geboren. Dort bin ich auch zur Schule gegangen. Als Kind wollte ich Lehrer werden. Nach der Schule habe ich Medizin studiert. Das Studium hat sieben Jahre gedauert. Danach habe ich ein Jahr in einer Klinik gearbeitet. Jetzt lerne ich Deutsch.
+--- speak Beruf
+q: Was sind Sie von Beruf? | What do you do for a living? | Ich bin Arzt und lerne im Moment Deutsch.
+q: Was haben Sie studiert? | What did you study? | Ich habe Medizin studiert.
+q: Wo haben Sie schon gearbeitet? | Where have you worked? | Ich habe ein Jahr in einem Krankenhaus gearbeitet.
+q: Was wollten Sie als Kind werden? | What did you want to be as a child? | Als Kind wollte ich Pilot werden.
+
+=== 14 | A2 | Kleidung und Mode | Clothes and shopping | لباس و مد | 41
+goal: buy clothes, ask for sizes and give opinions
+goal: put the right ending on an adjective
+goal: ask "which one?" and say "this one"
+--- gram adj1 | Adjective endings in the nominative and accusative | پایان صفت‌ها ۱
+p: An adjective **before** a noun gets an ending. The idea: somebody must show the gender. If *der/die/das* already does it, the adjective takes a lazy ending (**-e / -en**). If the article shows nothing (*ein*), the adjective must do the job itself (**-er, -es**).
+fa: منطق کار: اگر آرتیکل جنس را نشان داده (der)، صفت فقط -e یا -en می‌گیرد. اگر آرتیکل چیزی نشان نمی‌دهد (ein)، خود صفت باید نشانه را بیاورد: ein roter Rock، ein rotes Kleid.
+t: | Masculine | Neuter | Feminine | Plural
+t: Nom. with der … | der rot**e** Rock | das rot**e** Kleid | die rot**e** Hose | die rot**en** Schuhe
+t: Akk. with der … | den rot**en** Rock | das rot**e** Kleid | die rot**e** Hose | die rot**en** Schuhe
+t: Nom. with ein … | ein rot**er** Rock | ein rot**es** Kleid | eine rot**e** Hose | meine rot**en** Schuhe
+t: Akk. with ein … | einen rot**en** Rock | ein rot**es** Kleid | eine rot**e** Hose | meine rot**en** Schuhe
+t: plural, no article | | | | rot**e** Schuhe
+ex: Das blaue Hemd ist schön. | The blue shirt is nice.
+ex: Ich suche einen warmen Mantel. | I'm looking for a warm coat.
+ex: Sie trägt ein schwarzes Kleid. | She's wearing a black dress.
+ex: Ich brauche neue Schuhe. | I need new shoes.
+warn: After *sein* there is still no ending: *Der Mantel ist warm*.
+? gap: Ich möchte die ___ Hose. (blau) | blaue
+? gap: Er trägt einen ___ Anzug. (grau) | grauen
+? gap: Das ist ein ___ Kleid. (schön) | schönes
+? gap: Der ___ Pullover gefällt mir. (grün) | grüne
+? gap: Hast du die ___ Schuhe gesehen? (neu) | neuen
+? gap: Das ist ein ___ Mantel. (teuer → teur-) | teurer >> ein + masculine nominative → -er
+? gap: Ich kaufe ein ___ Hemd. (weiß) | weißes
+? gap: Sie hat eine ___ Tasche. (klein) | kleine
+? gap: Ich brauche ___ Socken. (warm, no article) | warme
+? mc: Ich suche einen ___ Rock. | *schwarzen | schwarzer | schwarze
+? mc: Die Jacke ist ___. | *warm | warme | warmen
+? tr: I'm buying the red dress. | Ich kaufe das rote Kleid.
+--- gram welcher | *welcher?, dieser* and *gefallen* | کدام؟ این
+p: *Welch-* (which) and *dies-* (this) take the endings of **der, die, das**. The answer can leave out the noun: *Den hier! Diese da!*
+fa: welch- و dies- دقیقاً پایان der/die/das را می‌گیرند. «از این خوشم می‌آید» = Das gefällt mir (این به من خوش می‌آید).
+t: | Masculine | Neuter | Feminine | Plural
+t: Nominative | welcher / dieser Rock | welches / dieses Kleid | welche / diese Hose | welche / diese Schuhe
+t: Accusative | welchen / diesen Rock | welches / dieses Kleid | welche / diese Hose | welche / diese Schuhe
+t: Dative | welchem / diesem Rock | welchem / diesem Kleid | welcher / dieser Hose | welchen / diesen Schuhen
+ex: Welche Farbe magst du? | Which colour do you like?
+ex: Dieser Pullover ist zu eng. | This jumper is too tight.
+ex: Welchen Mantel nimmst du? – Diesen hier. | Which coat are you taking? – This one.
+ex: Die Schuhe gefallen mir, aber sie passen mir nicht. | I like the shoes but they don't fit me.
+? gap: ___ Größe haben Sie? (welch-) | Welche
+? gap: ___ Rock gefällt dir? (welch-) | Welcher
+? gap: ___ Mantel kaufst du? (welch-) | Welchen
+? gap: ___ Kleid ist sehr elegant. (dies-) | Dieses
+? gap: Ich nehme ___ Schuhe. (dies-) | diese
+? gap: Mit ___ Bus fährst du? (welch-) | welchem
+? mc: Die Schuhe ___ mir. | *gefallen | gefällt | gefalle >> subject = die Schuhe (plural)
+? mc: ___ dir diese Jacke? | *Gefällt | Gefallen | Magst
+? mc: Das Hemd ist zu klein. Es ___ mir nicht. | *passt | schmeckt | gehört
+? tr: Which colour do you like? (du, mögen) | Welche Farbe magst du?
+? ord: Dieser Pullover gefällt mir sehr gut. | I like this jumper very much.
+--- dialog In der Umkleidekabine | Lea and Mina are shopping for clothes.
+f Verkäuferin: Kann ich Ihnen helfen? | Can I help you?
+f Mina: Ja, ich suche eine dunkle Hose für die Arbeit. | Yes, I'm looking for dark trousers for work.
+f Verkäuferin: Welche Größe haben Sie? | What size are you?
+f Mina: Größe 38, glaube ich. | Size 38, I think.
+f Verkäuferin: Diese schwarze Hose hier ist sehr bequem. | These black trousers here are very comfortable.
+f Mina: Kann ich sie anprobieren? | Can I try them on?
+f Verkäuferin: Natürlich, die Umkleidekabinen sind dort hinten links. | Of course, the changing rooms are back there on the left.
+f Lea: Und? Passt sie? | Well? Do they fit?
+f Mina: Sie ist ein bisschen zu lang. Wie findest du sie? | They're a bit too long. What do you think of them?
+f Lea: Sie steht dir super! Und mit dem weißen Hemd sieht das sehr schick aus. | They really suit you! And with the white shirt it looks very smart.
+f Mina: Gut, dann nehme ich sie. Kann ich mit Karte zahlen? | Good, I'll take them then. Can I pay by card?
+? mc: Was für eine Hose sucht Mina? | *eine dunkle Hose | eine helle Hose | eine kurze Hose
+? mc: Was ist das Problem mit der Hose? | *Sie ist zu lang. | Sie ist zu eng. | Sie ist zu teuer.
+? tf: Mina kauft die Hose. | richtig
+--- read Kaufen oder tauschen? | 
+Jeder Deutsche kauft im Jahr sehr viele neue Kleidungsstücke. | Every German buys a great many new items of clothing a year.
+Viele Sachen tragen wir nur ein paar Mal. | We wear many things only a few times.
+Lea findet das nicht gut und hat eine tolle Idee. | Lea doesn't think that's good and has a great idea.
+Einmal im Monat macht sie eine Tauschparty in der Wohnung. | Once a month she has a swap party in the flat.
+Alle Gäste bringen alte Kleidung mit: bunte T-Shirts, warme Pullover, elegante Kleider. | All the guests bring old clothes: colourful T-shirts, warm jumpers, elegant dresses.
+Dann probieren alle an und tauschen. Geld braucht man nicht. | Then everybody tries things on and swaps. You don't need money.
+Letztes Mal hat Mina einen blauen Mantel gefunden. | Last time Mina found a blue coat.
+Jonas hat eine alte Lederjacke mitgenommen. Sie ist ihm leider zu eng! | Jonas took an old leather jacket. Unfortunately it's too tight for him!
+Die restliche Kleidung bringt Lea zum Roten Kreuz. | Lea takes the remaining clothes to the Red Cross.
+? mc: Wie oft ist die Tauschparty? | *einmal im Monat | einmal in der Woche | einmal im Jahr
+? tf: Auf der Party kostet die Kleidung nur wenig Geld. | falsch >> Geld braucht man nicht.
+? mc: Was hat Mina gefunden? | *einen blauen Mantel | eine Lederjacke | ein elegantes Kleid
+? mc: Was ist das Problem mit der Jacke von Jonas? | *Sie ist zu eng. | Sie ist zu weit. | Sie ist kaputt.
+--- phrases
+Kann ich das anprobieren? | Can I try this on? | می‌توانم این را پرو کنم؟
+Haben Sie das eine Nummer größer? | Do you have this one size bigger? | یک سایز بزرگ‌ترش را دارید؟
+Das steht dir gut! | That suits you! | به تو می‌آید!
+Die Hose passt mir nicht. | The trousers don't fit me. | این شلوار اندازه‌ام نیست.
+Ich möchte das umtauschen. | I'd like to exchange this. | می‌خواهم این را عوض کنم.
+Hier ist der Kassenbon. | Here is the receipt. | این رسید خرید است.
+Gibt es das auch in Schwarz? | Does it come in black too? | سیاهش هم هست؟
+Ich schaue nur, danke. | I'm just looking, thanks. | فقط نگاه می‌کنم، ممنون.
+--- write Eine Reklamation | 40
+task: You bought a jumper online but there is a problem. Write an email to the shop.
+point: What you bought and when
+point: What the problem is
+point: What you want (exchange or money back)
+point: Formal greeting and ending
+model: Sehr geehrte Damen und Herren, am 3. März habe ich bei Ihnen einen blauen Pullover gekauft. Leider ist er zu klein und hat auch ein Loch. Ich möchte ihn umtauschen. Haben Sie diesen Pullover auch in Größe L? Mit freundlichen Grüßen, Mina Karimi
+--- speak Kleidung
+q: Welche Größe haben Sie? | What size are you? | Ich habe Größe 40.
+q: Was tragen Sie heute? | What are you wearing today? | Ich trage eine schwarze Hose und ein weißes Hemd.
+q: Wie finden Sie diese Jacke? | What do you think of this jacket? | Sie gefällt mir sehr gut, aber sie ist zu teuer.
+q: Wo kaufen Sie Ihre Kleidung? | Where do you buy your clothes? | Ich kaufe meine Kleidung meistens online.
+
+=== 15 | A2 | Wir richten uns ein | Moving in and furnishing | چیدن خانه | 37
+goal: say where you put things and where they are
+goal: use two-way prepositions
+goal: organise a move
+--- gram wechsel | Two-way prepositions: *wohin?* or *wo?* | حرف‌اضافه‌های دوحالته
+p: Nine prepositions can take either case: **in, an, auf, neben, vor, hinter, über, unter, zwischen**. Ask yourself: is something moving **to a new place** (*wohin?* → **accusative**), or does it stay **within one place** (*wo?* → **dative**)?
+fa: قانون طلایی: Wohin? (به کجا؛ حرکت به مقصد) = آکوزاتیو، Wo? (در کجا؛ ثابت) = داتیو. Ich gehe in die Küche ولی Ich bin in der Küche.
+t: | wohin? → accusative | wo? → dative
+t: der Schrank | in **den** Schrank | in **dem** (im) Schrank
+t: das Regal | in **das** (ins) Regal | in **dem** (im) Regal
+t: die Küche | in **die** Küche | in **der** Küche
+t: die Zimmer | in **die** Zimmer | in **den** Zimmer**n**
+p: Short forms: *in das = **ins**, an das = **ans**, in dem = **im**, an dem = **am***.
+ex: Ich gehe in die Küche. | I'm going into the kitchen.
+ex: Ich koche in der Küche. | I'm cooking in the kitchen.
+ex: Das Bild kommt an die Wand. | The picture goes on the wall.
+ex: Das Bild ist an der Wand. | The picture is on the wall.
+ex: Wir gehen heute ins Kino. | We're going to the cinema today.
+warn: Movement alone is not enough: *Ich laufe **im** Park* (I'm running around inside the park, wo?) but *Ich laufe **in den** Park* (I run into it, wohin?).
+? mc: Wir gehen in ___ Park. (going there) | *den | dem | der
+? mc: Die Kinder spielen in ___ Garten. | *dem | den | das
+? mc: Das Sofa kommt vor ___ Fenster. | *das | dem | der
+? mc: Der Teppich ist unter ___ Tisch. | *dem | den | der
+? gap: Ich fahre ___ Stadt. (in, die Stadt) | in die
+? gap: Ich bin ___ Stadt. (in, die Stadt) | in der
+? gap: Wir gehen ___ Theater. (in + das) | ins
+? gap: Die Lampe hängt über ___ Tisch. (der) | dem
+? gap: Häng das Bild über ___ Sofa! (das) | das
+? mc: *Wo?* goes with the … | *dative | accusative | nominative
+? tr: I'm going to the kitchen. (in) | Ich gehe in die Küche.
+? tr: The book is on the table. (use sein) | Das Buch ist auf dem Tisch.
+--- gram stellen | *stellen / stehen, legen / liegen …* | گذاشتن و بودن
+p: German has pairs of verbs: one for the **action** of putting (regular verb, accusative, *wohin?*) and one for the resulting **position** (irregular verb, dative, *wo?*).
+fa: فعل کنشی (می‌گذارم) + آکوزاتیو، فعل حالتی (قرار دارد) + داتیو. stellen/stehen برای عمودی، legen/liegen برای افقی، hängen برای آویزان.
+t: Action: wohin? + accusative | Position: wo? + dative | Used for
+t: stellen – hat gestellt | stehen – hat gestanden | upright: bottle, cupboard, car
+t: legen – hat gelegt | liegen – hat gelegen | flat: book, carpet, pen
+t: setzen – hat gesetzt | sitzen – hat gesessen | people, animals
+t: hängen – hat gehängt | hängen – hat gehangen | pictures, coats, lamps
+ex: Ich stelle die Vase auf den Tisch. | I put the vase on the table.
+ex: Die Vase steht auf dem Tisch. | The vase is on the table.
+ex: Leg das Handy bitte auf den Schreibtisch! | Put the phone on the desk, please!
+ex: Das Handy liegt auf dem Schreibtisch. | The phone is on the desk.
+ex: Wir haben die Lampe über den Tisch gehängt. | We hung the lamp above the table.
+? mc: Ich ___ die Bücher ins Regal. | *stelle | stehe | liege
+? mc: Die Bücher ___ im Regal. | *stehen | stellen | legen
+? mc: Der Schlüssel ___ auf dem Tisch. | *liegt | legt | stellt
+? mc: Wohin hast du die Zeitung ___? | *gelegt | gelegen | gestanden
+? gap: Der Mantel hängt an ___ Tür. (die) | der
+? gap: Ich hänge den Mantel an ___ Tür. (die) | die
+? gap: Stell die Milch in ___ Kühlschrank! (der) | den
+? gap: Die Milch steht in ___ Kühlschrank. (der) | dem
+? gap: Setz das Kind auf ___ Stuhl! (der) | den
+? ord: Wir stellen das Sofa an die Wand. | We put the sofa against the wall.
+? tr: The picture is hanging above the bed. | Das Bild hängt über dem Bett.
+--- dialog Der Umzug | Olena moves into her new flat. Everybody helps.
+f Olena: Danke, dass ihr alle helft! Vorsicht, der Karton ist schwer. | Thanks for all helping! Careful, the box is heavy.
+m Jonas: Kein Problem. Wohin kommt er? | No problem. Where does it go?
+f Olena: Stell ihn bitte in die Küche, neben den Kühlschrank. | Put it in the kitchen, please, next to the fridge.
+m Carlos: Und das Regal? Soll das ins Schlafzimmer? | And the bookcase? Does it go in the bedroom?
+f Olena: Nein, ins Wohnzimmer. An die Wand zwischen den Fenstern. | No, in the living room. Against the wall between the windows.
+f Mina: Olena, wo liegt der Hammer? Ich möchte das Bild aufhängen. | Olena, where's the hammer? I'd like to hang up the picture.
+f Olena: Er liegt auf dem Balkon, glaube ich. | It's on the balcony, I think.
+m Jonas: So, das Sofa steht. Aber es steht vor der Heizung! | Right, the sofa's in place. But it's in front of the radiator!
+f Olena: Oh nein. Dann stellen wir es unter das Fenster. | Oh no. Then let's put it under the window.
+m Carlos: Und jetzt machen wir eine Pause. Wo sind die Brötchen? | And now let's take a break. Where are the rolls?
+f Olena: Sie liegen auf dem Tisch in der Küche. | They're on the table in the kitchen.
+? mc: Wohin kommt das Regal? | *ins Wohnzimmer | ins Schlafzimmer | in die Küche
+? mc: Wo ist der Hammer? | *auf dem Balkon | auf dem Tisch | im Karton
+? mc: Warum steht das Sofa falsch? | *Es steht vor der Heizung. | Es ist zu groß. | Es steht vor der Tür.
+--- read Kleine Zimmer, gute Ideen | 
+Ihr Zimmer ist klein? Hier sind unsere Tipps. | Your room is small? Here are our tips.
+Stellen Sie das Bett an die Wand, nicht in die Mitte. | Put the bed against the wall, not in the middle.
+Unter dem Bett ist viel Platz: Legen Sie dort die Winterkleidung hin. | There's lots of space under the bed: put your winter clothes there.
+Hängen Sie einen großen Spiegel an die Wand. | Hang a big mirror on the wall.
+So sieht das Zimmer größer und heller aus. | That makes the room look bigger and brighter.
+Über dem Schreibtisch können Regale hängen. | Shelves can hang above the desk.
+Dann liegt nichts mehr auf dem Boden. | Then nothing is left lying on the floor.
+Stellen Sie nicht zu viele Möbel ins Zimmer. | Don't put too much furniture in the room.
+Pflanzen am Fenster machen das Zimmer gemütlich. | Plants by the window make the room cosy.
+? mc: Wohin soll man das Bett stellen? | *an die Wand | in die Mitte | vor das Fenster
+? mc: Was macht das Zimmer größer? | *ein Spiegel | viele Möbel | ein Teppich
+? tf: Unter das Bett kann man Kleidung legen. | richtig
+? tf: Viele Möbel sind gut für ein kleines Zimmer. | falsch
+--- phrases
+Wohin soll ich das stellen? | Where should I put this? | این را کجا بگذارم؟
+Stell es bitte in die Ecke. | Put it in the corner, please. | لطفاً بگذارش گوشه.
+Wo steht der Drucker? | Where is the printer? | چاپگر کجاست؟
+Können Sie mir beim Umzug helfen? | Can you help me with the move? | می‌توانید در اسباب‌کشی کمکم کنید؟
+Die Waschmaschine ist kaputt. | The washing machine is broken. | ماشین لباسشویی خراب است.
+Wann kommt der Handwerker? | When is the repairman coming? | تعمیرکار کی می‌آید؟
+Auf gute Nachbarschaft! | To being good neighbours! | به امید همسایگی خوب!
+Vorsicht, das ist schwer! | Careful, that's heavy! | مراقب باش، سنگین است!
+--- write An den Vermieter | 40
+task: Something in your flat is broken. Write to your landlord.
+point: What is broken and where
+point: Since when
+point: Ask for a repair, and suggest when you are at home
+model: Sehr geehrter Herr Lange, seit Montag funktioniert die Heizung in meinem Schlafzimmer nicht. Es ist sehr kalt. Können Sie bitte einen Handwerker schicken? Ich bin jeden Tag ab 17 Uhr zu Hause. Vielen Dank! Mit freundlichen Grüßen, Olena Kovalenko
+--- speak Mein Zimmer
+q: Was steht in Ihrem Zimmer? | What is in your room? | In meinem Zimmer stehen ein Bett, ein Schrank und ein Tisch.
+q: Was hängt an der Wand? | What is hanging on the wall? | An der Wand hängt ein Bild von meiner Familie.
+q: Wohin stellen Sie die Lampe? | Where are you putting the lamp? | Ich stelle sie neben das Bett.
+q: Wo liegt Ihr Handy? | Where is your phone? | Es liegt auf dem Tisch.
+
+=== 16 | A2 | Reisen | Holidays and hotels | سفر | 44
+goal: book a hotel and solve small problems
+goal: compare places, prices and people
+goal: say where you travel to, and tell a travel story
+--- gram compare | Comparing: *größer als, am größten* | مقایسه
+p: Add **-er** for "more" and use **am …-sten** for "most". Short adjectives with *a, o, u* usually take an umlaut. German never uses *mehr* the way English uses "more beautiful": it is always *schön**er***.
+fa: برتر = صفت + er + als («از»)، برترین = am + صفت + sten. مثل «-تر» و «-ترین» فارسی است. برابری: so … wie.
+t: Positive | Comparative | Superlative
+t: schön | schöner | am schönsten
+t: billig | billiger | am billigsten
+t: warm | w**ä**rmer | am w**ä**rmsten
+t: groß | gr**ö**ßer | am gr**ö**ßten
+t: teuer | teurer | am teuersten
+t: **gut** | **besser** | **am besten**
+t: **viel** | **mehr** | **am meisten**
+t: **gern** | **lieber** | **am liebsten**
+t: hoch / nah | höher / näher | am höchsten / am nächsten
+p: Different: **als** (*älter **als** ich*). Equal: **so … wie** (*so alt **wie** ich*). Before a noun the superlative takes *der/die/das*: *die **schönste** Stadt*.
+ex: Der Zug ist schneller als der Bus. | The train is faster than the bus.
+ex: Köln ist nicht so groß wie Berlin. | Cologne isn't as big as Berlin.
+ex: Im Sommer ist es am schönsten. | It's nicest in summer.
+ex: Das ist das billigste Hotel. | That's the cheapest hotel.
+? gap: Das Hotel ist ___ als die Pension. (teuer) | teurer
+? gap: Im Juli ist es ___ als im April. (warm) | wärmer
+? gap: Ich finde das Meer ___ als die Berge. (gut) | besser
+? gap: Mein Koffer ist ___ als dein Koffer. (groß) | größer
+? gap: Das Flugzeug ist am ___. (schnell) | schnellsten
+? gap: Was machst du am ___? (gern) | liebsten
+? mc: Hamburg ist größer ___ Leipzig. | *als | wie | so
+? mc: Mein Zimmer ist so klein ___ dein Zimmer. | *wie | als | dass
+? mc: Superlative of *viel* | *am meisten | am mehrsten | am vielsten
+? mc: Das ist ___ Berg in Deutschland. (hoch) | *der höchste | der höher | am höchsten >> before a noun: der + -ste
+? tr: The train is cheaper than the plane. | Der Zug ist billiger als das Flugzeug.
+? tr: She is as old as I am. | Sie ist so alt wie ich. | Sie ist genauso alt wie ich.
+--- gram wohin | *nach, in, an, auf, zu*: where to? | به کجا؟
+p: English "to" has five German translations. The kind of place decides.
+fa: «به» در آلمانی پنج معادل دارد: شهر و کشور → nach، کشور با آرتیکل و ساختمان → in + آکوزاتیو، آب → an + آکوزاتیو، جزیره/کوه → auf، شخص و مقصد کلی → zu + داتیو.
+t: Place | Preposition | Going there | Being there
+t: cities, countries (no article) | nach | nach Wien, nach Italien | in Wien, in Italien
+t: countries with article | in + Akk. | in die Schweiz, in den Iran | in der Schweiz, im Iran
+t: buildings, regions, mountains | in + Akk. | ins Hotel, in die Berge | im Hotel, in den Bergen
+t: water, beach | an + Akk. | ans Meer, an den See | am Meer, am See
+t: islands | auf + Akk. | auf die Insel | auf der Insel
+t: people, events, general direction | zu + Dat. | zum Arzt, zu Jonas, zur Party | beim Arzt, bei Jonas, auf der Party
+t: home | – | nach Hause | zu Hause
+ex: Im Sommer fahren wir ans Meer. | In summer we go to the seaside.
+ex: Wir waren zwei Wochen am Meer. | We were at the seaside for two weeks.
+ex: Fliegst du in die Türkei? | Are you flying to Turkey?
+ex: Ich gehe jetzt nach Hause. | I'm going home now.
+? mc: Wir fliegen ___ Spanien. | *nach | in | zu
+? mc: Sie fährt ___ Schweiz. | *in die | nach | zur
+? mc: Im Juli fahren wir ___ Meer. | *ans | ins | am
+? mc: Ich muss heute ___ Arzt. | *zum | beim | nach
+? mc: Im Winter fahren sie ___ Berge. | *in die | auf den | nach
+? mc: Bist du schon ___ Hause? | *zu | nach | in
+? mc: Wir machen Urlaub ___ Insel. | *auf der | in der | auf die >> wo? → dative
+? gap: Ich fliege im Mai ___ Iran. (in + der Iran) | in den
+? gap: Wir haben eine Woche ___ Meer gewohnt. (an dem) | am
+? tr: I'm going home. | Ich gehe nach Hause. | Ich fahre nach Hause.
+? ord: Nächste Woche fahren wir in die Berge. // Wir fahren nächste Woche in die Berge. | Next week we're going to the mountains.
+--- dialog An der Hotelrezeption | Mina and Lea arrive in Vienna.
+m Rezeptionist: Guten Abend und willkommen im Hotel Donau! | Good evening and welcome to the Hotel Donau!
+f Mina: Guten Abend. Wir haben ein Doppelzimmer reserviert, auf den Namen Karimi. | Good evening. We've booked a double room in the name of Karimi.
+m Rezeptionist: Einen Moment … Ja, zwei Nächte mit Frühstück. | One moment … Yes, two nights with breakfast.
+f Lea: Haben Sie vielleicht ein ruhigeres Zimmer? Letztes Mal war es zur Straße sehr laut. | Do you perhaps have a quieter room? Last time it was very loud on the street side.
+m Rezeptionist: Ja, im fünften Stock. Das Zimmer ist kleiner, aber ruhiger. | Yes, on the fifth floor. The room is smaller but quieter.
+f Mina: Das nehmen wir gern. Gibt es dort WLAN? | We'll gladly take it. Is there Wi-Fi there?
+m Rezeptionist: Natürlich. Das Passwort steht auf der Schlüsselkarte. | Of course. The password is on the key card.
+f Lea: Und wann gibt es Frühstück? | And when is breakfast?
+m Rezeptionist: Von halb sieben bis zehn Uhr im Erdgeschoss. | From half past six to ten on the ground floor.
+f Mina: Wie kommen wir am besten in die Innenstadt? | What's the best way to get to the city centre?
+m Rezeptionist: Am schnellsten mit der U-Bahn. Die Station ist gleich gegenüber. | The underground is fastest. The station is right opposite.
+? mc: Wie lange bleiben sie? | *zwei Nächte | eine Nacht | fünf Nächte
+? mc: Das neue Zimmer ist … | *kleiner und ruhiger | größer und ruhiger | billiger und lauter
+? mc: Wo gibt es Frühstück? | *im Erdgeschoss | im fünften Stock | im Zimmer
+--- read Eine Postkarte aus Wien | 
+Lieber Jonas, liebe Olena, | Dear Jonas, dear Olena,
+viele Grüße aus Wien! Die Stadt ist wunderschön. | best wishes from Vienna! The city is beautiful.
+Wir sind am Freitag mit dem Nachtzug angekommen. | We arrived on Friday on the night train.
+Der Zug war billiger als das Flugzeug und auch gemütlicher. | The train was cheaper than the plane and cosier too.
+Gestern haben wir das Schloss Schönbrunn besichtigt. | Yesterday we visited Schönbrunn Palace.
+Der Garten ist noch schöner als das Schloss! | The garden is even more beautiful than the palace!
+Danach haben wir in einem alten Café Kuchen gegessen. | Afterwards we ate cake in an old café.
+Am besten hat mir die Sachertorte geschmeckt. | I liked the Sachertorte best.
+Leider hat es am Abend geregnet, aber wir waren im Konzert. | Unfortunately it rained in the evening, but we were at a concert.
+Morgen besuchen wir Leas Bruder Max. | Tomorrow we're visiting Lea's brother Max.
+Bis Dienstag! Eure Mina | See you on Tuesday! Yours, Mina
+? mc: Wie sind sie nach Wien gekommen? | *mit dem Zug | mit dem Flugzeug | mit dem Auto
+? mc: Was findet Mina schöner als das Schloss? | *den Garten | das Café | das Hotel
+? tf: Das Wetter war die ganze Zeit gut. | falsch >> Am Abend hat es geregnet.
+? mc: Wen besuchen sie morgen? | *Leas Bruder | Minas Bruder | eine Freundin
+--- phrases
+Ich habe ein Zimmer reserviert. | I've booked a room. | یک اتاق رزرو کرده‌ام.
+Haben Sie noch ein Zimmer frei? | Do you have a room available? | اتاق خالی دارید؟
+Ist das Frühstück inklusive? | Is breakfast included? | صبحانه شامل می‌شود؟
+Die Dusche funktioniert nicht. | The shower isn't working. | دوش کار نمی‌کند.
+Wann müssen wir auschecken? | When do we have to check out? | کی باید اتاق را تحویل دهیم؟
+Was kann man hier besichtigen? | What can you visit here? | اینجا چه جاهای دیدنی‌ای هست؟
+Es hat uns sehr gut gefallen. | We liked it very much. | خیلی خوشمان آمد.
+Gute Reise! | Have a good trip! | سفر بخیر!
+--- write Eine Urlaubsmail | 45
+task: Write an email about your last trip to a friend.
+point: Where you were and with whom
+point: How you travelled
+point: What you did (Perfekt)
+point: What was best or better than at home
+model: Liebe Lea, letzte Woche war ich mit meiner Schwester in Hamburg. Wir sind mit dem Zug gefahren. Am ersten Tag haben wir den Hafen besichtigt und Fischbrötchen gegessen. Am besten hat mir das Konzert gefallen. Das Wetter war besser als in Leipzig! Bis bald, Mina
+--- speak Reisen
+q: Wohin fahren Sie gern in den Urlaub? | Where do you like going on holiday? | Ich fahre am liebsten ans Meer.
+q: Was ist besser: mit dem Zug oder mit dem Flugzeug? | What is better: by train or by plane? | Mit dem Zug ist es bequemer, aber mit dem Flugzeug ist es schneller.
+q: Wo waren Sie im letzten Urlaub? | Where were you on your last holiday? | Ich war mit Freunden in der Türkei.
+q: Was haben Sie dort gemacht? | What did you do there? | Wir haben die Stadt besichtigt und sind viel geschwommen.
+
+=== 17 | A2 | Wetter und Natur | Weather, nature and the environment | هوا و طبیعت | 45
+goal: understand a weather forecast and talk about the weather
+goal: give reasons with weil
+goal: say "if" and "when" with wenn
+--- gram weil | *weil*: giving reasons | چون: weil
+p: **weil** (because) opens a **subordinate clause**. In a subordinate clause the conjugated verb goes to the **very end**. A comma always separates the two parts.
+fa: بعد از weil فعل صرف‌شده می‌رود آخرِ آخر؛ دقیقاً مثل فارسی که فعل آخر می‌آید! «چون هوا سرد است» = weil es kalt ist.
+t: Main clause | Conjunction | Middle | Verb at the end
+t: Ich bleibe zu Hause, | weil | es heute | **regnet**.
+t: Er kommt nicht, | weil | er arbeiten | **muss**.
+t: Sie ist müde, | weil | sie schlecht geschlafen | **hat**.
+p: *Denn* means the same but keeps normal word order: *…, denn es **regnet** heute*.
+p: If the *weil* clause comes first, the main clause starts with its verb: *Weil es regnet, **bleibe** ich zu Hause*.
+ex: Ich nehme den Schirm mit, weil es regnet. | I'm taking the umbrella because it's raining.
+ex: Lea ist froh, weil sie frei hat. | Lea is happy because she has the day off.
+ex: Warum lernst du Deutsch? – Weil ich hier arbeiten möchte. | Why are you learning German? – Because I'd like to work here.
+? ord: Ich bleibe zu Hause, weil ich krank bin. // Weil ich krank bin, bleibe ich zu Hause. | I'm staying at home because I'm ill.
+? ord: Er kommt nicht, weil er arbeiten muss. // Weil er arbeiten muss, kommt er nicht. | He isn't coming because he has to work.
+? mc: Ich trage einen Mantel, weil es kalt ___. | *ist | sein | hat
+? mc: Which is correct? | *Sie lernt viel, weil sie eine Prüfung hat. | Sie lernt viel, weil sie hat eine Prüfung. | Sie lernt viel, weil hat sie eine Prüfung.
+? mc: Which is correct? | *Er ist müde, weil er schlecht geschlafen hat. | Er ist müde, weil er hat schlecht geschlafen. | Er ist müde, weil hat er schlecht geschlafen.
+? mc: Weil es regnet, ___ zu Hause. | *bleiben wir | wir bleiben | wir zu
+? gap: Ich komme zu spät, ___ der Bus Verspätung hat. | weil >> verb at the end → weil, not denn
+? gap: Ich komme zu spät, ___ der Bus hat Verspätung. | denn >> normal word order → denn
+? tr: I'm learning German because I want to work in Germany. (weil, möchte) | Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. | Ich lerne Deutsch, weil ich in Deutschland arbeiten will.
+? tr: I'm not coming because I have no time. (weil) | Ich komme nicht, weil ich keine Zeit habe.
+--- gram wenn | *wenn*: if and when(ever) | اگر / وقتی: wenn
+p: **wenn** also sends the verb to the end. It means **if** (condition) and **when / whenever** (something that happens repeatedly, or in the future).
+fa: wenn هم «اگر» است و هم «وقتی / هر وقت». اگر جملهٔ wenn اول بیاید، جملهٔ دوم با فعل شروع می‌شود: Wenn es regnet, bleibe ich zu Hause.
+t: Order | Example
+t: main clause first | Wir gehen spazieren, wenn die Sonne **scheint**.
+t: wenn clause first | Wenn die Sonne **scheint**, **gehen** wir (dann) spazieren.
+t: condition (if) | Wenn du Zeit hast, komm doch mit!
+t: repeated (whenever) | Immer wenn ich koche, höre ich Musik.
+ex: Wenn es schneit, fahren die Busse nicht. | When it snows, the buses don't run.
+ex: Ruf mich an, wenn du zu Hause bist. | Call me when you're home.
+ex: Wenn ich Zeit habe, helfe ich dir. | If I have time I'll help you.
+warn: Verb, comma, verb: when the *wenn* clause is first, two verbs meet at the comma. That is a good way to check your sentence.
+? ord: Wenn die Sonne scheint, gehen wir spazieren. // Wir gehen spazieren, wenn die Sonne scheint. | When the sun shines, we go for a walk.
+? ord: Ruf mich an, wenn du Zeit hast. // Wenn du Zeit hast, ruf mich an. | Call me if you have time.
+? mc: Wenn ich krank bin, ___ ich zum Arzt. | *gehe | ich gehe | gehen
+? mc: Wenn es morgen ___, bleiben wir hier. | *regnet | regnen | hat regnet
+? mc: Which is correct? | *Wenn du willst, können wir gehen. | Wenn du willst, wir können gehen. | Wenn willst du, können wir gehen.
+? gap: ___ es kalt ist, trage ich eine Mütze. | Wenn
+? gap: Ich freue mich, wenn du ___. (mitkommen) | mitkommst >> The separable verb is one word at the end.
+? mc: *Immer wenn* means | *whenever | if ever | although
+? tr: If it rains, I'll stay at home. | Wenn es regnet, bleibe ich zu Hause. | Ich bleibe zu Hause, wenn es regnet.
+? tr: I'll help you if I have time. (du) | Ich helfe dir, wenn ich Zeit habe. | Wenn ich Zeit habe, helfe ich dir.
+--- dialog Wandern oder Museum? | The friends plan a trip for Sunday.
+m Carlos: Was sagt der Wetterbericht für Sonntag? | What's the forecast for Sunday?
+f Olena: Am Vormittag Sonne und zwanzig Grad, am Nachmittag vielleicht Gewitter. | Sunshine and twenty degrees in the morning, possibly thunderstorms in the afternoon.
+m Carlos: Hm. Wenn es ein Gewitter gibt, ist Wandern gefährlich. | Hm. If there's a thunderstorm, hiking is dangerous.
+f Mina: Wir können früh losgehen, weil das Wetter am Morgen gut ist. | We can set off early, because the weather's good in the morning.
+f Olena: Früh? Am Sonntag schlafe ich lange! | Early? I sleep late on Sundays!
+m Carlos: Wenn wir um acht losfahren, sind wir um eins zurück. | If we leave at eight, we'll be back at one.
+f Mina: Und wenn es doch regnet, gehen wir ins Museum. | And if it does rain, we'll go to the museum.
+f Olena: Na gut. Aber nur, wenn Carlos Kaffee mitbringt! | All right. But only if Carlos brings coffee!
+m Carlos: Abgemacht! Vergesst die Regenjacken nicht. | Deal! Don't forget your rain jackets.
+? mc: Wie ist das Wetter am Sonntagvormittag? | *sonnig | windig | Es regnet.
+? mc: Was machen sie bei Regen? | *Sie gehen ins Museum. | Sie bleiben zu Hause. | Sie wandern trotzdem.
+? mc: Olena kommt mit, wenn … | *Carlos Kaffee mitbringt. | sie lange schlafen kann. | es regnet.
+--- read Der Wetterbericht | 
+Und hier ist das Wetter für morgen, Dienstag. | And here is the weather for tomorrow, Tuesday.
+Im Norden ist es bewölkt und sehr windig. | In the north it is cloudy and very windy.
+An der Küste gibt es am Abend einen Sturm. | On the coast there will be a storm in the evening.
+Im Osten scheint am Vormittag die Sonne, am Nachmittag regnet es. | In the east the sun shines in the morning, it rains in the afternoon.
+Die Temperaturen liegen zwischen zwölf und sechzehn Grad. | Temperatures are between twelve and sixteen degrees.
+Im Süden bleibt es trocken und sonnig bei zwanzig Grad. | In the south it stays dry and sunny at twenty degrees.
+Nur in den Bergen ist es kühler, dort gibt es Nebel. | It is only cooler in the mountains, where there is fog.
+Fahren Sie bitte vorsichtig, weil die Straßen nass sind. | Please drive carefully because the roads are wet.
+Am Mittwoch wird es überall kälter. | On Wednesday it will get colder everywhere.
+? mc: Wo ist das Wetter am besten? | *im Süden | im Norden | im Osten
+? mc: Wann regnet es im Osten? | *am Nachmittag | am Vormittag | in der Nacht
+? tf: Am Mittwoch wird es wärmer. | falsch >> Es wird kälter.
+? mc: Warum soll man vorsichtig fahren? | *Die Straßen sind nass. | Es schneit. | Es ist sehr heiß.
+--- phrases
+Wie ist das Wetter bei euch? | What's the weather like where you are? | هوا آنجا چطور است؟
+Es ist heiß heute, nicht wahr? | It's hot today, isn't it? | امروز گرم است، نه؟
+Morgen soll es regnen. | It's supposed to rain tomorrow. | می‌گویند فردا باران می‌آید.
+Mir ist kalt. | I'm cold. | سردم است.
+Was für ein schöner Tag! | What a lovely day! | چه روز قشنگی!
+Wenn du möchtest, komm mit! | Come along if you like! | اگر دوست داری همراهمان بیا!
+Zieh dich warm an! | Wrap up warm! | لباس گرم بپوش!
+Wir müssen die Umwelt schützen. | We must protect the environment. | باید از محیط‌زیست محافظت کنیم.
+--- write Warum ich … mag | 40
+task: What is your favourite season? Write to your language partner.
+point: Which season you like best
+point: Why (use weil at least once)
+point: What you do when the weather is good or bad (use wenn)
+model: Hallo Carlos, am liebsten mag ich den Frühling, weil es nicht zu heiß ist und alles blüht. Wenn die Sonne scheint, gehe ich im Park spazieren oder fahre Rad. Wenn es regnet, lese ich zu Hause ein Buch. Und du? Viele Grüße, Mina
+--- speak Wetter
+q: Wie ist das Wetter heute? | What's the weather like today? | Heute ist es sonnig, aber ein bisschen windig.
+q: Welche Jahreszeit mögen Sie am liebsten? Warum? | Which season do you like best? Why? | Ich mag den Sommer, weil ich gern schwimme.
+q: Was machen Sie, wenn es regnet? | What do you do when it rains? | Wenn es regnet, bleibe ich zu Hause und koche.
+q: Was machen Sie für die Umwelt? | What do you do for the environment? | Ich fahre mit dem Rad und recycle Papier und Glas.
+
+=== 18 | A2 | Lernen und Schule | Education and learning | یادگیری و مدرسه | 47
+goal: talk about school, studies and learning tips
+goal: report opinions and facts with dass
+goal: ask polite indirect questions
+--- gram dass | *dass*: I think that … | که: dass
+p: **dass** (that) introduces what someone says, thinks, knows, hopes or feels. The verb goes to the end, as with *weil*.
+fa: dass همان «که» است: «فکر می‌کنم که …» = Ich glaube, dass … و فعل آخر می‌آید، درست مثل فارسی. قبلش همیشه ویرگول می‌آید.
+t: Main clause | dass clause
+t: Ich glaube / denke / finde, | dass Deutsch nicht so schwer **ist**.
+t: Ich weiß, | dass du viel **lernst**.
+t: Sie sagt, | dass sie morgen nicht kommen **kann**.
+t: Es ist schön / wichtig / schade, | dass du **mitkommst**.
+t: Ich hoffe / Ich freue mich, | dass alles **klappt**.
+p: After *glauben, denken, sagen, finden, hoffen* you can also leave *dass* out and keep normal word order: *Ich glaube, er **ist** krank*.
+ex: Ich finde, dass der Kurs sehr gut ist. | I think that the course is very good.
+ex: Es ist wichtig, dass man jeden Tag übt. | It's important that you practise every day.
+ex: Sie hat gesagt, dass sie die Prüfung bestanden hat. | She said that she passed the exam.
+warn: **das** = the / that (thing); **dass** = the joining word. If you can replace it with *dieses*, write one s.
+? mc: Ich hoffe, ___ du kommst. | *dass | das | was
+? mc: Ich weiß, dass er morgen ___. | *kommt | kommen | er kommt
+? mc: Which is correct? | *Ich glaube, dass sie krank ist. | Ich glaube, dass sie ist krank. | Ich glaube, dass ist sie krank.
+? mc: Which is correct? | *Er sagt, dass er nicht kommen kann. | Er sagt, dass er nicht kann kommen. | Er sagt, dass er kann nicht kommen.
+? ord: Ich finde, dass Deutsch interessant ist. | I think that German is interesting.
+? ord: Es ist schade, dass du nicht mitkommst. | It's a pity that you aren't coming along.
+? gap: Ich denke, dass Jonas recht ___. (haben) | hat
+? gap: Sie sagt, dass sie gestern viel gelernt ___. | hat
+? gap: ___ Buch ist gut. (das or dass?) | Das
+? tr: I think that he is right. (glauben, dass) | Ich glaube, dass er recht hat.
+? tr: I know that you have no time. (du) | Ich weiß, dass du keine Zeit hast.
+--- gram indirect | Indirect questions with *ob* and *wann, wo …* | سؤال غیرمستقیم
+p: An indirect question sounds more polite. The question word stays, the verb goes to the end. If there is no question word, use **ob** (whether / if).
+fa: سؤال غیرمستقیم مؤدبانه‌تر است: «می‌دانید کلاس کی شروع می‌شود؟». اگر سؤال بله/خیر باشد از ob («آیا، که آیا») استفاده کنید، نه wenn.
+t: Direct question | Indirect question
+t: Wann beginnt der Kurs? | Wissen Sie, **wann** der Kurs **beginnt**?
+t: Wo ist die Toilette? | Können Sie mir sagen, **wo** die Toilette **ist**?
+t: Ist der Platz frei? | Ich möchte wissen, **ob** der Platz frei **ist**.
+t: Hat sie angerufen? | Ich weiß nicht, **ob** sie angerufen **hat**.
+ex: Weißt du, wo mein Heft ist? | Do you know where my exercise book is?
+ex: Können Sie mir sagen, wie viel der Kurs kostet? | Can you tell me how much the course costs?
+ex: Ich weiß nicht, ob ich die Prüfung schaffe. | I don't know if I'll pass the exam.
+warn: English "if" = *ob* when it means "whether", = *wenn* when it is a condition.
+? mc: Wissen Sie, ___ der Kurs heute stattfindet? | *ob | wenn | dass
+? mc: Können Sie mir sagen, wann der Zug ___? | *abfährt | fährt ab | abfahren
+? mc: Ich möchte wissen, ___ du wohnst. | *wo | ob wo | wer
+? mc: „Kommt Lea?“ → Ich weiß nicht, … | *ob Lea kommt. | wenn Lea kommt. | kommt Lea.
+? ord: Können Sie mir sagen, wo die Bibliothek ist? | Can you tell me where the library is?
+? ord: Ich weiß nicht, ob er heute kommt. | I don't know if he's coming today.
+? gap: „Wie heißt sie?“ – Ich weiß nicht, wie sie ___. | heißt
+? gap: Weißt du, ___ der Test schwer ist? (whether) | ob
+? tr: Do you know when the course begins? (Sie) | Wissen Sie, wann der Kurs beginnt? | Wissen Sie, wann der Kurs anfängt?
+? tr: I don't know if she is at home. | Ich weiß nicht, ob sie zu Hause ist.
+--- dialog In der Sprachschule | Mina wants to register for the A2 exam.
+f Frau Neumann: Guten Tag, was kann ich für Sie tun? | Hello, what can I do for you?
+f Mina: Guten Tag. Ich möchte wissen, wann die nächste A2-Prüfung ist. | Hello. I'd like to know when the next A2 exam is.
+f Frau Neumann: Am 15. Juni. Sie können sich bis Ende Mai anmelden. | On 15 June. You can register until the end of May.
+f Mina: Können Sie mir sagen, wie viel die Prüfung kostet? | Can you tell me how much the exam costs?
+f Frau Neumann: Für Kursteilnehmer 110 Euro. | 110 euros for people on our courses.
+f Mina: Ich weiß nicht, ob ich schon gut genug bin. | I don't know if I'm good enough yet.
+f Frau Neumann: Machen Sie doch unseren kostenlosen Test im Internet. | Why don't you do our free test on the internet?
+f Mina: Gute Idee. Meine Lehrerin meint, dass ich vor allem das Schreiben üben soll. | Good idea. My teacher thinks that I should practise writing above all.
+f Frau Neumann: Da hat sie sicher recht. Wir haben auch einen Prüfungskurs. | I'm sure she's right. We also have an exam course.
+f Mina: Das klingt gut. Ich melde mich gleich an! | That sounds good. I'll sign up right away!
+? mc: Bis wann kann man sich anmelden? | *bis Ende Mai | bis 15. Juni | bis Ende Juni
+? mc: Was soll Mina üben? | *Schreiben | Hören | Lesen
+? mc: Wie viel kostet die Prüfung für Mina? | *110 € | 100 € | kostenlos
+--- read So lernt man besser | 
+Viele Leute glauben, dass sie kein Talent für Sprachen haben. | Many people believe that they have no talent for languages.
+Aber die Forschung zeigt, dass gute Gewohnheiten wichtiger sind. | But research shows that good habits are more important.
+Lernen Sie lieber jeden Tag zwanzig Minuten als einmal pro Woche drei Stunden. | It's better to study twenty minutes every day than three hours once a week.
+Wiederholen Sie neue Wörter nach einem Tag, nach einer Woche und nach einem Monat. | Repeat new words after a day, after a week and after a month.
+Lesen Sie die Wörter nicht nur, sondern testen Sie sich selbst. | Don't just read the words, test yourself.
+Sprechen Sie laut, auch wenn Sie allein sind. | Speak out loud, even when you are alone.
+Haben Sie keine Angst vor Fehlern, weil man aus Fehlern lernt. | Don't be afraid of mistakes, because you learn from mistakes.
+Und ganz wichtig: Schlafen Sie genug! | And very important: get enough sleep!
+Im Schlaf speichert das Gehirn die neuen Wörter. | While you sleep, the brain stores the new words.
+? mc: Was ist besser? | *jeden Tag ein bisschen lernen | einmal pro Woche lange lernen | nur vor der Prüfung lernen
+? tf: Man soll neue Wörter nur lesen. | falsch >> Man soll sich selbst testen.
+? mc: Warum sind Fehler nicht schlimm? | *Man lernt aus Fehlern. | Niemand hört sie. | Alle machen keine Fehler.
+? mc: Was macht das Gehirn im Schlaf? | *Es speichert neue Wörter. | Es vergisst alles. | Es lernt neue Sprachen.
+--- phrases
+Können Sie mir sagen, wo das ist? | Can you tell me where that is? | می‌توانید به من بگویید آن کجاست؟
+Ich möchte mich für den Kurs anmelden. | I'd like to register for the course. | می‌خواهم برای کلاس ثبت‌نام کنم.
+Ich glaube, dass das richtig ist. | I think that's right. | فکر می‌کنم درست باشد.
+Können Sie das bitte noch einmal erklären? | Can you explain that again, please? | می‌شود دوباره توضیح دهید؟
+Ich habe eine Frage. | I have a question. | یک سؤال دارم.
+Ich habe die Prüfung bestanden! | I passed the exam! | در امتحان قبول شدم!
+Viel Erfolg! | Good luck! | موفق باشید!
+Ich drücke dir die Daumen! | I'll keep my fingers crossed for you! | برایت آرزوی موفقیت می‌کنم!
+--- write Anfrage an die Sprachschule | 45
+task: Write an email to a language school. You want to do a course.
+point: Say who you are and what level you have
+point: Ask when the course starts and what it costs (indirect questions)
+point: Ask whether there are places free
+point: Formal greeting and ending
+model: Sehr geehrte Damen und Herren, ich heiße Mina Karimi und lerne seit einem Jahr Deutsch. Ich habe das Niveau A2. Können Sie mir bitte sagen, wann der nächste B1-Kurs beginnt und wie viel er kostet? Ich möchte auch wissen, ob noch Plätze frei sind. Vielen Dank! Mit freundlichen Grüßen, Mina Karimi
+--- speak Lernen
+q: Wie lernen Sie Deutsch? | How do you learn German? | Ich lerne jeden Tag mit einer App und höre deutsche Lieder.
+q: Was finden Sie schwer? | What do you find hard? | Ich finde, dass die Artikel schwer sind.
+q: Was war Ihr Lieblingsfach in der Schule? | What was your favourite subject at school? | Mein Lieblingsfach war Biologie.
+q: Warum ist Deutsch wichtig für Sie? | Why is German important for you? | Weil ich in Deutschland arbeiten möchte.

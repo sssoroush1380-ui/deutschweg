@@ -1,0 +1,675 @@
+=== 19 | A2 | Medien und Technik | Media and technology | رسانه و فناوری | 49
+goal: phone, write emails and solve computer problems
+goal: talk about how you use media
+goal: use reflexive verbs
+--- gram reflexive | Reflexive verbs: *sich …* | فعل‌های بازتابی
+p: With many verbs the person appears twice: *Ich wasche **mich*** (I wash myself). German uses this much more than English: *sich freuen, sich treffen, sich anmelden, sich interessieren, sich ausruhen, sich beeilen*.
+fa: sich مثل «خود» است، ولی در آلمانی خیلی وقت‌ها ترجمه نمی‌شود: Ich freue mich = خوشحالم. فقط سوم‌شخص و Sie شکل sich دارند؛ بقیه همان ضمیرهای مفعولی‌اند.
+t: Person | Accusative | Dative (when there is another object)
+t: ich | Ich wasche **mich**. | Ich wasche **mir** die Hände.
+t: du | Du wäschst **dich**. | Du wäschst **dir** die Hände.
+t: er / sie / es | Er wäscht **sich**. | Er wäscht **sich** die Hände.
+t: wir | Wir waschen **uns**. | Wir waschen **uns** die Hände.
+t: ihr | Ihr wascht **euch**. | Ihr wascht **euch** die Hände.
+t: sie / Sie | Sie waschen **sich**. | Sie waschen **sich** die Hände.
+p: The pronoun stands right after the verb: *Heute treffe ich **mich** mit Lea*. The perfect always takes *haben*: *Ich **habe** mich gefreut*.
+ex: Ich interessiere mich für Musik. | I'm interested in music.
+ex: Wir treffen uns um acht. | We're meeting at eight.
+ex: Hast du dich schon angemeldet? | Have you registered yet?
+ex: Beeil dich! | Hurry up!
+ex: Ich putze mir die Zähne. | I brush my teeth.
+? gap: Ich freue ___ auf das Wochenende. | mich
+? gap: Interessierst du ___ für Sport? | dich
+? gap: Er meldet ___ für den Kurs an. | sich
+? gap: Wir treffen ___ vor dem Kino. | uns
+? gap: Habt ihr ___ gut erholt? | euch
+? gap: Bitte setzen Sie ___! | sich
+? gap: Ich putze ___ die Zähne. | mir >> There is another object (die Zähne) → dative
+? mc: Which is correct? | *Ich habe mich geärgert. | Ich bin mich geärgert. | Ich habe geärgert mich. >> Reflexive verbs always use haben.
+? mc: Du musst ___ beeilen! | *dich | dir | sich
+? ord: Heute treffe ich mich mit Olena. | Today I'm meeting Olena. (Start with "Heute")
+? tr: I'm interested in films. (Filme) | Ich interessiere mich für Filme.
+? tr: We have registered. (sich anmelden) | Wir haben uns angemeldet.
+--- dialog Der Computer spinnt | Mina phones Jonas because her laptop won't work.
+m Jonas: Weber? | Weber speaking.
+f Mina: Hallo Jonas, hier ist Mina. Hast du kurz Zeit? Mein Laptop funktioniert nicht. | Hi Jonas, it's Mina. Do you have a minute? My laptop isn't working.
+m Jonas: Was ist denn das Problem? | What's the problem?
+f Mina: Ich kann mich nicht anmelden. Der Bildschirm bleibt schwarz. | I can't log in. The screen stays black.
+m Jonas: Hast du den Akku geladen? | Have you charged the battery?
+f Mina: Ja, natürlich. Und ich habe ihn schon zweimal neu gestartet. | Yes, of course. And I've already restarted it twice.
+m Jonas: Drück mal zehn Sekunden auf den Startknopf. | Press the power button for ten seconds.
+f Mina: Moment … Ja! Jetzt geht er an! | One moment … Yes! It's coming on!
+m Jonas: Super. Speichere deine Dateien am besten auch im Internet. | Great. It's best to save your files online as well.
+f Mina: Das mache ich. Vielen Dank, du bist ein Schatz! | I'll do that. Thanks so much, you're a star!
+? mc: Was ist das Problem? | *Der Bildschirm bleibt schwarz. | Der Akku ist leer. | Das Passwort ist falsch.
+? mc: Was soll Mina drücken? | *den Startknopf | die Maus | das Passwort
+? mc: Was empfiehlt Jonas am Ende? | *Dateien im Internet speichern | einen neuen Laptop kaufen | den Akku wechseln
+--- read Eine Woche ohne Handy | 
+Lea hat ein Experiment gemacht: eine Woche ohne Smartphone. | Lea did an experiment: a week without a smartphone.
+Am ersten Tag hat sie sich furchtbar gelangweilt. | On the first day she was terribly bored.
+Sie hat immer wieder in ihre Tasche gefasst, aber da war kein Handy. | She kept reaching into her bag, but there was no phone there.
+Am zweiten Tag hat sie sich verlaufen, weil sie keine Karten-App hatte. | On the second day she got lost because she had no map app.
+Also hat sie nach dem Weg gefragt und eine nette Frau kennengelernt. | So she asked the way and met a nice woman.
+Am Ende der Woche hat sie sich ruhiger gefühlt. | At the end of the week she felt calmer.
+Sie hat zwei Bücher gelesen und besser geschlafen. | She read two books and slept better.
+Jetzt benutzt sie ihr Handy wieder, aber nicht mehr nach 21 Uhr. | Now she uses her phone again, but no longer after 9 p.m.
+Ihre Freunde ärgern sich manchmal, weil sie abends nicht antwortet! | Her friends sometimes get annoyed because she doesn't answer in the evenings!
+? mc: Wie war der erste Tag? | *langweilig | lustig | ruhig
+? mc: Warum hat Lea sich verlaufen? | *Sie hatte keine Karten-App. | Es war dunkel. | Sie hat nicht gefragt.
+? tf: Lea hat in dieser Woche schlecht geschlafen. | falsch >> Sie hat besser geschlafen.
+? mc: Was ist heute anders? | *Nach 21 Uhr benutzt sie das Handy nicht. | Sie hat kein Handy mehr. | Sie liest keine Bücher mehr.
+--- phrases
+Kann ich bitte mit Frau Berger sprechen? | Can I speak to Ms Berger, please? | می‌توانم با خانم برگر صحبت کنم؟
+Hier spricht Mina Karimi. | This is Mina Karimi speaking. | مینا کریمی هستم (پای تلفن).
+Möchten Sie eine Nachricht hinterlassen? | Would you like to leave a message? | می‌خواهید پیغام بگذارید؟
+Ich rufe später noch einmal an. | I'll call again later. | بعداً دوباره زنگ می‌زنم.
+Mein Akku ist leer. | My battery is dead. | باتری‌ام تمام شده.
+Ich habe mein Passwort vergessen. | I've forgotten my password. | رمزم را فراموش کرده‌ام.
+Können Sie mir das per E-Mail schicken? | Can you send me that by email? | می‌توانید آن را با ایمیل بفرستید؟
+Die Verbindung ist schlecht. | The connection is bad. | ارتباط ضعیف است.
+--- write Meine Medien | 40
+task: A German magazine asks: "How do you use media?" Write a short answer.
+point: Which media you use every day
+point: What you use them for
+point: What you like less, and why
+model: Ich benutze jeden Tag mein Handy. Ich lese Nachrichten, höre Musik und schreibe meinen Freunden. Am Abend sehe ich oft eine Serie auf Deutsch. Fernsehen mag ich nicht so gern, weil es zu viel Werbung gibt. Am Sonntag mache ich mein Handy aus.
+--- speak Medien
+q: Wie oft benutzen Sie Ihr Handy? | How often do you use your phone? | Ich benutze mein Handy jeden Tag, vielleicht drei Stunden.
+q: Welche App finden Sie am besten? | Which app do you think is best? | Ich finde die Karten-App am besten, weil ich mich oft verlaufe.
+q: Wofür interessieren Sie sich? | What are you interested in? | Ich interessiere mich für Musik und Medizin.
+q: Sehen Sie gern fern? | Do you like watching TV? | Nicht so gern. Ich sehe lieber Filme im Internet.
+
+=== 20 | A2 | Ämter und Bank | Offices, bank and post | ادارات، بانک و پست | 50
+goal: manage appointments at offices, the bank and the post office
+goal: make very polite requests and give advice
+goal: use zu + infinitive
+--- gram konj2 | Polite with *würde, könnte, hätte, sollte* | مؤدبانه: Konjunktiv II
+p: The **Konjunktiv II** makes requests softer (*Könnten Sie …?*), gives advice (*Du solltest …*) and expresses wishes (*Ich würde gern …*).
+fa: این شکل‌ها مؤدبانه‌ترین حالت آلمانی‌اند: Könnten Sie …? = «می‌شود لطفاً …؟»، Ich hätte gern … = «… می‌خواستم»، Du solltest … = «بهتر است …».
+t: | würde + infinitive | können | haben | sein | sollen
+t: ich, er / sie / es | würde | könnte | hätte | wäre | sollte
+t: du | würdest | könntest | hättest | wärst | solltest
+t: wir, sie / Sie | würden | könnten | hätten | wären | sollten
+t: ihr | würdet | könntet | hättet | wärt | solltet
+t: Use | Example
+t: polite request | **Könnten** Sie mir bitte helfen?
+t: ordering, wishing | Ich **hätte** gern ein Formular.
+t: wish, dream | Ich **würde** gern in Berlin wohnen.
+t: advice | Du **solltest** zum Arzt gehen.
+t: suggestion | Wir **könnten** ins Kino gehen.
+ex: Könnten Sie das bitte wiederholen? | Could you repeat that, please?
+ex: Ich hätte gern einen Termin. | I'd like an appointment.
+ex: Würden Sie bitte hier unterschreiben? | Would you sign here, please?
+ex: An deiner Stelle würde ich fragen. | In your place I would ask.
+warn: With umlaut = "would/could" (*könnte, hätte*), without umlaut = past (*konnte, hatte*). Only *sollte* and *wollte* look the same.
+? gap: ___ Sie mir bitte helfen? (können, polite) | Könnten
+? gap: Ich ___ gern ein Kilo Äpfel. (haben, polite) | hätte
+? gap: Ich ___ gern nach Japan reisen. (would) | würde
+? gap: Du ___ mehr schlafen. (sollen, advice) | solltest
+? gap: Das ___ sehr nett von Ihnen. (sein, would) | wäre
+? gap: ___ du mir dein Fahrrad leihen? (können, polite) | Könntest
+? mc: Which is the most polite? | *Könnten Sie bitte das Fenster schließen? | Schließen Sie das Fenster! | Können Sie das Fenster schließen?
+? mc: „Ich konnte nicht kommen.“ means | *I wasn't able to come. | I couldn't possibly come tomorrow. | I would come.
+? mc: Du bist krank? Du ___ zum Arzt gehen. | *solltest | hättest | wärst
+? ord: Ich würde gern in Berlin wohnen. | I'd like to live in Berlin.
+? tr: Could you repeat that, please? (Sie) | Könnten Sie das bitte wiederholen? | Könnten Sie das wiederholen, bitte?
+? tr: I would like an appointment. (hätte gern) | Ich hätte gern einen Termin.
+--- gram zuinf | *zu* + infinitive | مصدر با zu
+p: After many verbs and expressions the second verb takes **zu** and goes to the end: *Ich versuche, Deutsch **zu lernen***. With separable verbs *zu* goes in the middle: *an**zu**rufen, ein**zu**kaufen*.
+fa: بعد از فعل‌هایی مثل versuchen، vergessen، anfangen، hoffen و عبارت‌هایی مثل «es ist schwer» و «ich habe Lust» مصدر با zu می‌آید. بعد از فعل‌های وجهی هرگز zu نمی‌آید!
+t: With zu | Without zu
+t: versuchen, vergessen, anfangen, aufhören, hoffen, planen | modal verbs: Ich muss gehen.
+t: Es ist schwer / wichtig / verboten … | möchten: Ich möchte bleiben.
+t: Ich habe Lust / Zeit / Angst … | gehen: Ich gehe einkaufen.
+t: brauchen (nicht / nur): Du brauchst nicht zu kommen. | lassen, sehen, hören
+p: **um … zu** says what for: *Ich lerne Deutsch, **um** hier **zu arbeiten*** (in order to work here).
+ex: Es ist wichtig, jeden Tag zu üben. | It's important to practise every day.
+ex: Ich habe vergessen, das Formular auszufüllen. | I forgot to fill in the form.
+ex: Hast du Lust, ins Kino zu gehen? | Do you feel like going to the cinema?
+ex: Ich gehe zur Bank, um ein Konto zu eröffnen. | I'm going to the bank to open an account.
+? mc: Ich habe keine Zeit, heute ___. | *zu kochen | kochen | zu koche
+? mc: Ich muss heute ___. | *arbeiten | zu arbeiten | gearbeitet >> no zu after modal verbs
+? mc: Vergiss nicht, Lea ___! | *anzurufen | zu anrufen | an zu rufen >> zu goes inside a separable verb.
+? mc: Ich gehe zur Post, ___ ein Paket abzuholen. | *um | für | weil
+? gap: Es ist nicht leicht, eine Wohnung ___ finden. | zu
+? gap: Ich versuche, pünktlich zu ___. (sein) | sein
+? gap: Hast du Lust ___? (mitkommen + zu) | mitzukommen
+? ord: Es ist verboten, hier zu rauchen. | It is forbidden to smoke here.
+? ord: Ich habe vergessen, Milch zu kaufen. | I forgot to buy milk.
+? tr: I'm trying to learn German. | Ich versuche, Deutsch zu lernen.
+? tr: I have no time to cook. | Ich habe keine Zeit zu kochen. | Ich habe keine Zeit, zu kochen.
+--- dialog Im Bürgeramt | Olena registers her new address.
+m Beamter: Guten Morgen. Nehmen Sie bitte Platz. Was kann ich für Sie tun? | Good morning. Please take a seat. What can I do for you?
+f Olena: Guten Morgen. Ich bin umgezogen und möchte mich ummelden. | Good morning. I've moved and I'd like to register my new address.
+m Beamter: Haben Sie das Formular schon ausgefüllt? | Have you already filled in the form?
+f Olena: Ja, aber ich habe hier etwas nicht verstanden. Könnten Sie mir helfen? | Yes, but I didn't understand something here. Could you help me?
+m Beamter: Natürlich. Hier müssen Sie das Datum vom Einzug schreiben. | Of course. Here you have to write the date you moved in.
+f Olena: Ah, das war der erste März. | Ah, that was the first of March.
+m Beamter: Gut. Dann brauche ich noch Ihren Pass und das Papier vom Vermieter. | Good. Then I also need your passport and the landlord's document.
+f Olena: Oh nein, ich habe vergessen, das Papier mitzubringen! | Oh no, I forgot to bring the document!
+m Beamter: Kein Problem. Sie könnten es heute per E-Mail schicken. | No problem. You could send it by email today.
+f Olena: Das wäre super. Muss ich eine Gebühr bezahlen? | That would be great. Do I have to pay a fee?
+m Beamter: Nein, das kostet nichts. Bitte unterschreiben Sie hier. | No, it doesn't cost anything. Please sign here.
+? mc: Warum ist Olena im Bürgeramt? | *Sie ist umgezogen. | Sie braucht einen Pass. | Sie sucht eine Wohnung.
+? mc: Was hat sie vergessen? | *das Papier vom Vermieter | den Pass | das Formular
+? mc: Wie viel kostet die Ummeldung? | *nichts | zehn Euro | eine kleine Gebühr
+--- read Ein Konto eröffnen | 
+Sie sind neu in Deutschland und möchten ein Konto eröffnen? | You are new in Germany and would like to open an account?
+Zuerst sollten Sie die Preise von verschiedenen Banken vergleichen. | First you should compare the prices of different banks.
+Manche Konten sind kostenlos, andere kosten jeden Monat Geld. | Some accounts are free, others cost money every month.
+Machen Sie dann einen Termin oder eröffnen Sie das Konto online. | Then make an appointment or open the account online.
+Sie brauchen Ihren Pass und Ihre Meldebescheinigung. | You need your passport and your certificate of registration.
+Die Meldebescheinigung bekommen Sie beim Bürgeramt. | You get the certificate at the citizens' office.
+Nach einigen Tagen kommt die Karte mit der Post. | After a few days the card arrives by post.
+Die Geheimzahl kommt aus Sicherheitsgründen in einem zweiten Brief. | For security reasons the PIN comes in a second letter.
+Es ist wichtig, die Geheimzahl nie auf die Karte zu schreiben! | It's important never to write the PIN on the card!
+? mc: Was soll man zuerst machen? | *Preise vergleichen | die Karte abholen | zur Post gehen
+? tf: Alle Konten sind kostenlos. | falsch >> Nur manche Konten.
+? mc: Wo bekommt man die Meldebescheinigung? | *beim Bürgeramt | bei der Bank | bei der Post
+? mc: Warum kommen zwei Briefe? | *Das ist sicherer. | Das ist billiger. | Das geht schneller.
+--- phrases
+Ich hätte gern einen Termin. | I'd like an appointment. | یک وقت می‌خواستم.
+Welche Unterlagen brauche ich? | Which documents do I need? | چه مدارکی لازم دارم؟
+Könnten Sie mir bitte beim Formular helfen? | Could you help me with the form, please? | می‌شود لطفاً در پر کردن فرم کمکم کنید؟
+Wo muss ich unterschreiben? | Where do I have to sign? | کجا را باید امضا کنم؟
+Ich möchte ein Konto eröffnen. | I'd like to open an account. | می‌خواهم حساب باز کنم.
+Ich möchte dieses Paket in den Iran schicken. | I'd like to send this parcel to Iran. | می‌خواهم این بسته را به ایران بفرستم.
+Ich habe meine Karte verloren. | I've lost my card. | کارتم را گم کرده‌ام.
+Wie lange dauert das ungefähr? | Roughly how long does it take? | حدوداً چقدر طول می‌کشد؟
+--- write Termin verschieben | 40
+task: You can't come to your appointment at the immigration office. Write an email.
+point: Which appointment (date, time)
+point: Why you can't come
+point: Politely ask for a new appointment
+model: Sehr geehrte Damen und Herren, am Montag, dem 4. Mai, um 9 Uhr habe ich einen Termin bei Ihnen. Leider kann ich nicht kommen, weil ich im Krankenhaus arbeiten muss. Könnten Sie mir bitte einen neuen Termin geben? Am besten wäre ein Termin am Nachmittag. Vielen Dank! Mit freundlichen Grüßen, Mina Karimi
+--- speak Im Amt
+q: Was kann ich für Sie tun? | What can I do for you? | Ich möchte mich anmelden. Könnten Sie mir bitte helfen?
+q: Haben Sie Ihre Unterlagen dabei? | Do you have your documents with you? | Ja, hier sind mein Pass und das Formular.
+q: Könnten Sie morgen noch einmal kommen? | Could you come again tomorrow? | Morgen geht es leider nicht. Könnte ich am Freitag kommen?
+q: Was würden Sie gern in Deutschland machen? | What would you like to do in Germany? | Ich würde gern in einem Krankenhaus arbeiten.
+
+=== 21 | A2 | Feste und Einladungen | Celebrations and invitations | جشن‌ها و دعوت‌ها | 51
+goal: invite, congratulate and thank people
+goal: say who you give something to
+goal: give the date and describe with more endings
+--- gram datakk | Two objects: *Ich schenke dir ein Buch* | دو مفعول
+p: Verbs of giving, showing and telling have two objects: a **person in the dative** (to whom?) and a **thing in the accusative** (what?): *geben, schenken, schicken, zeigen, bringen, kaufen, erklären, empfehlen, wünschen*.
+fa: «به کسی» داتیو است و «چیزی را» آکوزاتیو: Ich schenke meiner Mutter einen Schal. ترتیب معمول: اول شخص، بعد چیز. ولی اگر چیز ضمیر باشد (es, ihn, sie) جلو می‌افتد: Ich schenke ihn meiner Mutter.
+t: Case | Subject | Verb | Object 1 | Object 2
+t: two nouns: dative first | Ich | schenke | **meiner Mutter** | einen Schal.
+t: dative pronoun | Ich | schenke | **ihr** | einen Schal.
+t: accusative pronoun goes first | Ich | schenke | **ihn** | meiner Mutter.
+t: two pronouns: accusative first | Ich | schenke | **ihn** | ihr.
+t: Dative | Masculine / Neuter | Feminine | Plural
+t: der / das / die | dem | der | den … -n
+t: mein- | meinem | meiner | meinen … -n
+ex: Ich schenke meinem Bruder ein Buch. | I'm giving my brother a book.
+ex: Kannst du mir das Salz geben? | Can you give me the salt?
+ex: Wir wünschen dir alles Gute. | We wish you all the best.
+ex: Sie zeigt den Gästen die Wohnung. | She's showing the guests the flat.
+? gap: Ich schenke ___ Vater eine Uhr. (mein) | meinem
+? gap: Sie kauft ___ Tochter ein Fahrrad. (ihr) | ihrer
+? gap: Er zeigt ___ Gästen das Haus. (die, plural) | den
+? gap: Kannst du ___ helfen? (ich) | mir
+? gap: Ich schicke ___ eine Karte. (er) | ihm
+? mc: Was schenkst du ___ Eltern? | *deinen | deine | deiner
+? mc: Das Buch? Ich gebe ___ morgen. | *es dir | dir es | dich es >> two pronouns: accusative first
+? mc: Ich schenke ___ einen Ring. | *meiner Frau | meine Frau | meinen Frau
+? ord: Ich schenke meiner Schwester eine Tasche. // Meiner Schwester schenke ich eine Tasche. | I'm giving my sister a bag.
+? tr: I'm giving my mother flowers. (schenken) | Ich schenke meiner Mutter Blumen.
+? tr: Can you show me the photo? (du) | Kannst du mir das Foto zeigen?
+--- gram dates | Dates and adjective endings in the dative | تاریخ و پایان صفت در داتیو
+p: Ordinal numbers: up to 19 add **-te**, from 20 add **-ste**. Irregular: *erste, dritte, siebte, achte*. After *am* the ending is **-n**: *am drit**ten** Mai*.
+p: In the **dative every adjective ends in -en**: with *dem, der, den, einem, meiner*, always. That's the easiest box in the whole table!
+fa: در داتیو بعد از هر آرتیکلی پایان صفت همیشه -en است: mit meinem neuen Auto، in der kleinen Stadt. برای تاریخ هم: am ersten Mai.
+t: Number | Heute ist der … | am … (on the …)
+t: 1. | der erste Mai | am ersten Mai
+t: 3. | der dritte Mai | am dritten Mai
+t: 7. | der siebte Mai | am siebten Mai
+t: 12. | der zwölfte Mai | am zwölften Mai
+t: 21. | der einundzwanzigste Mai | am einundzwanzigsten Mai
+t: Dative | Masculine / Neuter | Feminine | Plural
+t: adjective | mit dem klein**en** Hund, in einem groß**en** Haus | mit meiner best**en** Freundin | mit guten Freunde**n**
+ex: Mein Geburtstag ist am zwölften Juli. | My birthday is on the twelfth of July.
+ex: Heute ist der erste Januar. | Today is the first of January.
+ex: Ich feiere mit meinen besten Freunden. | I'm celebrating with my best friends.
+ex: Wir wohnen in einem alten Haus. | We live in an old house.
+? gap: Heute ist der ___ Mai. (1.) | erste
+? gap: Ich habe am ___ Juli Geburtstag. (3.) | dritten
+? gap: Die Party ist am ___ Dezember. (20.) | zwanzigsten
+? gap: Wir feiern in einem ___ Restaurant. (klein) | kleinen
+? gap: Sie kommt mit ihrer ___ Schwester. (jung → jünger-) | jüngeren
+? gap: Ich fahre mit dem ___ Auto. (neu) | neuen
+? mc: 7. = der ___ | *siebte | siebenzigste | siebenste
+? mc: Er hilft den ___ Leuten. | *alten | alte | alter
+? mc: „am 24.12.“ = am … | *vierundzwanzigsten Dezember | vierundzwanzigste Dezember | vierundzwanzigten Dezember
+? tr: My birthday is on the first of May. | Mein Geburtstag ist am ersten Mai. | Ich habe am ersten Mai Geburtstag.
+? tr: Today is the third of June. | Heute ist der dritte Juni.
+--- gram ja-doch | *doch, mal, denn, ja* and answers | ذره‌های کوچک
+p: Germans sprinkle little words into spoken sentences. They have no real translation but change the tone. You don't have to use them now, only recognise them.
+fa: این کلمه‌های کوچک لحن را عوض می‌کنند. مهم‌ترینش doch است: پاسخ «چرا!» به سؤال منفی: Kommst du nicht? – Doch!
+t: Word | Tone | Example
+t: mal | makes a request friendly | Komm mal her!
+t: doch | encourages, or reminds | Komm doch mit!
+t: denn | friendly interest in a question | Was machst du denn hier?
+t: ja | we both know this | Du bist ja schon da!
+t: Doch! | "yes" after a negative question | Hast du keinen Hunger? – Doch!
+ex: Setz dich doch! | Do sit down!
+ex: Was ist denn los? | What's the matter, then?
+ex: Magst du keinen Kuchen? – Doch, sehr gern! | Don't you like cake? – Yes, I do, very much!
+? mc: Hast du keine Zeit? – ___, ich habe Zeit! | *Doch | Ja | Nein
+? mc: Hast du Zeit? – ___, ich habe Zeit! | *Ja | Doch | Nein
+? mc: Make it friendlier: „Komm ___ mit!“ | *doch | denn | ja
+? mc: Was machst du ___ hier? | *denn | doch mal | ja
+? mc: Guck ___, ein Reh! | *mal | denn | nein
+? ord: Komm doch zu meiner Party! | Do come to my party!
+--- dialog Die Geburtstagsparty | Mina celebrates her birthday.
+f Lea: Alles Gute zum Geburtstag, Mina! Das ist für dich. | Happy birthday, Mina! This is for you.
+f Mina: Oh, danke! Darf ich es gleich auspacken? | Oh, thank you! May I open it right away?
+m Jonas: Klar! Es ist von uns allen. | Sure! It's from all of us.
+f Mina: Ein Kochbuch und ein warmer Schal! Ihr seid so lieb! | A cookbook and a warm scarf! You're so kind!
+m Carlos: Hier, ich habe dir einen spanischen Kuchen gebacken. | Here, I've baked you a Spanish cake.
+f Mina: Der sieht ja toll aus! Setzt euch doch. Was möchtet ihr trinken? | It looks great! Do sit down. What would you like to drink?
+f Olena: Ich nehme einen Saft. Wie alt wirst du denn heute? | I'll have a juice. How old are you today?
+f Mina: Neunundzwanzig! Nächstes Jahr gibt es eine große Party. | Twenty-nine! Next year there'll be a big party.
+m Jonas: Dann feiern wir am zwölften Juli bei uns im Garten. | Then we'll celebrate on the twelfth of July in our garden.
+f Lea: Und jetzt singen wir! | And now let's sing!
+? mc: Was bekommt Mina von Lea und Jonas? | *ein Kochbuch und einen Schal | einen Kuchen | ein Handy
+? mc: Wer hat den Kuchen gebacken? | *Carlos | Olena | Jonas
+? mc: Wann hat Mina Geburtstag? | *am 12. Juli | am 2. Juli | am 12. Juni
+--- read Nouruz in Leipzig | 
+Am zwanzigsten oder einundzwanzigsten März beginnt für uns das neue Jahr. | For us the new year begins on the twentieth or twenty-first of March.
+Das Fest heißt Nouruz und bedeutet „neuer Tag“. | The festival is called Nowruz and means "new day".
+Vor dem Fest putzen wir die ganze Wohnung. | Before the festival we clean the whole flat.
+Auf einem schönen Tisch stehen sieben Dinge. | Seven things stand on a beautiful table.
+Alle beginnen im Persischen mit dem Buchstaben S, zum Beispiel Äpfel und Knoblauch. | In Persian they all begin with the letter S, for example apples and garlic.
+Dieses Jahr habe ich meinen deutschen Freunden das Fest gezeigt. | This year I showed the festival to my German friends.
+Ich habe Fisch mit Kräuterreis gekocht, und allen hat es geschmeckt. | I cooked fish with herb rice, and everybody liked it.
+Den Kindern geben wir ein bisschen Geld. | We give the children a little money.
+Am dreizehnten Tag machen alle ein Picknick in der Natur. | On the thirteenth day everyone has a picnic in the countryside.
+Das haben wir auch in Leipzig gemacht, aber leider hat es geregnet! | We did that in Leipzig too, but unfortunately it rained!
+? mc: Was bedeutet „Nouruz“? | *neuer Tag | neues Jahr | sieben Dinge
+? mc: Was macht man vor dem Fest? | *die Wohnung putzen | ein Picknick machen | Geld sparen
+? mc: Wer bekommt Geld? | *die Kinder | die Großeltern | die Nachbarn
+? tf: Am dreizehnten Tag bleiben alle zu Hause. | falsch >> Alle machen ein Picknick.
+--- phrases
+Herzlichen Glückwunsch zum Geburtstag! | Happy birthday! | تولدت مبارک!
+Alles Gute! | All the best! | با بهترین آرزوها!
+Frohe Weihnachten und ein gutes neues Jahr! | Merry Christmas and a happy New Year! | کریسمس مبارک و سال نو خوبی داشته باشید!
+Ich möchte dich herzlich einladen. | I'd like to invite you. | می‌خواهم صمیمانه دعوتت کنم.
+Vielen Dank für die Einladung! | Thank you for the invitation! | خیلی ممنون برای دعوت!
+Kann ich etwas mitbringen? | Can I bring something? | چیزی بیاورم؟
+Zum Wohl! / Prost! | Cheers! | به سلامتی!
+Das wäre doch nicht nötig gewesen! | You shouldn't have! | لازم نبود زحمت بکشید!
+--- write Eine Einladung | 45
+task: Invite your friends to a party.
+point: What you are celebrating
+point: Date, time and place
+point: What the guests should bring
+point: Ask them to reply by a certain date
+model: Liebe Freunde, ich werde dreißig! Das möchte ich mit euch feiern. Die Party ist am Samstag, dem 12. Juli, um 18 Uhr bei mir im Garten. Bringt bitte einen Salat oder Musik mit. Könnt ihr mir bis zum 5. Juli antworten? Ich freue mich auf euch! Eure Mina
+--- speak Feste
+q: Wann haben Sie Geburtstag? | When is your birthday? | Ich habe am dritten April Geburtstag.
+q: Wie feiern Sie Ihren Geburtstag? | How do you celebrate your birthday? | Ich lade Freunde ein und wir essen zusammen.
+q: Was schenken Sie Ihrer Mutter? | What do you give your mother? | Ich schenke meiner Mutter Blumen und ein Buch.
+q: Welches Fest ist in Ihrem Land wichtig? | Which festival is important in your country? | Bei uns ist Nouruz sehr wichtig. Das ist das neue Jahr.
+
+=== 22 | A2 | Gefühle und Meinungen | Feelings, opinions and character | احساسات و نظرها | 52,35
+goal: describe people and talk about feelings
+goal: give your opinion, agree and disagree
+goal: use verbs with fixed prepositions
+--- gram verbprep | Verbs with prepositions, *worauf* and *darauf* | فعل با حرف‌اضافهٔ ثابت
+p: Many verbs have a fixed partner preposition. It often differs from English, so learn verb + preposition + case together, like a phone number.
+fa: این حرف‌اضافه‌ها ثابت‌اند و باید با فعل حفظ شوند: warten auf (منتظرِ)، denken an (فکر کردن به)، sich freuen auf (چیزی در آینده) و über (چیزی که هست).
+t: Verb | Preposition + case | Meaning
+t: warten | auf + Akk. | wait for
+t: sich freuen | auf + Akk. / über + Akk. | look forward to / be happy about
+t: denken | an + Akk. | think of
+t: sich interessieren | für + Akk. | be interested in
+t: sprechen, sich ärgern | über + Akk. | talk about, be annoyed about
+t: sich kümmern, bitten | um + Akk. | take care of, ask for
+t: Angst haben | vor + Dat. | be afraid of
+t: träumen, erzählen | von + Dat. | dream of, tell about
+t: telefonieren, sprechen, anfangen | mit + Dat. | phone, talk to, begin with
+p: Asking about a **thing**: *wo(r)-* + preposition: ***Worauf** wartest du?* The answer: ***Darauf** warte ich auch.* Asking about a **person**: preposition + *wen/wem*: ***Auf wen** wartest du?*
+ex: Ich warte auf den Bus. | I'm waiting for the bus.
+ex: Worüber sprecht ihr? | What are you talking about?
+ex: Sie freut sich auf den Urlaub. | She's looking forward to the holiday.
+ex: Hast du Angst vor der Prüfung? | Are you afraid of the exam?
+? gap: Wir warten ___ den Zug. | auf
+? gap: Ich interessiere mich ___ Kunst. | für
+? gap: Denkst du oft ___ deine Familie? | an
+? gap: Er hat Angst ___ Hunden. | vor
+? gap: Ich träume ___ einem Haus am Meer. | von
+? gap: Sie ärgert sich ___ den Lärm. | über
+? mc: ___ wartest du? – Auf den Bus. | *Worauf | Wofür | Auf wen
+? mc: ___ wartest du? – Auf Jonas. | *Auf wen | Worauf | Wen >> person → preposition + wen
+? mc: ___ interessierst du dich? – Für Musik. | *Wofür | Worauf | Woran
+? mc: Danke für das Geschenk! Ich freue mich sehr ___. (it's already here) | *darüber | darauf | davon
+? tr: I'm waiting for my sister. | Ich warte auf meine Schwester.
+? tr: I'm looking forward to the weekend. | Ich freue mich auf das Wochenende. | Ich freue mich aufs Wochenende.
+--- gram connectors2 | *deshalb, trotzdem, obwohl* | بنابراین، با این حال، اگرچه
+p: **deshalb** (therefore) and **trotzdem** (nevertheless) are adverbs: they fill position 1, so the verb follows **immediately**. **obwohl** (although) is a conjunction: the verb goes to the **end**.
+fa: بعد از deshalb و trotzdem بلافاصله فعل می‌آید (…, deshalb bleibe ich …). اما obwohl مثل weil فعل را به آخر می‌فرستد.
+t: Word | Structure | Example
+t: deshalb (= deswegen, darum) | verb comes next | Ich bin müde, deshalb **gehe** ich ins Bett.
+t: trotzdem | verb comes next | Ich bin müde, trotzdem **lerne** ich.
+t: obwohl | verb at the end | Ich lerne, obwohl ich müde **bin**.
+t: sonst (otherwise) | verb comes next | Beeil dich, sonst **kommen** wir zu spät.
+ex: Es regnet, deshalb nehme ich den Schirm. | It's raining, so I'm taking the umbrella.
+ex: Er ist krank, trotzdem arbeitet er. | He's ill, but he's working anyway.
+ex: Obwohl die Wohnung klein ist, gefällt sie mir. | Although the flat is small, I like it.
+? mc: Ich habe Hunger, ___ koche ich etwas. | *deshalb | trotzdem | obwohl
+? mc: Das Auto ist alt, ___ fährt es gut. | *trotzdem | deshalb | obwohl
+? mc: Sie geht zur Arbeit, ___ sie Fieber hat. | *obwohl | weil | trotzdem
+? mc: Ich lerne viel, ___ ich die Prüfung bestehen möchte. | *weil | deshalb | obwohl
+? mc: Which is correct? | *Es ist kalt, deshalb trage ich eine Jacke. | Es ist kalt, deshalb ich trage eine Jacke. | Es ist kalt, deshalb ich eine Jacke trage.
+? ord: Er ist müde, trotzdem geht er joggen. | He's tired; he goes jogging anyway.
+? ord: Ich mag den Film, obwohl er sehr lang ist. // Obwohl er sehr lang ist, mag ich den Film. | I like the film although it's very long.
+? gap: Beeil dich, ___ verpassen wir den Zug! | sonst
+? gap: Obwohl es regnet, ___ wir spazieren. (gehen) | gehen
+? tr: I'm ill, therefore I'm staying at home. | Ich bin krank, deshalb bleibe ich zu Hause. | Ich bin krank, deswegen bleibe ich zu Hause. | Ich bin krank, darum bleibe ich zu Hause.
+--- dialog Was ist denn los? | Lea notices that Mina is sad.
+f Lea: Mina, du siehst traurig aus. Was ist denn los? | Mina, you look sad. What's the matter?
+f Mina: Ach, ich habe heute Heimweh. Ich denke oft an meine Familie. | Oh, I'm homesick today. I often think of my family.
+f Lea: Das kann ich gut verstehen. Hast du mit ihnen gesprochen? | I can well understand that. Have you talked to them?
+f Mina: Ja, gestern. Trotzdem vermisse ich sie sehr. | Yes, yesterday. I still miss them a lot.
+f Lea: Und wie läuft es im Krankenhaus? | And how is it going at the hospital?
+f Mina: Gut, obwohl ich nicht immer alles verstehe. Die Kollegen sprechen so schnell! | Well, although I don't always understand everything. My colleagues talk so fast!
+f Lea: Ich finde, du sprichst schon super Deutsch. Du kannst stolz auf dich sein! | I think you already speak great German. You can be proud of yourself!
+f Mina: Meinst du wirklich? | Do you really think so?
+f Lea: Klar! Weißt du was? Heute Abend kochen wir zusammen etwas Persisches. | Of course! You know what? Tonight we'll cook something Persian together.
+f Mina: Darauf freue ich mich! Danke, Lea. | I'm looking forward to that! Thank you, Lea.
+? mc: Warum ist Mina traurig? | *Sie hat Heimweh. | Sie ist krank. | Sie hat Streit mit Lea.
+? mc: Was ist im Krankenhaus schwer? | *Die Kollegen sprechen schnell. | Die Arbeit ist langweilig. | Die Kollegen sind unfreundlich.
+? mc: Was machen sie heute Abend? | *Sie kochen zusammen. | Sie gehen ins Restaurant. | Sie telefonieren mit der Familie.
+--- read Stadt oder Land? | 
+In unserem Forum fragen wir: Lebt man besser in der Stadt oder auf dem Land? | In our forum we ask: is it better to live in the city or in the country?
+Paul, 34: Ich bin für das Landleben. | Paul, 34: I'm in favour of country life.
+Die Luft ist sauber und die Kinder können draußen spielen. | The air is clean and the children can play outside.
+Allerdings brauche ich jeden Tag das Auto, darüber ärgere ich mich. | However, I need the car every day; that annoys me.
+Aylin, 26: Meiner Meinung nach ist die Stadt viel interessanter. | Aylin, 26: In my opinion the city is much more interesting.
+Es gibt Kinos, Cafés und viele Menschen aus der ganzen Welt. | There are cinemas, cafés and many people from all over the world.
+Die Wohnungen sind teuer, trotzdem möchte ich nicht umziehen. | The flats are expensive, but I still don't want to move.
+Herr Vogt, 71: Ich habe lange auf dem Dorf gelebt. | Mr Vogt, 71: I lived in a village for a long time.
+Jetzt wohne ich in der Stadt, weil es hier mehr Ärzte gibt. | Now I live in the city because there are more doctors here.
+Obwohl es lauter ist, bin ich zufrieden. | Although it is louder, I'm content.
+? mc: Worüber ärgert sich Paul? | *Er braucht immer das Auto. | Die Luft ist schlecht. | Die Wohnungen sind teuer.
+? mc: Warum möchte Aylin in der Stadt bleiben? | *Dort ist es interessanter. | Es ist billiger. | Es ist ruhiger.
+? mc: Warum ist Herr Vogt umgezogen? | *In der Stadt gibt es mehr Ärzte. | Das Dorf war zu laut. | Seine Kinder wohnen dort.
+? tf: Herr Vogt ist in der Stadt unglücklich. | falsch >> Er ist zufrieden.
+--- phrases
+Ich bin der Meinung, dass das stimmt. | I am of the opinion that that's true. | من بر این نظرم که درست است.
+Meiner Meinung nach ist das falsch. | In my opinion that's wrong. | به نظر من این غلط است.
+Da hast du recht. | You're right about that. | در این مورد حق با توست.
+Das sehe ich anders. | I see that differently. | نظر من فرق دارد.
+Was hältst du davon? | What do you think of it? | نظرت در این باره چیست؟
+Ich bin stolz auf dich. | I'm proud of you. | به تو افتخار می‌کنم.
+Mach dir keine Sorgen! | Don't worry! | نگران نباش!
+Das tut mir leid. | I'm sorry (about that). | متأسفم.
+--- write Meine Meinung | 50
+task: Write a comment in a forum: is it better to live in the city or in the country?
+point: Say what your opinion is
+point: Give two reasons (weil / deshalb)
+point: Name one disadvantage (trotzdem / obwohl)
+model: Meiner Meinung nach ist das Leben in der Stadt besser, weil es mehr Arbeit und viele Geschäfte gibt. Ich gehe gern ins Kino, deshalb brauche ich eine große Stadt. Die Mieten sind leider hoch, trotzdem möchte ich hier bleiben. Auf dem Land ist es schön ruhig, aber für mich ist es ein bisschen langweilig.
+--- speak Meinungen
+q: Lebt man besser in der Stadt oder auf dem Land? | Is it better to live in the city or in the country? | Ich finde die Stadt besser, weil es dort mehr Arbeit gibt.
+q: Wie ist Ihr bester Freund oder Ihre beste Freundin? | What is your best friend like? | Er ist sehr lustig, ehrlich und immer freundlich.
+q: Worauf freuen Sie sich? | What are you looking forward to? | Ich freue mich auf den Urlaub im Sommer.
+q: Worüber ärgern Sie sich manchmal? | What are you sometimes annoyed about? | Ich ärgere mich über unpünktliche Busse.
+
+=== 23 | A2 | Früher und heute | Past, change and plans | گذشته و امروز | 53
+goal: read stories written in the simple past
+goal: talk about childhood with als and wenn
+goal: talk about plans and predictions with werden
+--- gram praeteritum | The simple past (Präteritum) | گذشتهٔ ساده
+p: In stories, newspapers and reports you will meet the **Präteritum**: *er ging, sie kam, es gab*. When speaking, Germans use the Perfekt instead (except *war, hatte* and modals). At A2 you must above all **understand** it.
+fa: Präteritum زبان کتاب و روزنامه است؛ در گفتگو Perfekt می‌گوییم. در سطح A2 مهم این است که آن را بشناسید: ging = رفت، kam = آمد، sah = دید. شکل ich و er یکی است.
+t: | regular: machen | irregular: gehen | mixed: denken
+t: ich, er / sie / es | mach**te** | ging | dach**te**
+t: du | machtest | gingst | dachtest
+t: wir, sie / Sie | machten | gingen | dachten
+t: ihr | machtet | gingt | dachtet
+t: Common irregular forms | |
+t: kommen → kam | sehen → sah | geben → gab
+t: finden → fand | nehmen → nahm | sprechen → sprach
+t: fahren → fuhr | schreiben → schrieb | bleiben → blieb
+t: essen → aß | lesen → las | werden → wurde
+ex: Es war einmal ein König. | Once upon a time there was a king.
+ex: Früher gab es keine Handys. | There used to be no mobile phones.
+ex: Sie kam nach Hause und machte das Licht an. | She came home and switched on the light.
+? mc: *ging* comes from | *gehen | geben | gießen
+? mc: *sah* comes from | *sehen | sagen | sein
+? mc: *kam* comes from | *kommen | können | kennen
+? mc: *blieb* comes from | *bleiben | lieben | glauben
+? mc: *wurde* comes from | *werden | wollen | wissen
+? gap: Früher ___ es hier ein Kino. (geben) | gab
+? gap: Er ___ in Berlin und arbeitete viel. (wohnen) | wohnte
+? gap: Sie ___ einen Brief. (schreiben) | schrieb
+? gap: Wir ___ mit dem Zug nach Wien. (fahren) | fuhren
+? mc: In einem Gespräch mit Freunden sagt man meistens: | *Ich bin nach Hause gegangen. | Ich ging nach Hause. | Ich gehe nach Hause gestern.
+? tr: There used to be no internet. (Früher …, es gab) | Früher gab es kein Internet.
+--- gram als | *als* or *wenn*? | als یا wenn؟
+p: For the past, German has two words for "when": **als** for a **single event or period** in the past, **wenn** for something **repeated** (and for present and future).
+fa: als برای یک بار (یا یک دوره) در گذشته: «وقتی بچه بودم» = Als ich ein Kind war. wenn برای تکرار: «هر وقت مریض می‌شدم» = Immer wenn ich krank war.
+t: Situation | Word | Example
+t: once in the past | **als** | Als ich nach Leipzig kam, kannte ich niemanden.
+t: a period in the past | **als** | Als ich ein Kind war, wohnten wir auf dem Land.
+t: every time, in the past | **wenn** | (Immer) wenn ich Oma besuchte, gab es Kuchen.
+t: present and future | **wenn** | Wenn ich Zeit habe, rufe ich dich an.
+t: question | **wann** | Wann kommst du?
+ex: Als ich klein war, hatte ich einen Hund. | When I was little I had a dog.
+ex: Immer wenn es regnete, spielten wir drinnen. | Whenever it rained we played inside.
+? mc: ___ ich zehn war, bin ich umgezogen. | *Als | Wenn | Wann
+? mc: Immer ___ ich krank war, hat meine Mutter Suppe gekocht. | *wenn | als | wann
+? mc: ___ ich morgen Zeit habe, helfe ich dir. | *Wenn | Als | Wann
+? mc: ___ beginnt der Film? | *Wann | Wenn | Als
+? mc: ___ ich gestern nach Hause kam, war niemand da. | *Als | Wenn | Wann
+? gap: ___ ich ein Kind war, konnte ich nicht schwimmen. | Als
+? gap: Ich weiß nicht, ___ er kommt. | wann | ob
+? ord: Als ich klein war, wollte ich Arzt werden. // Ich wollte Arzt werden, als ich klein war. | When I was little I wanted to be a doctor.
+? tr: When I was a child, I had a cat. | Als ich ein Kind war, hatte ich eine Katze.
+--- gram werden | *werden*: become and future | شدن و آینده
+p: **werden** has two jobs. Alone it means **to become / get**: *Es **wird** kalt*. With an infinitive at the end it makes the **future**: *Ich **werde** dich **anrufen***.
+fa: werden به‌تنهایی یعنی «شدن»: Ich werde Arzt = دکتر می‌شوم. با مصدر = آینده: Ich werde dich anrufen = به تو زنگ خواهم زد. ولی برای قرارهای معمولی همان زمان حال با morgen کافی است.
+t: Person | werden | become | future
+t: ich | werde | Ich werde müde. | Ich werde viel lernen.
+t: du | wirst | Du wirst 30! | Du wirst das schaffen.
+t: er / sie / es | wird | Es wird dunkel. | Es wird regnen.
+t: wir | werden | Wir werden Eltern. | Wir werden sehen.
+t: ihr | werdet | Ihr werdet nass! | Ihr werdet Spaß haben.
+t: sie / Sie | werden | Sie werden älter. | Sie werden umziehen.
+p: Use the *werden* future for predictions, promises and plans. For everything with a time word the present is normal: *Morgen **fahre** ich nach Köln*.
+ex: Mina wird Ärztin. | Mina is going to be a doctor.
+ex: Morgen wird es regnen. | It will rain tomorrow.
+ex: Ich werde dir helfen. | I will help you.
+warn: English "I will" = *ich **werde***, not *ich will* (= I want).
+? gap: Es ___ kalt. (werden) | wird
+? gap: Was ___ du später machen? (werden) | wirst
+? gap: Ich ___ dich morgen anrufen. (werden) | werde
+? gap: Meine Schwester ___ Lehrerin. (werden) | wird
+? gap: Wir ___ das schaffen! (werden) | werden
+? mc: "I will help you." | *Ich werde dir helfen. | Ich will dir helfen. | Ich wurde dir helfen.
+? mc: „Es wird dunkel“ means | *It is getting dark. | It was dark. | It wants to be dark.
+? ord: Nächstes Jahr werde ich in Berlin arbeiten. // Ich werde nächstes Jahr in Berlin arbeiten. | Next year I will work in Berlin.
+? tr: It will rain tomorrow. | Morgen wird es regnen. | Es wird morgen regnen.
+? tr: I want to become a doctor. (Arzt) | Ich will Arzt werden. | Ich möchte Arzt werden.
+--- dialog Als ich klein war … | Frau Berger tells the class about her childhood.
+m Carlos: Frau Berger, wie war das Leben, als Sie ein Kind waren? | Ms Berger, what was life like when you were a child?
+f Frau Berger: Ganz anders! Ich bin in einem kleinen Dorf in der DDR aufgewachsen. | Completely different! I grew up in a small village in East Germany.
+f Mina: Hatten Sie einen Fernseher? | Did you have a television?
+f Frau Berger: Ja, aber wir durften nur am Wochenende fernsehen. | Yes, but we were only allowed to watch at the weekend.
+f Frau Berger: Wenn das Wetter schön war, spielten wir immer draußen. | Whenever the weather was nice we always played outside.
+m Carlos: Und was wollten Sie werden? | And what did you want to be?
+f Frau Berger: Tierärztin! Aber als ich achtzehn war, kam alles anders. | A vet! But when I was eighteen everything turned out differently.
+f Mina: Warum? Was ist passiert? | Why? What happened?
+f Frau Berger: 1989 fiel die Mauer. Plötzlich konnte ich reisen! | In 1989 the Wall fell. Suddenly I could travel!
+f Frau Berger: Ich fuhr nach Spanien, lernte Sprachen und wurde Lehrerin. | I went to Spain, learned languages and became a teacher.
+m Carlos: Zum Glück für uns! | Luckily for us!
+? mc: Wo ist Frau Berger aufgewachsen? | *in einem Dorf | in Berlin | in Spanien
+? mc: Wann durfte sie fernsehen? | *nur am Wochenende | jeden Abend | nie
+? mc: Was wollte sie als Kind werden? | *Tierärztin | Lehrerin | Pilotin
+--- read Der arme Bauer und die Uhr | 
+Es war einmal ein armer Bauer. Er lebte allein in einem kleinen Haus. | Once upon a time there was a poor farmer. He lived alone in a small house.
+Eines Tages fand er auf dem Feld eine alte goldene Uhr. | One day he found an old gold watch in the field.
+Er ging in die Stadt und wollte sie verkaufen. | He went to the city and wanted to sell it.
+Der erste Händler gab ihm nur fünf Münzen dafür. | The first merchant offered him only five coins for it.
+„Diese Uhr geht ja nicht“, sagte er. | "This watch doesn't work," he said.
+Der Bauer dachte nach und nahm das Geld nicht. | The farmer thought about it and didn't take the money.
+Er besuchte einen alten Uhrmacher und erzählte ihm alles. | He visited an old watchmaker and told him everything.
+Der Uhrmacher öffnete die Uhr und sah ein kleines Papier. | The watchmaker opened the watch and saw a small piece of paper.
+Auf dem Papier stand: „Wer Geduld hat, hat Zeit.“ | On the paper it said: "Whoever has patience has time."
+Der Bauer lachte, behielt die Uhr und lernte beim Uhrmacher den Beruf. | The farmer laughed, kept the watch and learned the trade from the watchmaker.
+Als der alte Mann starb, bekam der Bauer das Geschäft. | When the old man died, the farmer got the shop.
+? mc: Was fand der Bauer? | *eine Uhr | Geld | einen Brief
+? mc: Was machte er mit den fünf Münzen? | *Er nahm sie nicht. | Er kaufte eine Uhr. | Er gab sie dem Uhrmacher.
+? mc: Wo war das Papier? | *in der Uhr | im Haus | auf dem Feld
+? mc: Was wurde der Bauer am Ende? | *Uhrmacher | Händler | König
+--- phrases
+Früher war alles anders. | Everything used to be different. | قدیم‌ها همه‌چیز فرق داشت.
+Als Kind habe ich auf dem Land gelebt. | As a child I lived in the country. | در کودکی در روستا زندگی می‌کردم.
+Damals gab es noch kein Internet. | Back then there was no internet yet. | آن زمان هنوز اینترنت نبود.
+Ich erinnere mich gut daran. | I remember it well. | خوب به یاد دارم.
+Was sind deine Pläne für die Zukunft? | What are your plans for the future? | برنامه‌ات برای آینده چیست؟
+Du wirst das schaffen! | You'll manage it! | از پسش برمی‌آیی!
+Es wird schon klappen. | It'll work out. | درست می‌شود.
+Das ist schon lange her. | That was a long time ago. | خیلی وقت پیش بود.
+--- write Als ich ein Kind war | 50
+task: Write about your childhood and about your plans.
+point: Where you lived and what it was like
+point: What you often did (immer wenn …)
+point: What you wanted to be
+point: What you will do next year
+model: Als ich ein Kind war, wohnten wir in einem Haus mit Garten. Immer wenn es warm war, spielte ich mit meinem Bruder draußen. Ich wollte Fußballspieler werden. Später habe ich Medizin studiert. Nächstes Jahr werde ich die B1-Prüfung machen und eine Stelle in Deutschland suchen.
+--- speak Früher und morgen
+q: Wo haben Sie als Kind gewohnt? | Where did you live as a child? | Als Kind habe ich in Teheran gewohnt.
+q: Was haben Sie als Kind gern gespielt? | What did you like playing as a child? | Ich habe gern Fußball gespielt.
+q: Was wollten Sie werden, als Sie klein waren? | What did you want to be when you were little? | Als ich klein war, wollte ich Arzt werden.
+q: Was sind Ihre Pläne für das nächste Jahr? | What are your plans for next year? | Nächstes Jahr werde ich in Deutschland arbeiten.
+
+=== 24 | A2 | Auf dem Weg zu B1 | Bringing it all together | جمع‌بندی و راه B1 | 54,55,57
+goal: describe people and things with relative clauses
+goal: understand simple passive sentences and long words
+goal: get ready for the A2 exam
+--- gram relative | Relative clauses | جملهٔ موصولی
+p: A relative clause says more about a noun: *the man **who lives here***. The relative pronoun looks like *der, die, das*. Its **gender** comes from the noun before the comma, its **case** from its job inside the clause. The verb goes to the **end**.
+fa: معادل «که»: «مردی که اینجا زندگی می‌کند» = der Mann, der hier wohnt. جنس از اسم قبلی می‌آید، حالت از نقشِ داخل جمله. ویرگول‌ها اجباری‌اند.
+t: | Masculine | Neuter | Feminine | Plural
+t: Nominative (who does it) | der | das | die | die
+t: Accusative (object) | den | das | die | die
+t: Dative | dem | dem | der | denen
+t: Job in the clause | Example
+t: subject | Das ist der Arzt, **der** mir geholfen hat.
+t: object | Das ist der Film, **den** ich gesehen habe.
+t: after a preposition | Das ist die Kollegin, mit **der** ich arbeite.
+ex: Die Frau, die dort steht, ist meine Lehrerin. | The woman standing there is my teacher.
+ex: Das ist das Buch, das ich dir empfohlen habe. | That's the book I recommended to you.
+ex: Der Kollege, den ich angerufen habe, war nicht da. | The colleague I called wasn't there.
+warn: English often drops the pronoun ("the book I read"), German never does.
+? mc: Das ist der Mann, ___ hier arbeitet. | *der | den | dem >> subject → nominative
+? mc: Das ist der Mann, ___ ich gestern gesehen habe. | *den | der | dem >> object → accusative
+? mc: Die Frau, ___ neben uns wohnt, ist nett. | *die | der | das
+? mc: Das Handy, ___ ich gekauft habe, ist kaputt. | *das | den | die
+? mc: Die Leute, ___ hier wohnen, sind freundlich. | *die | der | denen
+? mc: Das ist die Freundin, mit ___ ich nach Wien fahre. | *der | die | dem >> mit → dative feminine
+? gap: Der Bus, ___ um acht fährt, ist immer voll. | der
+? gap: Der Film, ___ wir gesehen haben, war toll. | den
+? ord: Das ist das Restaurant, das ich dir empfohlen habe. | That's the restaurant I recommended to you.
+? tr: The woman who lives here is a doctor. (Ärztin) | Die Frau, die hier wohnt, ist Ärztin.
+--- gram passive | Understanding the passive | مجهول
+p: In the passive the action matters, not the person: *The door **is opened***. German uses **werden + past participle**. You find it in signs, instructions and news.
+fa: مجهول = werden + اسم مفعول: Hier wird Deutsch gesprochen = اینجا آلمانی صحبت می‌شود. در A2 کافی است آن را بفهمید؛ در گفتگو معمولاً man می‌گویند.
+t: Active | With man | Passive
+t: Der Mechaniker repariert das Auto. | Man repariert das Auto. | Das Auto **wird repariert**.
+t: Die Kinder essen die Äpfel. | Man isst die Äpfel. | Die Äpfel **werden gegessen**.
+t: past | | Das Haus **wurde** 1900 **gebaut**.
+p: Three uses of *werden*: *Ich werde **Arzt*** (become), *Ich werde **kommen*** (future, infinitive), *Ich werde **untersucht*** (passive, participle).
+ex: Hier wird Deutsch gesprochen. | German is spoken here.
+ex: Die Zimmer werden jeden Tag geputzt. | The rooms are cleaned every day.
+ex: Das Museum wird um 18 Uhr geschlossen. | The museum is closed at 6 p.m.
+? gap: Hier ___ Deutsch gesprochen. (werden) | wird
+? gap: Die Briefe ___ morgen geschickt. (werden) | werden
+? gap: Das Auto wird heute ___. (reparieren) | repariert
+? gap: Das Brot wird jeden Morgen frisch ___. (backen) | gebacken
+? mc: „Der Patient wird untersucht.“ | *The patient is being examined. | The patient will examine. | The patient becomes examined well.
+? mc: Same meaning: „Hier wird nicht geraucht.“ | *Hier raucht man nicht. | Hier rauche ich. | Hier wurde geraucht.
+? mc: Which one is future, not passive? | *Er wird kommen. | Er wird untersucht. | Er wird abgeholt.
+? mc: „Das Schloss wurde 1750 gebaut.“ | *The palace was built in 1750. | The palace is being built. | The palace will be built.
+? ord: Die Wohnung wird jede Woche geputzt. | The flat is cleaned every week.
+--- gram wordbuild | Long words, *man* and *jemand* | کلمه‌های بلند
+p: German builds long words like Lego. **The last part decides** the meaning and the gender: *das Haus + die Tür = **die** Haustür*. Read long words from the end: *Krankenversicherungskarte* = card ← insurance ← ill people.
+fa: در کلمه‌های مرکب، آخرین جزء جنس و معنی اصلی را تعیین می‌کند: die Tür → die Haustür. از آخر به اول بخوانید. مالکیت با اسم: Minas Buch (بدون آپاستروف).
+t: Part | Result | Example
+t: noun + noun | gender of the last | der Tisch + die Lampe → die Tischlampe
+t: verb + -er | person or machine (der) | lehren → der Lehrer, drucken → der Drucker
+t: + -in | woman (die) | der Arzt → die Ärztin
+t: adjective + -heit / -keit | thing (die) | krank → die Krankheit, möglich → die Möglichkeit
+t: verb + -ung | thing (die) | wohnen → die Wohnung
+t: un- | opposite | freundlich → unfreundlich
+t: -los / -bar | without / can be done | arbeitslos, essbar
+p: **man** = one, people. **jemand / niemand** = somebody / nobody. **etwas / nichts** = something / nothing. A name + **-s** (no apostrophe) shows possession: *Minas Buch, Jonas' Auto*.
+ex: In Deutschland trinkt man viel Kaffee. | People drink a lot of coffee in Germany.
+ex: Ist da jemand? – Nein, niemand. | Is somebody there? – No, nobody.
+ex: Das ist Leas Fahrrad. | That's Lea's bike.
+? mc: der Kaffee + die Tasse = | *die Kaffeetasse | der Kaffeetasse | das Kaffeetasse
+? mc: die Wohnung + der Schlüssel = ___ Wohnungsschlüssel | *der | die | das
+? mc: *Arbeitslos* means | *without work | a lot of work | hard-working
+? mc: *Unmöglich* means | *impossible | possible | maybe
+? mc: A *Kühlschrank* is a cupboard that … | *keeps things cool | is in the cellar | holds clothes
+? gap: krank → die ___ (illness) | Krankheit
+? gap: der Arzt → die ___ (woman) | Ärztin
+? gap: Hat ___ meine Brille gesehen? (somebody) | jemand
+? gap: Hier darf ___ nicht parken. (one / you) | man
+? tr: That is Mina's room. | Das ist Minas Zimmer.
+--- dialog Ein Jahr in Deutschland | The friends celebrate together.
+m Jonas: Auf Mina! Ein Jahr in Leipzig und die A2-Prüfung bestanden! | To Mina! A year in Leipzig and the A2 exam passed!
+f Mina: Danke! Ich kann es noch gar nicht glauben. | Thank you! I still can't believe it.
+f Olena: Welcher Teil war denn am schwersten? | Which part was hardest?
+f Mina: Das Hören. Aber der Text, den ich schreiben musste, war leicht. | The listening. But the text I had to write was easy.
+m Carlos: Und wie geht es jetzt weiter? | And what's next?
+f Mina: Ich werde im Herbst den B1-Kurs machen. | I'm going to do the B1 course in the autumn.
+f Lea: Und die Klinik, in der du das Praktikum machst? | And the clinic where you're doing your placement?
+f Mina: Sie haben mir eine Stelle angeboten! Obwohl mein Deutsch noch nicht perfekt ist. | They've offered me a job! Although my German isn't perfect yet.
+m Jonas: Das ist ja fantastisch! Darauf trinken wir. | That's fantastic! Let's drink to that.
+f Mina: Als ich hier ankam, kannte ich nur ein Wort: „Hallo“. Und jetzt habe ich euch. | When I arrived here I knew only one word: "Hallo". And now I have you.
+? mc: Was war in der Prüfung am schwersten? | *das Hören | das Schreiben | das Lesen
+? mc: Was macht Mina im Herbst? | *einen B1-Kurs | Urlaub | ein Studium
+? mc: Was hat die Klinik gemacht? | *Sie hat Mina eine Stelle angeboten. | Sie hat Mina eine Prüfung gegeben. | Sie hat das Praktikum beendet.
+--- read Brief an mein altes Ich | 
+Liebe Mina, | Dear Mina,
+heute vor einem Jahr bist du in Leipzig angekommen. | a year ago today you arrived in Leipzig.
+Du warst müde, nervös und hast fast nichts verstanden. | You were tired, nervous and understood almost nothing.
+Ich möchte dir ein paar Dinge erzählen, die du noch nicht weißt. | I'd like to tell you a few things that you don't know yet.
+Der Nachbar, den du auf der Treppe triffst, wird ein guter Freund. | The neighbour you meet on the stairs will become a good friend.
+Du wirst viele Fehler machen, und das ist gut so. | You will make many mistakes, and that is good.
+Am Anfang wirst du *der, die* und *das* hassen. Es wird besser! | At the beginning you'll hate *der, die* and *das*. It gets better!
+Hab keine Angst zu sprechen, auch wenn es nicht perfekt ist. | Don't be afraid to speak, even if it isn't perfect.
+Wenn du Heimweh hast, koch etwas Persisches und lade Freunde ein. | When you're homesick, cook something Persian and invite friends.
+Die Tür, die heute geschlossen ist, wird bald geöffnet. | The door that is closed today will soon be opened.
+Mach weiter! Deine Mina | Keep going! Yours, Mina
+? mc: Wer schreibt den Brief? | *Mina | Jonas | Minas Mutter
+? mc: Wer wird ein guter Freund? | *der Nachbar | der Lehrer | der Arzt
+? mc: Was soll Mina bei Heimweh machen? | *kochen und Freunde einladen | nach Hause fahren | allein bleiben
+? tf: Mina soll nur sprechen, wenn sie keine Fehler macht. | falsch
+--- phrases
+Ich habe es geschafft! | I did it! | موفق شدم!
+Das macht nichts. | It doesn't matter. | اشکالی ندارد.
+Wie meinst du das? | How do you mean that? | منظورت چیست؟
+Ich bin mir nicht sicher. | I'm not sure. | مطمئن نیستم.
+Lass uns eine Pause machen. | Let's take a break. | بیا استراحتی کنیم.
+Können wir uns duzen? | Shall we use "du" with each other? | می‌شود همدیگر را «تو» خطاب کنیم؟
+Übung macht den Meister. | Practice makes perfect. | کار نیکو کردن از پر کردن است.
+Mach weiter so! | Keep it up! | همین‌طور ادامه بده!
+--- write Ein Jahr Deutsch | 60
+task: Write a letter to yourself or to a friend about learning German.
+point: When and why you started (als …)
+point: What was hard and what helped you
+point: A person or a thing that was important (relative clause)
+point: What you will do next (werden)
+model: Liebe Sara, als ich mit Deutsch angefangen habe, kannte ich nur drei Wörter. Am Anfang waren die Artikel sehr schwer. Die App, die ich jeden Tag benutzt habe, hat mir viel geholfen. Meine Lehrerin war sehr geduldig, deshalb hatte ich keine Angst vor Fehlern. Nächstes Jahr werde ich die B1-Prüfung machen. Das wird sicher nicht leicht, aber ich freue mich darauf! Liebe Grüße, Mina
+--- speak Prüfungsgespräch
+q: Erzählen Sie bitte etwas über sich. | Please tell me something about yourself. | Ich heiße Mina, komme aus dem Iran und wohne seit einem Jahr in Leipzig. Ich bin Ärztin.
+q: Seit wann lernen Sie Deutsch? | How long have you been learning German? | Ich lerne seit einem Jahr Deutsch.
+q: Was machen Sie am Wochenende? | What do you do at the weekend? | Am Wochenende treffe ich Freunde, und wenn das Wetter schön ist, wandern wir.
+q: Was sind Ihre Pläne? | What are your plans? | Ich werde einen B1-Kurs machen, weil ich als Ärztin arbeiten möchte.

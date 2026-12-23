@@ -1,0 +1,676 @@
+=== 1 | A1 | Hallo! | Greetings and introductions | سلام و معرفی | 31
+goal: greet people and say goodbye, formally and informally
+goal: say your name, spell it and ask others for theirs
+goal: use "sein" and "heißen" with every person
+--- gram alphabet | The alphabet and the sounds of German | الفبا و صداها
+p: German is spelled almost exactly as it sounds. Learn about ten special sounds now and you can read any German word aloud correctly for the rest of your life. Tap each example and repeat it out loud, three times.
+fa: آلمانی تقریباً همان‌طور که نوشته می‌شود خوانده می‌شود. صدای ö مثل «ئو» با لب‌های گرد است، و ch بعد از i و e نرم و بعد از a، o و u مثل «خ» فارسی است؛ «خ» را که بلدید، این یک امتیاز است!
+t: Letters | Sound | Example
+t: ä | like e in "bed" | spät
+t: ö | say "e" with round lips | schön
+t: ü | say "ee" with round lips | über
+t: ß | sharp s | Straße
+t: ei / ie | "eye" / "ee" | mein / Liebe
+t: eu, äu | "oy" | Deutsch, Häuser
+t: ch (after a, o, u) | like Persian خ | Buch, acht
+t: ch (after i, e, ä, ö, ü) | soft, hissed "h" | ich, möchte
+t: sch / st- / sp- | "sh" / "sht" / "shp" | Schule, Straße, sprechen
+t: w / v / z | "v" / usually "f" / "ts" | Wasser, Vater, Zeit
+t: j | "y" | ja, Januar
+t: b, d, g at the end | p, t, k | Tag, und
+ex: Ich spreche ein bisschen Deutsch. | I speak a little German.
+ex: Das Buch ist schön. | The book is beautiful.
+ex: Wie schreibt man das? | How do you write that?
+warn: *ie* is always "ee" and *ei* is always "eye": say the English name of the second letter. *Wein* (wine), but *Wien* (Vienna).
+? mc: How is **ei** in *mein* pronounced? | *like "eye" | like "ee" | like "ay" in "day" >> ei = "eye", ie = "ee".
+? mc: Which word has the "ee" sound? | *Liebe | Seite | klein >> ie = "ee". *Seite* and *klein* have "eye".
+? mc: How does German **w** sound in *Wasser*? | *like English v | like English w | like English f >> w = English v.
+? mc: In which word does **ch** sound like Persian خ? | *Buch | ich | möchte >> After a, o, u the ch is made at the back of the throat.
+? mc: How is **z** in *Zeit* pronounced? | *ts | z | s >> z is always "ts", even at the start: *Zeit, zehn, Zug*.
+? mc: How is the **st** in *Straße* pronounced? | *sht | st | zt >> At the start of a word st = "sht" and sp = "shp".
+? mc: *Tag* ends with the sound … | *k | g | sh >> b, d, g become p, t, k at the end of a word.
+? mc: Which letter can you use for **ß** if your keyboard doesn't have it? | *ss | b | sz >> *Strasse* is understood everywhere; in Switzerland it is even the rule.
+--- gram sein | Personal pronouns, *sein* and *heißen* | ضمیرها و فعل بودن
+p: A German verb changes its ending with the person. *Sein* (to be) is irregular and the most important verb in the language, so learn its table by heart.
+fa: در آلمانی برخلاف فارسی نمی‌توان ضمیر را حذف کرد: همیشه «Ich bin …»، نه فقط «bin». برای «شما»ی محترمانه از Sie با S بزرگ استفاده کنید.
+t: Person | sein (to be) | heißen (to be called)
+t: ich (I) | bin | heiße
+t: du (you, informal) | bist | heißt
+t: er / sie / es (he / she / it) | ist | heißt
+t: wir (we) | sind | heißen
+t: ihr (you all, informal) | seid | heißt
+t: sie / Sie (they / you, formal) | sind | heißen
+ex: Ich bin Mina. | I am Mina.
+ex: Wie heißt du? | What's your name? (informal)
+ex: Wie heißen Sie? | What's your name? (formal)
+ex: Das ist Jonas. Er ist sehr nett. | This is Jonas. He is very nice.
+ex: Wir sind müde. | We are tired.
+warn: Use *du* with friends, family, children and usually other students. Use *Sie* with everyone else: in shops, offices, at the doctor's. *Sie* (you) always has a capital S.
+? gap: Ich ___ Mina. (sein) | bin >> ich → bin
+? gap: ___ du aus Berlin? (sein) | Bist >> du → bist
+? gap: Jonas ___ sehr nett. (sein) | ist >> er/sie/es → ist
+? gap: Wir ___ müde. (sein) | sind >> wir → sind
+? gap: Lea und Paul, ___ ihr zu Hause? (sein) | seid >> ihr → seid
+? gap: Wie ___ Sie? (heißen) | heißen >> Sie takes the -en form.
+? gap: Er ___ Carlos. (heißen) | heißt >> er → heißt
+? mc: You are at the doctor's. You ask: | *Wie heißen Sie? | Wie heißt du? | Wie heißt ihr? >> Formal situation → Sie.
+? mc: Which one means "they are"? | *sie sind | sie ist | ihr seid >> sie ist = she is; sie sind = they are.
+? tr: We are at home. | Wir sind zu Hause.
+? tr: My name is Sara. (use heißen) | Ich heiße Sara.
+? ord: Das ist Frau Berger. | This is Ms Berger.
+--- dialog Im Treppenhaus | Mina has just moved to Leipzig. She meets her neighbour on the stairs.
+m Jonas: Hallo! Bist du neu hier? | Hello! Are you new here?
+f Mina: Ja, hallo! Ich bin Mina. Und wie heißt du? | Yes, hello! I'm Mina. And what's your name?
+m Jonas: Ich heiße Jonas. Freut mich, Mina. | I'm Jonas. Nice to meet you, Mina.
+f Mina: Freut mich auch. Wie geht's? | Nice to meet you too. How are you?
+m Jonas: Sehr gut, danke. Und dir? | Very well, thanks. And you?
+f Mina: Auch gut, danke. Ich bin nur ein bisschen müde. | I'm fine too, thanks. I'm just a bit tired.
+m Jonas: Wie schreibt man deinen Namen? | How do you spell your name?
+f Mina: Ganz einfach: M, I, N, A. | Very easy: M, I, N, A.
+m Jonas: Super. Also dann, bis bald! | Great. See you soon, then!
+f Mina: Tschüss, Jonas! | Bye, Jonas!
+? mc: Wer ist neu? | *Mina | Jonas | Lea
+? mc: Wie geht es Jonas? | *Sehr gut. | Nicht so gut. | Er ist müde.
+? mc: Mina ist … | *ein bisschen müde | krank | traurig
+--- read Mein erster Tag | 
+Guten Tag! Ich heiße Mina Karimi. | Hello! My name is Mina Karimi.
+Ich bin 28 Jahre alt. | I am 28 years old.
+Ich bin neu in Leipzig. | I am new in Leipzig.
+Leipzig ist eine Stadt in Deutschland. | Leipzig is a city in Germany.
+Mein Nachbar heißt Jonas. | My neighbour is called Jonas.
+Er ist sehr freundlich. | He is very friendly.
+Das ist Frau Berger. Sie ist meine Lehrerin. | This is Ms Berger. She is my teacher.
+Frau Berger sagt: „Guten Morgen! Herzlich willkommen!“ | Ms Berger says: "Good morning! Welcome!"
+Ich bin ein bisschen nervös, aber auch glücklich. | I am a bit nervous, but also happy.
+? tf: Mina ist 28 Jahre alt. | richtig
+? tf: Jonas ist der Lehrer. | falsch >> Jonas ist der Nachbar.
+? mc: Wer ist Frau Berger? | *die Lehrerin | die Nachbarin | die Schwester
+? tf: Mina ist nur traurig. | falsch >> Sie ist nervös, aber auch glücklich.
+--- phrases
+Guten Morgen! | Good morning! (until about 10) | صبح بخیر!
+Guten Tag! | Hello! / Good day! | روز بخیر! سلام!
+Guten Abend! | Good evening! | عصر بخیر!
+Gute Nacht! | Good night! | شب بخیر!
+Auf Wiedersehen! | Goodbye! (formal) | خداحافظ! (رسمی)
+Bis morgen! | See you tomorrow! | تا فردا!
+Wie geht es Ihnen? | How are you? (formal) | حال شما چطور است؟
+Danke, gut. Und Ihnen? | Fine, thanks. And you? (formal) | خوبم، ممنون. شما چطور؟
+Freut mich! | Nice to meet you! | خوشوقتم!
+Entschuldigung, wie bitte? | Sorry, pardon? | ببخشید، چی فرمودید؟
+Können Sie das bitte buchstabieren? | Can you spell that, please? | می‌شود آن را هجی کنید؟
+--- write Dich vorstellen | 15
+task: Introduce yourself to a new online group. Write 3 or 4 short sentences.
+point: Greet the group (Hallo … / Guten Tag …)
+point: Say your name
+point: Say how you are or how you feel
+point: Say goodbye (Bis bald!)
+model: Hallo zusammen! Ich heiße Sara. Ich bin neu hier und ein bisschen nervös. Bis bald! Sara
+--- speak Kennenlernen
+q: Guten Tag! Wie heißen Sie? | Hello! What is your name? | Guten Tag! Ich heiße Mina Karimi.
+q: Wie schreibt man das? | How do you spell that? | M, I, N, A.
+q: Wie geht es Ihnen? | How are you? | Danke, sehr gut. Und Ihnen?
+q: Sind Sie neu hier? | Are you new here? | Ja, ich bin neu hier.
+
+=== 2 | A1 | Woher kommst du? | Countries, languages, questions | کشورها، زبان‌ها، سؤال‌ها | 32
+goal: say where you come from, where you live and what you speak
+goal: conjugate regular verbs in the present tense
+goal: ask questions with and without a question word
+--- gram present | The present tense | زمان حال
+p: Take the infinitive, remove *-en* and add the ending of the person: *komm-en → ich komm-e*. This one tense covers "I live", "I am living" and often even the future ("I'm coming tomorrow" = *Ich komme morgen*).
+fa: زمان حال آلمانی هم «می‌روم» است، هم «دارم می‌روم» و هم «فردا می‌روم». حالت استمراری جداگانه وجود ندارد.
+t: Person | Ending | kommen | arbeiten | sprechen
+t: ich | -e | komme | arbeite | spreche
+t: du | -st | kommst | arbeitest | sprichst
+t: er / sie / es | -t | kommt | arbeitet | spricht
+t: wir | -en | kommen | arbeiten | sprechen
+t: ihr | -t | kommt | arbeitet | sprecht
+t: sie / Sie | -en | kommen | arbeiten | sprechen
+p: If the stem ends in *-t* or *-d*, an extra *-e-* makes it pronounceable: *du arbeitest, er findet*. Some verbs change the vowel, but only with *du* and *er/sie/es*: *sprechen → du sprichst*.
+ex: Ich komme aus dem Iran. | I come from Iran.
+ex: Wo wohnst du? | Where do you live?
+ex: Sie arbeitet in Leipzig. | She works in Leipzig.
+ex: Er spricht Deutsch und Spanisch. | He speaks German and Spanish.
+ex: Wir lernen zusammen. | We're learning together.
+warn: There is no "am + ing" in German. "I am learning" is just *Ich lerne*, never *Ich bin lernen*.
+? gap: Ich ___ aus dem Iran. (kommen) | komme >> ich → -e
+? gap: Du ___ sehr gut Englisch. (sprechen) | sprichst >> e → i with du and er/sie/es
+? gap: Carlos ___ in Leipzig. (wohnen) | wohnt >> er → -t
+? gap: Mina ___ viel. (arbeiten) | arbeitet >> Stem in -t → extra -e-
+? gap: Wir ___ Deutsch. (lernen) | lernen >> wir → -en
+? gap: ___ ihr aus Spanien? (kommen) | Kommt >> ihr → -t
+? gap: Olena und Carlos ___ Deutsch. (lernen) | lernen >> two people = sie (they) → -en
+? mc: "I am learning German." | *Ich lerne Deutsch. | Ich bin lernen Deutsch. | Ich lernt Deutsch. >> One present tense for everything.
+? mc: Welche Form ist richtig? Sie (she) ___ drei Sprachen. | *spricht | sprecht | sprichst
+? tr: He lives in Hamburg. | Er wohnt in Hamburg. | Er lebt in Hamburg.
+? tr: I speak Persian and English. | Ich spreche Persisch und Englisch.
+? ord: Mina arbeitet in Leipzig. // In Leipzig arbeitet Mina. | Mina works in Leipzig.
+--- gram questions | Word order and questions | ترتیب کلمات و سؤال
+p: One rule runs the whole German sentence: **the conjugated verb is in position 2.** Position 1 can be the subject, a time, a place or a question word. In a yes/no question the verb moves to position 1.
+fa: فعل صرف‌شده در جملهٔ خبری همیشه جای دوم است (نه آخر جمله مثل فارسی!). در سؤال بله/خیر فعل اول می‌آید.
+t: | Position 1 | Position 2 | Rest
+t: Statement | Ich | wohne | jetzt in Leipzig.
+t: Statement | Jetzt | wohne | ich in Leipzig.
+t: W-question | Wo | wohnst | du?
+t: Yes/no question | – | Wohnst | du in Leipzig?
+t: Question word | Meaning | Example
+t: wer | who | Wer ist das?
+t: was | what | Was machst du?
+t: wo | where | Wo wohnen Sie?
+t: woher | where from | Woher kommst du?
+t: wohin | where to | Wohin gehst du?
+t: wann | when | Wann beginnt der Kurs?
+t: wie | how | Wie heißt du?
+t: warum | why | Warum lernst du Deutsch?
+ex: Woher kommen Sie? | Where do you come from?
+ex: Kommst du aus der Türkei? | Do you come from Turkey?
+ex: Heute lerne ich Deutsch. | Today I'm learning German.
+warn: German has no "do" in questions. "Do you live here?" = *Wohnst du hier?*
+warn: After *Heute, Jetzt, Morgen …* the verb still comes second, so the subject moves behind it: *Heute **lerne ich***, not *Heute ich lerne*.
+? mc: ___ kommst du? – Aus Italien. | *Woher | Wo | Wohin >> woher = where from
+? mc: ___ wohnst du? – In Köln. | *Wo | Wer | Woher >> wo = where
+? mc: ___ ist das? – Das ist Frau Berger. | *Wer | Was | Wie >> wer = who (careful, it is not "where"!)
+? mc: ___ gehst du? – Nach Hause. | *Wohin | Woher | Wo >> wohin = where to
+? ord: Woher kommen Sie? | Where do you come from?
+? ord: Sprichst du Deutsch? | Do you speak German?
+? ord: Heute lerne ich Deutsch. | Today I'm learning German. (Start with "Heute")
+? mc: Which sentence is correct? | *Jetzt wohne ich in Berlin. | Jetzt ich wohne in Berlin. | Jetzt ich in Berlin wohne. >> Verb in position 2.
+? tr: Do you live in Germany? (du) | Wohnst du in Deutschland? | Lebst du in Deutschland?
+? tr: Why are you learning German? (Sie) | Warum lernen Sie Deutsch? | Wieso lernen Sie Deutsch?
+? gap: ___ heißt du? | Wie >> German asks "How are you called?"
+--- dialog Im Deutschkurs | The first evening of the language course.
+f Frau Berger: Guten Abend! Woher kommen Sie? | Good evening! Where do you come from?
+m Carlos: Ich komme aus Spanien, aus Valencia. | I come from Spain, from Valencia.
+f Frau Berger: Und welche Sprachen sprechen Sie? | And which languages do you speak?
+m Carlos: Ich spreche Spanisch, Englisch und ein bisschen Deutsch. | I speak Spanish, English and a little German.
+f Frau Berger: Sehr schön. Und Sie, Mina? | Very nice. And you, Mina?
+f Mina: Ich komme aus dem Iran. Meine Muttersprache ist Persisch. | I come from Iran. My native language is Persian.
+f Frau Berger: Wohnen Sie schon lange in Leipzig? | Have you been living in Leipzig long?
+f Mina: Nein, erst eine Woche. | No, only a week.
+m Carlos: Mina, warum lernst du Deutsch? | Mina, why are you learning German?
+f Mina: Ich möchte hier arbeiten. Und du? | I'd like to work here. And you?
+m Carlos: Meine Freundin ist Deutsche! | My girlfriend is German!
+? mc: Woher kommt Carlos? | *aus Spanien | aus Italien | aus Brasilien
+? mc: Was ist Minas Muttersprache? | *Persisch | Deutsch | Englisch
+? mc: Wie lange wohnt Mina schon in Leipzig? | *eine Woche | ein Jahr | einen Monat
+--- read Unser Kurs | 
+Unser Deutschkurs ist sehr international. | Our German course is very international.
+Wir sind zwölf Personen und kommen aus neun Ländern. | We are twelve people and come from nine countries.
+Olena kommt aus der Ukraine. | Olena comes from Ukraine.
+Sie spricht Ukrainisch, Polnisch und Englisch. | She speaks Ukrainian, Polish and English.
+Carlos kommt aus Spanien und arbeitet in einem Restaurant. | Carlos comes from Spain and works in a restaurant.
+Er wohnt mit seiner Freundin zusammen. | He lives with his girlfriend.
+Ich komme aus Schiras. Das ist eine Stadt im Iran. | I come from Shiraz. That is a city in Iran.
+Im Kurs sprechen wir nur Deutsch. | In class we speak only German.
+Das ist nicht leicht, aber es macht Spaß! | It isn't easy, but it's fun!
+? tf: Im Kurs sind neun Personen. | falsch >> Zwölf Personen aus neun Ländern.
+? mc: Welche Sprache spricht Olena? | *Polnisch | Spanisch | Persisch
+? mc: Wo arbeitet Carlos? | *in einem Restaurant | in einer Schule | in einem Büro
+? tf: Im Kurs sprechen sie Englisch. | falsch >> Sie sprechen nur Deutsch.
+--- phrases
+Woher kommen Sie? | Where do you come from? | اهل کجا هستید؟
+Ich komme aus dem Iran. | I come from Iran. | من اهل ایران هستم.
+Ich wohne in Leipzig. | I live in Leipzig. | من در لایپزیگ زندگی می‌کنم.
+Meine Muttersprache ist Persisch. | My native language is Persian. | زبان مادری من فارسی است.
+Ich lerne seit einem Monat Deutsch. | I have been learning German for a month. | یک ماه است که آلمانی یاد می‌گیرم.
+Ich verstehe das nicht. | I don't understand that. | این را نمی‌فهمم.
+Können Sie bitte langsam sprechen? | Can you speak slowly, please? | می‌شود لطفاً آهسته صحبت کنید؟
+Was bedeutet das? | What does that mean? | این یعنی چه؟
+Wie sagt man das auf Deutsch? | How do you say that in German? | این به آلمانی چه می‌شود؟
+--- write Ein Profil | 25
+task: Write your profile for a language-exchange website.
+point: Name and country
+point: City where you live
+point: Languages you speak
+point: Why you are learning German
+model: Hallo! Ich heiße Amir und komme aus dem Iran. Ich wohne in Teheran. Ich spreche Persisch und Englisch. Jetzt lerne ich Deutsch. Ich möchte in Deutschland arbeiten.
+--- speak Woher und wo?
+q: Woher kommen Sie? | Where do you come from? | Ich komme aus dem Iran.
+q: Wo wohnen Sie? | Where do you live? | Ich wohne in Teheran.
+q: Welche Sprachen sprechen Sie? | Which languages do you speak? | Ich spreche Persisch, Englisch und ein bisschen Deutsch.
+q: Warum lernen Sie Deutsch? | Why are you learning German? | Ich möchte in Deutschland arbeiten.
+
+=== 3 | A1 | Wie spät ist es? | Numbers, time and dates | عدد، ساعت و تاریخ | 33
+goal: count, and understand prices and phone numbers
+goal: tell the time in both the official and the everyday way
+goal: say when something happens: am, um, im
+--- gram numbers | Numbers | عددها
+p: From 13 to 19 you say the unit first: *drei-zehn*. From 21 you say the unit first, then *und*, then the ten: 24 = *vier-und-zwanzig*. Everything up to a million is written as one word.
+fa: از ۲۱ به بعد یکان قبل از دهگان گفته می‌شود: ۲۴ یعنی «چهار و بیست» vierundzwanzig؛ درست برعکس فارسی. برای شماره تلفن رقم‌به‌رقم بگویید تا اشتباه نشود.
+t: 0–12 | 13–19 | Tens | Bigger
+t: null, eins, zwei, drei | dreizehn | zwanzig 20 | hundert 100
+t: vier, fünf, sechs | vierzehn, fünfzehn, **sechzehn** | dreißig 30 | zweihundert 200
+t: sieben, acht, neun | **siebzehn**, achtzehn, neunzehn | sechzig 60, siebzig 70 | tausend 1000
+t: zehn, elf, zwölf | | achtzig 80, neunzig 90 | eine Million
+ex: vierundzwanzig | 24
+ex: siebenundsechzig | 67
+ex: hundertfünfunddreißig | 135
+ex: Das kostet neun Euro fünfzig. | That costs nine euros fifty.
+warn: *eins* loses its -s inside a number: 21 = *einundzwanzig*. *Sechzehn/sechzig* lose the -s of *sechs*, *siebzehn/siebzig* lose the -en of *sieben*.
+? mc: 47 = | *siebenundvierzig | vierundsiebzig | siebzigvier >> 7 und 40
+? mc: 21 = | *einundzwanzig | einsundzwanzig | zwanzigeins
+? mc: 16 = | *sechzehn | sechszehn | sechzig
+? mc: dreiundneunzig = | *93 | 39 | 903
+? mc: siebzig = | *70 | 17 | 700
+? gap: 30 = ___ (as a word) | dreißig >> dreißig is the only ten with -ßig.
+? gap: 12 = ___ (as a word) | zwölf
+? gap: 58 = ___ (as a word) | achtundfünfzig
+? gap: 200 = ___ (as a word) | zweihundert
+? mc: zweihundertsechsundvierzig = | *246 | 264 | 2046
+--- gram clock | The clock, days and dates | ساعت، روزها و تاریخ
+p: There are two systems. Stations, offices and doctors use the **24-hour** system: 15:40 = *fünfzehn Uhr vierzig*. Friends use the **everyday** system with *vor* (to), *nach* (past), *Viertel* and *halb*.
+fa: دام بزرگ: halb acht یعنی ۷:۳۰ (نیمه‌راه به هشت)، نه ۸:۳۰!
+t: Time | Official | Everyday
+t: 8:00 | acht Uhr | acht (Uhr)
+t: 8:10 | acht Uhr zehn | zehn nach acht
+t: 8:15 | acht Uhr fünfzehn | Viertel nach acht
+t: 8:30 | acht Uhr dreißig | **halb neun**
+t: 8:45 | acht Uhr fünfundvierzig | Viertel vor neun
+t: 8:50 | acht Uhr fünfzig | zehn vor neun
+p: Three little words answer *Wann?* (when?): **um** for the clock, **am** for days and parts of the day, **im** for months and seasons.
+t: Word | Used with | Example
+t: um | clock time | um acht Uhr
+t: am | days, dates, parts of the day | am Montag, am Abend, am 3. Mai
+t: im | months, seasons | im Juli, im Winter
+t: – | years: no word at all | 2024 (or: im Jahr 2024)
+ex: Wie spät ist es? – Es ist halb acht. | What time is it? – It's half past seven.
+ex: Der Kurs beginnt um achtzehn Uhr. | The course begins at 6 p.m.
+ex: Am Montag habe ich Zeit. | I have time on Monday.
+ex: Heute ist der dritte Mai. | Today is the third of May.
+ex: Ich bin im August geboren. | I was born in August.
+warn: The exceptions are *in der Nacht* (at night) and *am Wochenende* (at the weekend).
+? mc: halb sieben = | *6:30 | 7:30 | 6:45 >> Half way to seven.
+? mc: Viertel nach drei = | *3:15 | 2:45 | 3:45
+? mc: 9:50 (everyday) = | *zehn vor zehn | zehn nach neun | zehn vor neun
+? mc: Der Film beginnt ___ 20 Uhr. | *um | am | im >> clock → um
+? mc: ___ Mittwoch habe ich Deutschkurs. | *Am | Um | Im >> day → am
+? mc: Mein Geburtstag ist ___ März. | *im | am | um >> month → im
+? mc: Ich arbeite nicht gern ___ Nacht. | *in der | am | um die >> Exception: in der Nacht
+? gap: 14:20 = vierzehn Uhr ___ | zwanzig
+? gap: 7:30 = halb ___ | acht >> half way to eight
+? tr: What time is it? | Wie spät ist es? | Wie viel Uhr ist es?
+? tr: I have time on Friday. | Ich habe am Freitag Zeit. | Am Freitag habe ich Zeit.
+? ord: Der Kurs beginnt um neun Uhr. // Um neun Uhr beginnt der Kurs. | The course begins at nine o'clock.
+--- dialog Ein Termin | Mina calls the doctor's surgery.
+f Praxis: Praxis Doktor Hoffmann, guten Morgen. | Dr Hoffmann's surgery, good morning.
+f Mina: Guten Morgen, hier ist Karimi. Ich möchte einen Termin, bitte. | Good morning, this is Karimi. I'd like an appointment, please.
+f Praxis: Gern. Haben Sie am Dienstag Zeit? | Certainly. Are you free on Tuesday?
+f Mina: Am Dienstag arbeite ich leider. Geht es am Mittwoch? | Unfortunately I work on Tuesday. Is Wednesday possible?
+f Praxis: Ja, um Viertel nach zehn. | Yes, at quarter past ten.
+f Mina: Sehr gut, das passt. | Very good, that suits me.
+f Praxis: Und Ihre Telefonnummer, bitte? | And your phone number, please?
+f Mina: Null eins sieben sechs, acht vier zwei neun fünf. | 0176 84295.
+f Praxis: Vielen Dank. Dann bis Mittwoch, zehn Uhr fünfzehn. | Thank you. See you on Wednesday at 10:15.
+f Mina: Danke, auf Wiederhören! | Thank you, goodbye!
+? mc: Wann ist der Termin? | *am Mittwoch um 10:15 | am Dienstag um 10:15 | am Mittwoch um 10:45
+? mc: Warum geht es am Dienstag nicht? | *Mina arbeitet. | Die Praxis ist zu. | Mina ist krank.
+? mc: Mina sagt am Telefon: „Auf …“ | *Wiederhören | Wiedersehen | Wiederlesen
+--- read Minas Woche | 
+Meine Woche ist sehr voll. | My week is very full.
+Am Montag und am Mittwoch habe ich Deutschkurs. | On Monday and Wednesday I have German class.
+Der Kurs beginnt um achtzehn Uhr und dauert zwei Stunden. | The course begins at 6 p.m. and lasts two hours.
+Am Dienstag arbeite ich bis halb fünf. | On Tuesday I work until half past four.
+Am Donnerstagabend telefoniere ich mit meiner Familie. | On Thursday evening I talk to my family on the phone.
+In Schiras ist es dann schon spät. | It's already late in Shiraz then.
+Am Freitag gehe ich mit Olena ins Kino. | On Friday I go to the cinema with Olena.
+Am Wochenende habe ich frei. | At the weekend I'm off.
+Im Juli habe ich Geburtstag. Dann mache ich eine Party! | My birthday is in July. Then I'm having a party!
+? mc: Wann beginnt der Deutschkurs? | *um 18 Uhr | um 16:30 Uhr | um 20 Uhr
+? tf: Am Dienstag arbeitet Mina bis 16:30 Uhr. | richtig >> halb fünf = 16:30
+? mc: Was macht Mina am Freitag? | *Sie geht ins Kino. | Sie hat Deutschkurs. | Sie telefoniert.
+? mc: Wann hat Mina Geburtstag? | *im Juli | im Juni | im Januar
+--- phrases
+Wie spät ist es? | What time is it? | ساعت چند است؟
+Um wie viel Uhr? | At what time? | ساعت چند (در چه ساعتی)؟
+Welcher Tag ist heute? | What day is it today? | امروز چه روزی است؟
+Ich habe um drei Uhr einen Termin. | I have an appointment at three. | ساعت سه وقت (قرار) دارم.
+Das passt mir gut. | That suits me well. | برای من مناسب است.
+Leider geht es nicht. | Unfortunately that's not possible. | متأسفانه نمی‌شود.
+Einen Moment, bitte. | One moment, please. | یک لحظه لطفاً.
+Bis nächste Woche! | See you next week! | تا هفتهٔ بعد!
+Auf Wiederhören! | Goodbye! (on the phone) | خدانگهدار! (پای تلفن)
+--- write Eine Nachricht | 25
+task: A friend asks when you can meet this week. Write a short message.
+point: Greet your friend
+point: Say on which day you have time
+point: Say from what time or at what time
+point: Say when you do NOT have time
+model: Hallo Olena! Ich habe am Samstag Zeit. Geht es um halb vier? Am Sonntag habe ich leider keine Zeit, ich arbeite. Bis bald! Mina
+--- speak Wann?
+q: Wie spät ist es jetzt? | What time is it now? | Es ist halb neun.
+q: Wann stehen Sie am Montag auf? | When do you get up on Monday? | Am Montag stehe ich um sieben Uhr auf.
+q: Wann haben Sie Geburtstag? | When is your birthday? | Ich habe im Juli Geburtstag.
+q: Wie ist Ihre Telefonnummer? | What is your phone number? | Null eins sieben sechs, acht vier zwei neun fünf.
+
+=== 4 | A1 | Meine Familie | Family and possessions | خانواده | 34
+goal: talk about your family
+goal: use der, die, das and the plural
+goal: say what you have and what belongs to whom
+--- gram gender | *der, die, das* and the plural | جنس اسم‌ها و جمع
+p: Every German noun has a gender: masculine (**der**), feminine (**die**) or neuter (**das**). It usually can't be guessed, so always learn a noun *with* its article, as one unit: not "Tisch" but "**der** Tisch". In the plural every noun takes **die**. All nouns are written with a capital letter.
+fa: جنس اسم را باید همراه خود کلمه حفظ کنید: «der Tisch»، نه «Tisch». فارسی جنس دستوری ندارد، برای همین این مهم‌ترین عادت در شروع کار است.
+t: Ending | Gender | Examples
+t: -ung, -heit, -keit, -schaft, -ion, -tät | always die | die Wohnung, die Gesundheit, die Station
+t: -e (most) | usually die | die Lampe, die Woche (but: der Name, das Auge)
+t: -chen, -lein | always das | das Mädchen, das Brötchen
+t: -er (people and machines) | der | der Lehrer, der Computer
+t: days, months, seasons, weather | der | der Montag, der Juli, der Regen
+t: verbs used as nouns | das | das Essen, das Leben
+p: There are five ways to build the plural. Learn it together with the word.
+t: Plural | Singular | Plural form
+t: -e / ¨-e | der Tag / der Sohn | die Tage / die Söhne
+t: -(e)n | die Frau / die Schwester | die Frauen / die Schwestern
+t: -er / ¨-er | das Kind / der Mann | die Kinder / die Männer
+t: – / ¨ | der Lehrer / der Bruder | die Lehrer / die Brüder
+t: -s | das Auto / die Oma | die Autos / die Omas
+ex: Der Vater, die Mutter und das Kind sind zu Hause. | The father, the mother and the child are at home.
+ex: Ich habe zwei Brüder. | I have two brothers.
+ex: Die Kinder spielen im Garten. | The children are playing in the garden.
+warn: The gender belongs to the word, not to the thing: *das Mädchen* (girl) is neuter because of *-chen*.
+? mc: ___ Wohnung | *die | der | das >> -ung → always die
+? mc: ___ Mädchen | *das | die | der >> -chen → always das
+? mc: ___ Montag | *der | die | das >> days → der
+? mc: ___ Mutter | *die | der | das
+? mc: ___ Freiheit | *die | das | der >> -heit → always die. You don't even need to know the word (freedom).
+? gap: ein Bruder – zwei ___ | Brüder
+? gap: ein Kind – drei ___ | Kinder
+? gap: eine Schwester – zwei ___ | Schwestern
+? gap: ein Auto – viele ___ | Autos
+? gap: ein Sohn – zwei ___ | Söhne
+? mc: Plural of *der Lehrer* | *die Lehrer | die Lehrers | die Lehreren >> Nouns in -er often stay the same.
+? mc: Das sind ___ Kinder von Frau Berger. | *die | das | der >> Plural → die
+--- gram haben | *haben* and the possessives | فعل داشتن و صفت‌های ملکی
+p: *Haben* (to have) is slightly irregular: *du hast, er hat* lose the b. "My, your, his …" take the same endings as *ein*: no ending for masculine and neuter, **-e** for feminine and plural.
+fa: صفت ملکی مطابق جنسِ اسمِ بعد از خودش پایان می‌گیرد: mein Vater ولی meine Mutter. و دقت کنید: sein = مالِ او (مذکر)، ihr = مالِ او (مؤنث).
+t: Person | haben | possessive | + Vater / Kind | + Mutter / Kinder
+t: ich | habe | mein | mein Vater | meine Mutter
+t: du | hast | dein | dein Vater | deine Mutter
+t: er, es | hat | **sein** | sein Vater | seine Mutter
+t: sie (she) | hat | **ihr** | ihr Vater | ihre Mutter
+t: wir | haben | unser | unser Vater | unsere Mutter
+t: ihr | habt | euer | euer Vater | **eure** Mutter
+t: sie / Sie | haben | ihr / Ihr | ihr / Ihr Vater | ihre / Ihre Mutter
+ex: Hast du Geschwister? | Do you have brothers or sisters?
+ex: Meine Schwester heißt Leila. | My sister is called Leila.
+ex: Jonas hat eine Tochter. Seine Tochter ist vier. | Jonas has a daughter. His daughter is four.
+ex: Lea und ihr Bruder wohnen in Leipzig. | Lea and her brother live in Leipzig.
+ex: Ich habe Hunger. | I'm hungry. (literally: I have hunger)
+warn: German *has* many things that English *is*: *Ich habe Hunger, Durst, Angst, Zeit, recht*.
+? gap: ___ du Geschwister? (haben) | Hast
+? gap: Mein Bruder ___ zwei Kinder. (haben) | hat
+? gap: ___ ihr heute Zeit? (haben) | Habt
+? gap: Ich ___ Hunger. (haben) | habe
+? gap: Das ist ___ Mutter. (my) | meine >> feminine → -e
+? gap: Wie heißt ___ Vater? (your, informal) | dein >> masculine → no ending
+? mc: Lea hat einen Bruder. ___ Bruder heißt Max. | *Ihr | Sein | Ihre >> Lea = she → ihr
+? mc: Jonas hat eine Tochter. ___ Tochter heißt Emma. | *Seine | Ihre | Sein >> Jonas = he → sein; Tochter feminine → -e
+? mc: Frau Berger, ist das ___ Auto? (your, formal) | *Ihr | dein | euer
+? mc: Wir haben ein Haus. ___ Haus ist klein. | *Unser | Unsere | Euer
+? tr: My parents live in Shiraz. | Meine Eltern wohnen in Schiras. | Meine Eltern leben in Schiras.
+? tr: She has a brother. | Sie hat einen Bruder.
+--- dialog Das Familienfoto | Lea visits Mina and sees a photo.
+f Lea: Oh, ein schönes Foto! Ist das deine Familie? | Oh, a lovely photo! Is that your family?
+f Mina: Ja. Das sind meine Eltern und das ist meine Schwester Leila. | Yes. Those are my parents and that is my sister Leila.
+f Lea: Und wer ist das hier? | And who is this here?
+f Mina: Das ist mein Bruder Dariusch mit seiner Frau. | That is my brother Dariush with his wife.
+f Lea: Haben sie Kinder? | Do they have children?
+f Mina: Ja, einen Sohn. Er ist drei Jahre alt. | Yes, a son. He is three years old.
+f Lea: Wie süß! Dann bist du Tante. | How sweet! So you're an aunt.
+f Mina: Genau! Und du? Hast du Geschwister? | Exactly! And you? Do you have brothers or sisters?
+f Lea: Nur einen Bruder. Er heißt Max und studiert in Wien. | Just one brother. He's called Max and studies in Vienna.
+? mc: Wie heißt Minas Schwester? | *Leila | Lea | Emma
+? mc: Wie alt ist der Sohn von Dariusch? | *drei | dreizehn | dreißig
+? mc: Was macht Max? | *Er studiert in Wien. | Er arbeitet in Leipzig. | Er wohnt bei Mina.
+--- read Meine Familie | 
+Meine Familie ist groß. | My family is big.
+Meine Eltern heißen Farid und Nasrin. | My parents are called Farid and Nasrin.
+Mein Vater ist sechzig Jahre alt und arbeitet als Ingenieur. | My father is sixty and works as an engineer.
+Meine Mutter ist Lehrerin. | My mother is a teacher.
+Ich habe zwei Geschwister: einen Bruder und eine Schwester. | I have two siblings: a brother and a sister.
+Mein Bruder ist verheiratet und hat ein Kind. | My brother is married and has a child.
+Meine Schwester ist noch ledig. | My sister is still single.
+Sie ist jünger als ich. | She is younger than me.
+Meine Großeltern leben auch in Schiras. | My grandparents live in Shiraz too.
+Wir telefonieren jede Woche. | We talk on the phone every week.
+? mc: Was ist Minas Vater von Beruf? | *Ingenieur | Lehrer | Arzt
+? tf: Minas Schwester ist verheiratet. | falsch >> Sie ist noch ledig.
+? tf: Mina hat zwei Brüder. | falsch >> Einen Bruder und eine Schwester.
+? mc: Wo leben die Großeltern? | *in Schiras | in Leipzig | in Teheran
+--- phrases
+Haben Sie Kinder? | Do you have children? | بچه دارید؟
+Ich bin verheiratet. | I am married. | متأهل هستم.
+Ich bin ledig. | I am single. | مجرد هستم.
+Das ist meine Frau. | This is my wife. | این همسرم (زنم) است.
+Das ist mein Mann. | This is my husband. | این همسرم (شوهرم) است.
+Wie alt ist Ihre Tochter? | How old is your daughter? | دخترتان چند ساله است؟
+Ich habe keine Geschwister. | I have no brothers or sisters. | خواهر و برادر ندارم.
+Grüß deine Familie von mir! | Say hello to your family from me! | به خانواده‌ات سلام برسان!
+--- write Meine Familie | 30
+task: Write about your family (real or invented).
+point: How big is your family?
+point: Names and ages
+point: Jobs or where they live
+point: Brothers and sisters, married or single
+model: Meine Familie ist nicht groß. Meine Mutter heißt Maryam und ist 55 Jahre alt. Sie arbeitet als Lehrerin. Mein Vater ist Rentner. Ich habe einen Bruder. Er ist verheiratet und hat zwei Kinder. Sie wohnen in Isfahan.
+--- speak Familie
+q: Haben Sie Geschwister? | Do you have brothers or sisters? | Ja, ich habe einen Bruder und eine Schwester.
+q: Wo wohnen Ihre Eltern? | Where do your parents live? | Meine Eltern wohnen in Schiras.
+q: Sind Sie verheiratet? | Are you married? | Nein, ich bin ledig.
+q: Wie heißt Ihr Vater? | What is your father's name? | Mein Vater heißt Farid.
+
+=== 5 | A1 | Guten Appetit! | Food and shopping | خوراک و خرید | 39
+goal: name food and drink and say what you like
+goal: shop at a market or supermarket
+goal: use the accusative and say "not" and "not a"
+--- gram accusative | The accusative | مفعول مستقیم (آکوزاتیو)
+p: The person who does something is the subject: **nominative**. The thing the action goes to is the direct object: **accusative**. Good news: only the **masculine** changes: *der → den, ein → einen, mein → meinen*.
+fa: آکوزاتیو همان مفعول با «را» است: «سیب را می‌خورم». فقط مذکر عوض می‌شود: der → den. خنثی، مؤنث و جمع دست نمی‌خورند.
+t: | Masculine | Neuter | Feminine | Plural
+t: Nominative (subject) | der / ein / kein | das / ein / kein | die / eine / keine | die / – / keine
+t: Accusative (object) | **den / einen / keinen** | das / ein / kein | die / eine / keine | die / – / keine
+p: Common verbs with an accusative object: *haben, brauchen, kaufen, essen, trinken, nehmen, möchten, sehen, suchen, finden, es gibt*.
+ex: Ich kaufe einen Apfel. | I'm buying an apple.
+ex: Ich nehme den Salat. | I'll have the salad.
+ex: Wir brauchen eine Gurke und ein Brot. | We need a cucumber and a loaf of bread.
+ex: Hast du einen Einkaufszettel? | Do you have a shopping list?
+warn: After *sein* there is **no** accusative: *Das ist **ein** Apfel*, but *Ich esse **einen** Apfel*.
+? gap: Ich möchte ___ Kaffee. (ein, der Kaffee) | einen >> masculine accusative → einen
+? gap: Sie kauft ___ Brot. (ein, das Brot) | ein >> neuter doesn't change
+? gap: Wir brauchen ___ Gurke. (ein, die Gurke) | eine
+? gap: Ich nehme ___ Fisch. (the, der Fisch) | den
+? gap: Kennst du ___ Supermarkt dort? (the, der Supermarkt) | den
+? gap: Das ist ___ Apfel. (ein, der Apfel) | ein >> After sein: nominative!
+? gap: Er hat ___ Bruder. (ein) | einen
+? mc: Ich sehe ___ Frau. | *die | der | den
+? mc: Hast du ___ Kühlschrank? | *einen | ein | eine >> der Kühlschrank → einen
+? mc: ___ Käse ist sehr gut. | *Der | Den | Das >> Here Käse is the subject.
+? tr: I need a bag. (die Tüte) | Ich brauche eine Tüte.
+? tr: I'm buying the cake. (der Kuchen) | Ich kaufe den Kuchen.
+--- gram negation | *nicht* or *kein*? | منفی کردن
+p: **kein** negates a noun that has *ein* or no article. **nicht** negates everything else: verbs, adjectives, names, and nouns with *der/die/das* or *mein*.
+fa: هر جا در جملهٔ مثبت ein یا هیچ آرتیکلی نیست، از kein استفاده کنید؛ بقیهٔ جاها nicht. جای nicht معمولاً آخر جمله یا درست قبل از چیزی است که منفی می‌شود.
+t: Positive | Negative
+t: Ich habe **ein** Auto. | Ich habe **kein** Auto.
+t: Ich trinke Kaffee. | Ich trinke **keinen** Kaffee.
+t: Ich komme heute. | Ich komme heute **nicht**.
+t: Die Suppe ist heiß. | Die Suppe ist **nicht** heiß.
+t: Ich mag den Käse. | Ich mag den Käse **nicht**.
+p: *Kein* takes the endings of *ein*, and it has a plural: *keine Eier*. *Nicht* stands at the end, but before an adjective, a place or a preposition: *Ich wohne nicht in Berlin*.
+ex: Ich esse kein Fleisch. | I don't eat meat.
+ex: Wir haben keine Eier mehr. | We have no eggs left.
+ex: Das schmeckt mir nicht. | I don't like the taste.
+ex: Der Laden ist heute nicht offen. | The shop isn't open today.
+? mc: Ich habe ___ Zeit. | *keine | nicht | kein >> Zeit (die), no article → keine
+? mc: Das Brot ist ___ frisch. | *nicht | kein | keine >> adjective → nicht
+? mc: Er isst ___ Fisch. | *keinen | nicht | kein >> der Fisch, accusative → keinen
+? mc: Ich kenne die Frau ___. | *nicht | keine | kein >> definite article → nicht
+? mc: Wir haben ___ Tomaten. | *keine | nicht | keinen >> plural → keine
+? mc: Heute arbeite ich ___. | *nicht | kein | keine
+? gap: Sie trinkt ___ Milch. (no) | keine
+? gap: Ich wohne ___ in München. (not) | nicht
+? gap: Das ist ___ Problem. (not a, das Problem) | kein
+? ord: Ich mag den Kaffee nicht. | I don't like the coffee.
+? tr: I don't have a car. | Ich habe kein Auto.
+? tr: I don't eat meat. | Ich esse kein Fleisch.
+--- dialog Auf dem Markt | Saturday morning at the market.
+m Verkäufer: Guten Morgen! Was darf es sein? | Good morning! What can I get you?
+f Mina: Guten Morgen! Ich hätte gern ein Kilo Tomaten. | Good morning! I'd like a kilo of tomatoes.
+m Verkäufer: Gern. Sonst noch etwas? | Certainly. Anything else?
+f Mina: Ja, ich brauche noch eine Gurke und einen Salat. | Yes, I also need a cucumber and a lettuce.
+m Verkäufer: Die Erdbeeren sind heute auch sehr gut. | The strawberries are very good today too.
+f Mina: Was kosten sie? | How much are they?
+m Verkäufer: Die Schale kostet drei Euro fünfzig. | The punnet costs three euros fifty.
+f Mina: Dann nehme ich eine Schale. Das ist alles. | Then I'll take a punnet. That's all.
+m Verkäufer: Das macht zusammen neun Euro zwanzig. | That's nine euros twenty altogether.
+f Mina: Hier sind zehn Euro. | Here are ten euros.
+m Verkäufer: Und achtzig Cent zurück. Schönen Tag noch! | And eighty cents change. Have a nice day!
+? mc: Was kauft Mina nicht? | *Käse | Tomaten | eine Gurke
+? mc: Was kosten die Erdbeeren? | *3,50 € | 9,20 € | 2,50 €
+? mc: Wie viel bezahlt Mina zusammen? | *9,20 € | 10,00 € | 9,80 €
+--- read Frühstück in Deutschland | 
+Viele Deutsche essen zum Frühstück Brot oder Brötchen. | Many Germans eat bread or rolls for breakfast.
+Dazu gibt es Butter, Käse, Wurst oder Marmelade. | With it there's butter, cheese, cold meat or jam.
+Jonas trinkt morgens immer Kaffee mit Milch. | Jonas always drinks coffee with milk in the morning.
+Er isst zwei Brötchen und ein Ei. | He eats two rolls and an egg.
+Lea ist Vegetarierin. Sie isst kein Fleisch und keine Wurst. | Lea is a vegetarian. She doesn't eat meat or sausage.
+Sie nimmt meistens Müsli mit Joghurt und Obst. | She usually has muesli with yoghurt and fruit.
+Ich trinke keinen Kaffee. Ich trinke Tee. | I don't drink coffee. I drink tea.
+Im Iran essen wir Brot mit Käse und Walnüssen. | In Iran we eat bread with cheese and walnuts.
+Am Sonntag frühstücken wir oft alle zusammen. | On Sundays we often all have breakfast together.
+? tf: Jonas trinkt Kaffee mit Milch. | richtig
+? mc: Was isst Lea nicht? | *Wurst | Obst | Joghurt
+? tf: Mina trinkt gern Kaffee. | falsch >> Sie trinkt keinen Kaffee.
+? mc: Wann frühstücken alle zusammen? | *am Sonntag | am Samstag | jeden Tag
+--- phrases
+Was darf es sein? | What can I get you? (seller) | چه چیزی میل دارید؟ (فروشنده)
+Ich hätte gern ein Kilo Äpfel. | I'd like a kilo of apples. | یک کیلو سیب می‌خواستم.
+Was kostet das? | How much is that? | این چند است؟
+Sonst noch etwas? | Anything else? | چیز دیگری هم می‌خواهید؟
+Das ist alles, danke. | That's all, thanks. | همین، ممنون.
+Haben Sie auch frisches Brot? | Do you also have fresh bread? | نان تازه هم دارید؟
+Wo finde ich die Milch? | Where can I find the milk? | شیر را کجا پیدا کنم؟
+Das schmeckt sehr gut! | That tastes very good! | خیلی خوشمزه است!
+Guten Appetit! | Enjoy your meal! | نوش جان!
+--- write Einkaufen | 25
+task: Your flatmate is going shopping. Write a message about what you need.
+point: Greeting
+point: Three things you need, with the amount
+point: Something you don't need or don't eat
+point: Thank you
+model: Hallo Lea! Kaufst du bitte ein Kilo Kartoffeln, einen Salat und zwei Flaschen Wasser? Wir brauchen kein Brot, ich habe noch Brot. Vielen Dank! Mina
+--- speak Essen und Trinken
+q: Was essen Sie zum Frühstück? | What do you eat for breakfast? | Ich esse Brot mit Käse und trinke Tee.
+q: Trinken Sie gern Kaffee? | Do you like coffee? | Nein, ich trinke keinen Kaffee. Ich trinke gern Tee.
+q: Was kaufen Sie im Supermarkt? | What do you buy at the supermarket? | Ich kaufe Obst, Gemüse, Brot und Milch.
+q: Was essen Sie nicht? | What don't you eat? | Ich esse kein Schweinefleisch.
+
+=== 6 | A1 | Im Restaurant | Eating out | در رستوران | 40
+goal: order, pay and complain politely
+goal: say what you would like and what you like doing
+goal: use verbs that change their vowel
+--- gram moechten | *möchten, mögen* and *gern* | خواستن، دوست داشتن و gern
+p: *Ich möchte* ("I would like") is the polite way to ask for something. *Ich mag* ("I like") is for things and people. To say you like **doing** something, use the verb + **gern**.
+fa: برای «دوست دارم کاری را انجام دهم» از gern استفاده کنید: Ich koche gern. برای چیزها و آدم‌ها: Ich mag Pizza. برای سفارش مؤدبانه: Ich möchte …
+t: Person | möchten | mögen
+t: ich | möchte | mag
+t: du | möchtest | magst
+t: er / sie / es | möchte | mag
+t: wir | möchten | mögen
+t: ihr | möchtet | mögt
+t: sie / Sie | möchten | mögen
+p: Compare: *gern – lieber – am liebsten* (like – prefer – like best). A second verb goes to the **end** of the sentence in the infinitive: *Ich möchte einen Tee **trinken***.
+ex: Ich möchte bitte zahlen. | I'd like to pay, please.
+ex: Magst du Fisch? | Do you like fish?
+ex: Ich esse gern Reis. | I like eating rice.
+ex: Ich trinke lieber Tee als Kaffee. | I prefer tea to coffee.
+ex: Wir möchten einen Tisch für vier Personen reservieren. | We'd like to book a table for four.
+warn: *ich möchte* and *er möchte* have no -t at the end: never "er möchtet".
+? gap: Ich ___ eine Suppe, bitte. (möchten) | möchte
+? gap: Was ___ du trinken? (möchten) | möchtest
+? gap: Mein Bruder ___ keinen Käse. (mögen) | mag
+? gap: Was ___ Sie essen? (möchten) | möchten
+? gap: ___ du Schokolade? (mögen) | Magst
+? mc: "I like cooking." | *Ich koche gern. | Ich mag gern. | Ich möchte koche. >> Verb + gern
+? mc: Ich trinke ___ Tee als Kaffee. | *lieber | gern | am liebsten >> comparing two things → lieber
+? mc: Am ___ esse ich Pizza. | *liebsten | lieber | gern
+? ord: Ich möchte einen Kaffee trinken. | I'd like to drink a coffee.
+? ord: Wir möchten einen Tisch reservieren. | We'd like to book a table.
+? tr: I would like to pay. | Ich möchte zahlen. | Ich möchte bezahlen. | Ich möchte bitte zahlen.
+? tr: I like reading. | Ich lese gern. | Ich lese gerne.
+--- gram stemchange | Verbs that change their vowel | فعل‌های با تغییر مصوت
+p: Some very common verbs change their vowel, but **only** with *du* and *er/sie/es*. The endings stay the same. There are three patterns.
+fa: تغییر مصوت فقط در du و er/sie/es است؛ ich و wir و بقیه عادی‌اند. پس فقط شکل «er» را حفظ کنید: er isst، er schläft.
+t: | e → i | e → ie | a → ä
+t: | essen, nehmen, geben, sprechen, helfen | lesen, sehen, empfehlen | fahren, schlafen, tragen, laufen
+t: ich | esse / nehme | lese / sehe | fahre / schlafe
+t: du | **isst / nimmst** | **liest / siehst** | **fährst / schläfst**
+t: er / sie / es | **isst / nimmt** | **liest / sieht** | **fährt / schläft**
+t: wir | essen / nehmen | lesen / sehen | fahren / schlafen
+t: ihr | esst / nehmt | lest / seht | fahrt / schlaft
+t: sie / Sie | essen / nehmen | lesen / sehen | fahren / schlafen
+ex: Was nimmst du? – Ich nehme die Suppe. | What are you having? – I'll have the soup.
+ex: Lea isst kein Fleisch. | Lea doesn't eat meat.
+ex: Er liest die Speisekarte. | He's reading the menu.
+ex: Das Baby schläft schon. | The baby is already asleep.
+? gap: Was ___ du zum Frühstück? (essen) | isst
+? gap: Er ___ den Fisch. (nehmen) | nimmt
+? gap: Lea ___ ein Buch. (lesen) | liest
+? gap: Ich ___ die Pizza. (nehmen) | nehme >> No change with ich!
+? gap: ___ du nach Berlin? (fahren) | Fährst
+? gap: Das Kind ___ acht Stunden. (schlafen) | schläft
+? gap: Der Kellner ___ den Fisch. (empfehlen) | empfiehlt
+? gap: Wir ___ um eins. (essen) | essen
+? mc: ___ du mir bitte das Salz? | *Gibst | Gebst | Gibt
+? mc: Jonas ___ seiner Mutter. (helfen) | *hilft | helft | helfe
+? tr: She sees the waiter. | Sie sieht den Kellner.
+? tr: What are you having? (du, nehmen) | Was nimmst du?
+--- dialog Im Restaurant | Mina and Jonas go out for dinner.
+m Kellner: Guten Abend! Haben Sie reserviert? | Good evening! Do you have a reservation?
+m Jonas: Ja, auf den Namen Weber. Ein Tisch für zwei. | Yes, in the name of Weber. A table for two.
+m Kellner: Bitte schön, hier am Fenster. Hier ist die Karte. | Here you are, by the window. Here's the menu.
+f Mina: Danke. Was empfehlen Sie? | Thank you. What do you recommend?
+m Kellner: Der Fisch ist heute sehr gut. | The fish is very good today.
+f Mina: Dann nehme ich den Fisch mit Kartoffeln, bitte. | Then I'll have the fish with potatoes, please.
+m Jonas: Und ich möchte das Schnitzel mit Salat. | And I'd like the schnitzel with salad.
+m Kellner: Und was möchten Sie trinken? | And what would you like to drink?
+m Jonas: Ein Bier und ein Mineralwasser, bitte. | A beer and a mineral water, please.
+f Mina: Entschuldigung, wir möchten bitte zahlen. | Excuse me, we'd like to pay, please.
+m Kellner: Zusammen oder getrennt? | Together or separately?
+m Jonas: Zusammen, bitte. Mina, ich lade dich ein! | Together, please. Mina, it's on me!
+? mc: Was isst Mina? | *Fisch mit Kartoffeln | Schnitzel mit Salat | Fisch mit Salat
+? mc: Wo ist der Tisch? | *am Fenster | an der Tür | im Garten
+? mc: Wer bezahlt? | *Jonas | Mina | beide getrennt
+--- read Restaurant „Zum Löwen“ | 
+Das Restaurant „Zum Löwen“ ist klein und gemütlich. | The restaurant "Zum Löwen" is small and cosy.
+Es liegt im Zentrum von Leipzig. | It is in the centre of Leipzig.
+Mittags gibt es ein Tagesgericht für neun Euro. | At lunchtime there's a dish of the day for nine euros.
+Der Koch heißt Paolo und kommt aus Italien. | The chef is called Paolo and comes from Italy.
+Seine Nudeln sind sehr beliebt. | His pasta is very popular.
+Es gibt auch viele Gerichte ohne Fleisch. | There are also many dishes without meat.
+Am Montag ist das Restaurant geschlossen. | On Mondays the restaurant is closed.
+Am Wochenende muss man einen Tisch reservieren. | At the weekend you have to book a table.
+Mein Tipp: Nehmen Sie als Nachspeise den Apfelkuchen! | My tip: have the apple cake for dessert!
+? mc: Wann ist das Restaurant geschlossen? | *am Montag | am Sonntag | am Wochenende
+? tf: Der Koch kommt aus Leipzig. | falsch >> Paolo kommt aus Italien.
+? mc: Was kostet das Tagesgericht? | *neun Euro | neunzehn Euro | neunzig Euro
+? tf: Man kann dort auch vegetarisch essen. | richtig
+--- phrases
+Ich möchte einen Tisch für zwei Personen reservieren. | I'd like to book a table for two. | می‌خواهم یک میز دونفره رزرو کنم.
+Die Speisekarte, bitte. | The menu, please. | منو لطفاً.
+Was empfehlen Sie? | What do you recommend? | چه پیشنهاد می‌کنید؟
+Ich nehme die Suppe. | I'll have the soup. | من سوپ برمی‌دارم.
+Ohne Fleisch, bitte. | Without meat, please. | بدون گوشت لطفاً.
+Entschuldigung, die Suppe ist kalt. | Excuse me, the soup is cold. | ببخشید، سوپ سرد است.
+Die Rechnung, bitte. | The bill, please. | صورتحساب لطفاً.
+Zusammen oder getrennt? | Together or separately? | با هم یا جدا؟
+Stimmt so! | Keep the change! | بقیه‌اش مال خودتان!
+--- write Eine Einladung zum Essen | 30
+task: Invite a friend to a restaurant.
+point: Which restaurant, and what you like there
+point: Day and time
+point: Ask if your friend has time
+model: Lieber Carlos, ich möchte am Freitag essen gehen. Das Restaurant „Zum Löwen“ ist sehr gut und nicht teuer. Hast du um 19 Uhr Zeit? Ich reserviere einen Tisch. Viele Grüße, Mina
+--- speak Im Restaurant
+q: Guten Tag! Was möchten Sie essen? | Hello! What would you like to eat? | Ich nehme den Fisch mit Reis, bitte.
+q: Und was möchten Sie trinken? | And what would you like to drink? | Ein Mineralwasser, bitte.
+q: Hat es Ihnen geschmeckt? | Did you enjoy it? | Ja, danke. Es war sehr gut.
+q: Was essen Sie am liebsten? | What do you like eating best? | Am liebsten esse ich Reis mit Lamm.

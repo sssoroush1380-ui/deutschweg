@@ -1,0 +1,623 @@
+=== 7 | A1 | Meine Wohnung | Home and furniture | خانه و وسایل | 37
+goal: describe a flat and its rooms
+goal: say what there is and what things are like
+goal: replace nouns with ihn, sie, es
+--- gram esgibt | *es gibt* and describing things | «وجود دارد» و توصیف
+p: *Es gibt* means both "there is" and "there are". It never changes, and it takes the **accusative**. An adjective **after** *sein* has no ending at all: *Die Küche ist klein. Die Zimmer sind klein.*
+fa: es gibt یعنی «وجود دارد / هست» و بعدش آکوزاتیو می‌آید. صفتی که بعد از sein بیاید هیچ پایانی نمی‌گیرد؛ درست مثل فارسی.
+t: | Example
+t: masculine | Es gibt **einen** Balkon.
+t: neuter | Es gibt **ein** Bad.
+t: feminine | Es gibt **keine** Badewanne.
+t: plural | Es gibt drei Zimmer.
+t: adjective after *sein* | Der Balkon ist groß, aber die Küche ist klein.
+p: Make adjectives stronger or weaker: *sehr* (very), *zu* (too), *ziemlich* (quite), *ein bisschen* (a bit), *gar nicht* (not at all).
+ex: In der Wohnung gibt es einen Balkon. | There's a balcony in the flat.
+ex: Gibt es hier einen Aufzug? | Is there a lift here?
+ex: Das Zimmer ist hell und sehr ruhig. | The room is bright and very quiet.
+ex: Die Miete ist zu hoch. | The rent is too high.
+warn: "There are three rooms" is *Es **gibt** drei Zimmer*, never *Es geben*.
+? gap: Es gibt ___ Keller. (ein, der Keller) | einen >> es gibt + accusative
+? gap: Gibt es ___ Garten? (ein, der Garten) | einen
+? gap: Es gibt leider ___ Badewanne. (no) | keine
+? gap: In der Küche ___ es zwei Fenster. (geben) | gibt >> es gibt never changes.
+? mc: Die Zimmer sind ___. | *groß | große | großen >> No ending after sein.
+? mc: 1500 Euro? Das ist ___ teuer! | *zu | gern | viel
+? mc: „Die Wohnung ist gar nicht laut.“ It is … | *quiet | loud | quite loud
+? ord: Gibt es hier einen Supermarkt? | Is there a supermarket here?
+? tr: The kitchen is very small. | Die Küche ist sehr klein.
+? tr: There is a balcony. | Es gibt einen Balkon.
+--- gram pronakk | Pronouns in the accusative: *mich, dich, ihn …* | ضمیر مفعولی
+p: Every noun has a gender, so "it" can be **er, sie** or **es**: *Der Tisch ist neu. **Er** ist schön.* As an object the pronoun goes into the accusative. Only *er → ihn* follows the same -n pattern as *der → den*.
+fa: برای «آن» باید به جنس اسم نگاه کنید: der Tisch → er / ihn، die Lampe → sie، das Bett → es. ich → mich و du → dich یعنی «مرا» و «تو را».
+t: Nominative | ich | du | er | sie | es | wir | ihr | sie / Sie
+t: Accusative | mich | dich | **ihn** | sie | es | uns | euch | sie / Sie
+ex: Der Stuhl ist schön. Ich kaufe ihn. | The chair is nice. I'm buying it.
+ex: Wo ist die Lampe? Ich sehe sie nicht. | Where's the lamp? I can't see it.
+ex: Das Bett ist zu groß. Wir nehmen es nicht. | The bed is too big. We won't take it.
+ex: Verstehst du mich? | Do you understand me?
+ex: Ich rufe Sie morgen an. | I'll call you tomorrow. (formal)
+? mc: Der Schrank ist neu. ___ ist sehr groß. | *Er | Es | Ihn >> subject, masculine → er
+? mc: Der Tisch ist schön. Ich nehme ___. | *ihn | er | es >> object, masculine → ihn
+? mc: Wie findest du die Lampe? – Ich finde ___ hässlich. | *sie | ihn | es
+? mc: Das Sofa ist billig. Wir kaufen ___. | *es | ihn | sie
+? mc: Kennst du die Nachbarn? – Ja, ich kenne ___. | *sie | ihn | euch >> plural → sie
+? gap: Ich liebe ___. (du) | dich
+? gap: Verstehen Sie ___? (ich) | mich
+? gap: Wir sind hier! Siehst du ___? (wir) | uns
+? gap: Wo ist der Schlüssel? Ich finde ___ nicht. | ihn
+? tr: The chair is comfortable. I'm buying it. | Der Stuhl ist bequem. Ich kaufe ihn.
+? tr: I don't understand you. (Sie) | Ich verstehe Sie nicht.
+--- dialog Die Wohnungsbesichtigung | Olena is looking at a flat.
+m Vermieter: Kommen Sie herein! Das ist der Flur. | Come in! This is the hallway.
+f Olena: Danke. Wie viele Zimmer hat die Wohnung? | Thank you. How many rooms does the flat have?
+m Vermieter: Zwei Zimmer, eine Küche und ein Bad. | Two rooms, a kitchen and a bathroom.
+f Olena: Gibt es auch einen Balkon? | Is there a balcony as well?
+m Vermieter: Leider nicht. Aber es gibt einen Keller. | Unfortunately not. But there's a cellar.
+f Olena: Das Wohnzimmer ist schön hell. Und wie hoch ist die Miete? | The living room is nice and bright. And how much is the rent?
+m Vermieter: 520 Euro kalt, 650 Euro warm. | 520 euros without utilities, 650 with.
+f Olena: Ist die Straße laut? | Is the street loud?
+m Vermieter: Nein, hier ist es sehr ruhig. | No, it's very quiet here.
+f Olena: Die Wohnung gefällt mir. Ich möchte sie gern nehmen. | I like the flat. I'd like to take it.
+? mc: Was gibt es in der Wohnung nicht? | *einen Balkon | einen Keller | eine Küche
+? mc: Wie hoch ist die Warmmiete? | *650 € | 520 € | 560 €
+? mc: Wie ist die Straße? | *ruhig | laut | dunkel
+--- read Unsere WG | 
+Ich wohne in einer WG mit Jonas und Lea. | I live in a shared flat with Jonas and Lea.
+Die Wohnung ist im dritten Stock und hat vier Zimmer. | The flat is on the third floor and has four rooms.
+Es gibt eine große Küche. Dort essen wir oft zusammen. | There's a big kitchen. We often eat together there.
+Mein Zimmer ist klein, aber gemütlich. | My room is small but cosy.
+Ich habe ein Bett, einen Schreibtisch und ein Regal. | I have a bed, a desk and a bookcase.
+Der Schreibtisch ist alt. Ich finde ihn schön. | The desk is old. I like it.
+Es gibt nur ein Bad. Das ist morgens ein Problem! | There's only one bathroom. That's a problem in the mornings!
+Einen Aufzug gibt es leider nicht. | Unfortunately there's no lift.
+Die Miete ist nicht hoch und die Nachbarn sind nett. | The rent isn't high and the neighbours are nice.
+? mc: Wo ist die Wohnung? | *im dritten Stock | im ersten Stock | im Erdgeschoss
+? tf: Es gibt zwei Bäder. | falsch >> Es gibt nur ein Bad.
+? tf: Das Haus hat keinen Aufzug. | richtig
+? mc: Wie findet Mina den Schreibtisch? | *schön | hässlich | zu klein
+--- phrases
+Ich suche eine Wohnung. | I'm looking for a flat. | دنبال یک خانه می‌گردم.
+Ist das Zimmer noch frei? | Is the room still available? | اتاق هنوز خالی است؟
+Wie hoch ist die Miete? | How much is the rent? | اجاره چقدر است؟
+Wann kann ich die Wohnung sehen? | When can I see the flat? | کی می‌توانم خانه را ببینم؟
+In welchem Stock ist die Wohnung? | Which floor is the flat on? | خانه در کدام طبقه است؟
+Kommen Sie herein! | Come in! | بفرمایید تو!
+Die Heizung funktioniert nicht. | The heating isn't working. | گرمایش کار نمی‌کند.
+Die Wohnung gefällt mir. | I like the flat. | از این خانه خوشم می‌آید.
+--- write Meine Wohnung | 35
+task: Describe your flat or room to a friend.
+point: How many rooms there are
+point: What is in your room
+point: What you like and don't like
+model: Meine Wohnung hat drei Zimmer, eine Küche und ein Bad. Es gibt auch einen Balkon. In meinem Zimmer gibt es ein Bett, einen Schrank und einen Schreibtisch. Die Wohnung ist hell, aber die Straße ist ein bisschen laut.
+--- speak Wohnen
+q: Wie viele Zimmer hat Ihre Wohnung? | How many rooms does your flat have? | Meine Wohnung hat drei Zimmer.
+q: Gibt es einen Balkon? | Is there a balcony? | Ja, es gibt einen Balkon.
+q: Wie ist Ihr Zimmer? | What is your room like? | Mein Zimmer ist klein, aber sehr hell.
+q: Wie hoch ist die Miete? | How much is the rent? | Die Miete ist 500 Euro.
+
+=== 8 | A1 | Mein Alltag | Daily routine and housework | زندگی روزمره | 38
+goal: describe your day from morning to night
+goal: use separable verbs
+goal: put time expressions in the right place
+--- gram separable | Separable verbs | فعل‌های جداشدنی
+p: Many verbs have a small prefix that carries the stress: ***auf**stehen, **ein**kaufen, **an**rufen*. In a normal sentence the prefix breaks off and goes to the **very end**.
+fa: پیشوند جدا می‌شود و به آخر جمله می‌رود: Ich stehe um sieben auf. تا آخر جمله صبر کنید؛ معنی با پیشوند کامل می‌شود. مثل «برگشتن» که «بر» و «گشتن» دارد.
+t: Infinitive | Position 2 | Middle | End
+t: aufstehen (get up) | Ich **stehe** | um sieben Uhr | **auf**.
+t: einkaufen (shop) | Lea **kauft** | am Samstag | **ein**.
+t: anrufen (phone) | **Rufst** du | mich heute | **an**?
+t: fernsehen (watch TV) | Wir **sehen** | am Abend | **fern**.
+p: **Separable:** ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, weg-, zu-, zurück-. **Never separable:** be-, ge-, er-, ver-, zer-, emp-, ent-, miss- (*Ich bezahle. Ich verstehe.*).
+p: With *möchten* and the modal verbs the infinitive stays together at the end: *Ich möchte morgen **einkaufen***.
+ex: Ich stehe um halb sieben auf. | I get up at half past six.
+ex: Der Kurs fängt um sechs an. | The course starts at six.
+ex: Kommst du mit? | Are you coming along?
+ex: Ich räume am Sonntag mein Zimmer auf. | I tidy my room on Sunday.
+? gap: Ich stehe um sieben Uhr ___. (aufstehen) | auf
+? gap: Rufst du mich morgen ___? (anrufen) | an
+? gap: Wir kaufen am Samstag ___. (einkaufen) | ein
+? gap: Der Film ___ um acht an. (anfangen) | fängt >> a → ä with er/sie/es
+? gap: Abends sieht er immer ___. (fernsehen) | fern
+? mc: Which verb is NOT separable? | *bezahlen | aufstehen | mitkommen >> be- never separates.
+? mc: Which verb is NOT separable? | *verstehen | anrufen | einkaufen
+? ord: Ich räume heute mein Zimmer auf. // Heute räume ich mein Zimmer auf. | I'm tidying my room today.
+? ord: Wann stehst du am Sonntag auf? | When do you get up on Sunday?
+? ord: Ich möchte morgen einkaufen. // Morgen möchte ich einkaufen. | I'd like to go shopping tomorrow.
+? tr: I get up at six o'clock. | Ich stehe um sechs Uhr auf. | Um sechs Uhr stehe ich auf. | Ich stehe um sechs auf.
+? tr: Are you coming along? (du) | Kommst du mit?
+--- gram timeorder | Time and word order | زمان و ترتیب جمله
+p: Time expressions like position 1 or the place right after the verb. When several details meet, the order is **time – manner – place** (*te-ka-mo-lo*: when, why, how, where).
+fa: ترتیب معمول: اول زمان، بعد چگونگی، بعد مکان: Ich fahre morgen mit dem Bus nach Köln. (فردا – با اتوبوس – به کلن)
+t: Position 1 | Verb | Time | How | Place | End
+t: Ich | fahre | jeden Tag | mit dem Rad | zur Arbeit. |
+t: Morgens | trinke | ich immer | | zu Hause | Kaffee.
+t: Danach | räume | ich | schnell | die Küche | auf.
+t: Never → always | nie | selten | manchmal | oft | meistens | immer
+t: | 0 % | 10 % | 40 % | 70 % | 85 % | 100 %
+p: Connect a story with **zuerst** (first), **dann** (then), **danach** (after that), **zum Schluss** (finally). The verb still stays in position 2: *Dann **frühstücke ich***. Repeated times take an -s: *morgens, abends, montags*.
+ex: Ich fahre jeden Tag mit dem Bus zur Arbeit. | I go to work by bus every day.
+ex: Zuerst dusche ich, dann frühstücke ich. | First I have a shower, then I have breakfast.
+ex: Abends lese ich oft ein Buch. | In the evening I often read a book.
+ex: Er kommt nie pünktlich. | He never comes on time.
+? mc: Which sentence is correct? | *Ich fahre morgen mit dem Zug nach Berlin. | Ich fahre nach Berlin mit dem Zug morgen. | Ich fahre mit dem Zug nach Berlin morgen. >> time – manner – place
+? mc: Dann ___ eine Pause. | *mache ich | ich mache | machen ich >> Verb in position 2.
+? mc: 100 % = | *immer | nie | manchmal
+? mc: 0 % = | *nie | selten | oft
+? mc: Ich lerne jeden Montag Deutsch. = Ich lerne ___ Deutsch. | *montags | am Montage | Montag
+? ord: Zuerst dusche ich. | First I have a shower.
+? ord: Ich gehe abends oft spazieren. // Abends gehe ich oft spazieren. | I often go for a walk in the evening.
+? ord: Danach fahre ich mit dem Bus zur Arbeit. | After that I go to work by bus. (Start with "Danach")
+? tr: I always drink tea in the morning. | Ich trinke morgens immer Tee. | Morgens trinke ich immer Tee. | Ich trinke am Morgen immer Tee. | Am Morgen trinke ich immer Tee.
+? tr: Then I go home. | Dann gehe ich nach Hause.
+--- dialog Wer putzt das Bad? | Sunday in the shared flat.
+f Lea: Jonas, die Küche ist total chaotisch! Räumst du bitte auf? | Jonas, the kitchen is a total mess! Will you tidy up, please?
+m Jonas: Jetzt? Ich sehe gerade fern. | Now? I'm watching TV.
+f Lea: Wir machen einen Plan. Ich putze das Bad. | Let's make a plan. I'll clean the bathroom.
+f Mina: Und ich kaufe ein. Was brauchen wir? | And I'll do the shopping. What do we need?
+f Lea: Milch, Eier und Spülmittel. | Milk, eggs and washing-up liquid.
+m Jonas: Na gut, dann räume ich die Küche auf und bringe den Müll raus. | All right, then I'll tidy the kitchen and take the rubbish out.
+f Lea: Super! Und wann fangen wir an? | Great! And when do we start?
+m Jonas: In zehn Minuten. Der Film ist gleich zu Ende. | In ten minutes. The film is nearly over.
+f Mina: Danach koche ich für alle! | Afterwards I'll cook for everyone!
+? mc: Was macht Jonas am Anfang? | *Er sieht fern. | Er schläft. | Er kocht.
+? mc: Wer kauft ein? | *Mina | Lea | Jonas
+? mc: Wann fangen sie an? | *in zehn Minuten | jetzt | morgen
+--- read Ein Tag von Lea | 
+Lea steht jeden Tag um Viertel vor sieben auf. | Lea gets up at quarter to seven every day.
+Zuerst duscht sie, dann frühstückt sie schnell. | First she has a shower, then she has a quick breakfast.
+Um halb acht fährt sie mit dem Fahrrad zur Universität. | At half past seven she cycles to the university.
+Die Vorlesung fängt um acht Uhr an. | The lecture starts at eight.
+Mittags isst sie in der Mensa. | At midday she eats in the canteen.
+Am Nachmittag arbeitet sie manchmal in einem Café. | In the afternoon she sometimes works in a café.
+Abends ruft sie oft ihre Mutter an. | In the evening she often calls her mother.
+Danach lernt sie noch ein bisschen oder sieht fern. | After that she studies a bit or watches TV.
+Meistens geht sie um elf Uhr ins Bett. | She usually goes to bed at eleven.
+? mc: Wann steht Lea auf? | *um 6:45 Uhr | um 7:15 Uhr | um 7:30 Uhr
+? mc: Wie kommt sie zur Universität? | *mit dem Fahrrad | mit dem Bus | zu Fuß
+? tf: Lea arbeitet jeden Nachmittag im Café. | falsch >> Nur manchmal.
+? mc: Wen ruft Lea oft an? | *ihre Mutter | ihren Bruder | Mina
+--- phrases
+Wann stehst du auf? | When do you get up? | کی از خواب بیدار می‌شوی؟
+Ich habe heute frei. | I'm off today. | امروز تعطیلم.
+Ich bin gleich fertig. | I'm nearly finished. | الان تمام می‌کنم.
+Kannst du mir kurz helfen? | Can you help me for a moment? | می‌توانی یک لحظه کمکم کنی؟
+Ich muss los. | I have to go. | باید بروم.
+Beeil dich! | Hurry up! | عجله کن!
+Bis später! | See you later! | تا بعد!
+Schönes Wochenende! | Have a nice weekend! | آخر هفتهٔ خوبی داشته باشی!
+--- write Mein Tag | 40
+task: Describe a normal day in your life.
+point: When you get up
+point: What you do in the morning, at midday and in the evening
+point: Use zuerst, dann, danach
+point: Use at least two separable verbs
+model: Ich stehe um sieben Uhr auf. Zuerst dusche ich, dann frühstücke ich. Um acht fahre ich mit dem Bus zur Arbeit. Mittags esse ich in der Kantine. Nach der Arbeit kaufe ich ein. Abends sehe ich fern oder rufe Freunde an. Um elf Uhr gehe ich ins Bett.
+--- speak Tagesablauf
+q: Wann stehen Sie auf? | When do you get up? | Ich stehe um sieben Uhr auf.
+q: Was machen Sie am Abend? | What do you do in the evening? | Abends koche ich und sehe ein bisschen fern.
+q: Wer putzt bei Ihnen? | Who does the cleaning at your place? | Wir putzen zusammen.
+q: Was machen Sie am Wochenende? | What do you do at the weekend? | Am Wochenende kaufe ich ein und treffe Freunde.
+
+=== 9 | A1 | In der Stadt | Finding your way | در شهر | 42
+goal: ask for and give directions
+goal: tell people what to do with the imperative
+goal: say where things are
+--- gram imperative | The imperative | امر
+p: Use the imperative for instructions, requests and advice. There are three forms, one for each kind of "you".
+fa: سه شکل امر داریم: du (بدون -st و بدون ضمیر)، ihr (همان شکل ihr بدون ضمیر)، Sie (فعل + Sie). با bitte مؤدبانه می‌شود.
+t: | du | ihr | Sie
+t: gehen | Geh! | Geht! | Gehen Sie!
+t: warten | Warte! | Wartet! | Warten Sie!
+t: nehmen (e → i) | Nimm! | Nehmt! | Nehmen Sie!
+t: fahren (a → ä drops!) | Fahr! | Fahrt! | Fahren Sie!
+t: abbiegen | Bieg ab! | Biegt ab! | Biegen Sie ab!
+t: sein | **Sei** ruhig! | **Seid** ruhig! | **Seien Sie** ruhig!
+p: Soften it with *bitte* or *mal*: *Komm mal bitte! Warten Sie bitte einen Moment!*
+ex: Gehen Sie geradeaus! | Go straight on!
+ex: Nimm den Bus! | Take the bus!
+ex: Biegen Sie an der Ampel links ab. | Turn left at the traffic lights.
+ex: Wartet bitte hier! | Please wait here!
+warn: The *du* form keeps **e → i/ie** (*Nimm! Lies!*) but drops the umlaut (*Fahr! Schlaf!*).
+? gap: ___ Sie bitte hier! (warten) | Warten
+? gap: ___ Sie die erste Straße rechts! (nehmen) | Nehmen
+? gap: ___ den Bus, Lea! (nehmen) | Nimm >> du: nimmst → Nimm!
+? gap: Kinder, ___ bitte leise! (sein) | seid
+? gap: ___ bitte langsam, Jonas! (fahren) | Fahr | Fahre >> No umlaut in the du imperative.
+? mc: To your teacher: | *Sprechen Sie bitte langsam! | Sprich bitte langsam! | Sprecht bitte langsam!
+? mc: To two friends: | *Kommt mit! | Komm mit! | Kommen Sie mit!
+? mc: Imperative of *du liest* | *Lies! | Les! | Lest!
+? ord: Gehen Sie bitte geradeaus! // Bitte gehen Sie geradeaus! | Please go straight on!
+? ord: Biegen Sie hier links ab! | Turn left here!
+? tr: Come here, please! (du) | Komm bitte her! | Komm bitte hierher! | Bitte komm her! | Komm her, bitte!
+? tr: Go to the right! (Sie) | Gehen Sie nach rechts!
+--- gram wodative | Where? The dative with places | کجا؟ داتیو برای مکان
+p: After **wo?** (where at?) the prepositions *in, an, auf, neben, vor, hinter, über, unter, zwischen* take the **dative**: *der/das → dem, die → der*, plural *die → den*.
+fa: برای «کجا بودن» داتیو می‌آید: der/das می‌شود dem، die می‌شود der، و جمع می‌شود den. حالا der همیشه مذکر نیست: in der Stadt مؤنث است!
+t: | Masculine | Neuter | Feminine | Plural
+t: Nominative | der | das | die | die
+t: Dative | **dem** / einem | **dem** / einem | **der** / einer | **den** … -n
+t: Preposition | Meaning | Example
+t: in (im = in dem) | in | im Park, in der Stadt
+t: an (am = an dem) | at, on (edge, wall) | am Fenster, an der Ecke
+t: auf | on (top) | auf dem Tisch, auf der Straße
+t: neben | next to | neben der Bank
+t: vor / hinter | in front of / behind | vor dem Haus
+t: über / unter | above / under | unter der Brücke
+t: zwischen | between | zwischen dem Park und der Post
+ex: Die Apotheke ist neben dem Supermarkt. | The pharmacy is next to the supermarket.
+ex: Ich warte vor der Schule. | I'm waiting in front of the school.
+ex: Wir sind im Park. | We're in the park.
+ex: Das Café ist an der Ecke. | The café is on the corner.
+? gap: Ich bin ___ Park. (in dem) | im >> in dem = im
+? gap: Der Bus hält vor ___ Museum. (das Museum) | dem
+? gap: Die Bank ist neben ___ Post. (die Post) | der
+? gap: Wir treffen uns ___ Bahnhof. (an dem) | am
+? gap: Das Auto steht hinter ___ Haus. (das Haus) | dem
+? gap: Er sitzt in ___ Café. (a café) | einem
+? mc: Das Kino ist zwischen ___ Park und ___ Bank. | *dem / der | den / die | der / dem
+? mc: Die Katze liegt unter ___ Tisch. | *dem | den | der
+? mc: Ich wohne in ___ Goethestraße. | *der | die | dem >> die Straße → dative der
+? mc: *in dem* = | *im | ins | am
+? tr: The pharmacy is next to the bank. | Die Apotheke ist neben der Bank.
+? tr: I'm waiting in front of the cinema. | Ich warte vor dem Kino.
+--- dialog Entschuldigung, wo ist …? | Mina is lost.
+f Mina: Entschuldigung, ich suche die Stadtbibliothek. | Excuse me, I'm looking for the public library.
+m Mann: Die Bibliothek? Das ist nicht weit. | The library? It isn't far.
+m Mann: Gehen Sie hier geradeaus bis zur Ampel. | Go straight on here as far as the traffic lights.
+f Mina: Geradeaus bis zur Ampel, okay. | Straight on to the lights, okay.
+m Mann: Dann biegen Sie links ab und nehmen die zweite Straße rechts. | Then turn left and take the second street on the right.
+f Mina: Links und dann die zweite Straße rechts. | Left and then the second street on the right.
+m Mann: Genau. Die Bibliothek ist neben dem Theater. | Exactly. The library is next to the theatre.
+f Mina: Wie lange dauert das zu Fuß? | How long does it take on foot?
+m Mann: Ungefähr zehn Minuten. | About ten minutes.
+f Mina: Vielen Dank für Ihre Hilfe! | Thank you very much for your help!
+? mc: Wo ist die Bibliothek? | *neben dem Theater | neben der Ampel | hinter dem Theater
+? mc: An der Ampel geht Mina … | *nach links | nach rechts | geradeaus
+? mc: Wie lange geht man zu Fuß? | *zehn Minuten | zwei Minuten | zwanzig Minuten
+--- read Leipzig in einem Tag | 
+Leipzig ist eine schöne Stadt in Sachsen. | Leipzig is a beautiful city in Saxony.
+Beginnen Sie am Marktplatz in der Innenstadt. | Begin at the market square in the city centre.
+Dort steht das Alte Rathaus. Heute ist es ein Museum. | The Old Town Hall is there. Today it is a museum.
+Gehen Sie dann zur Thomaskirche. | Then go to St Thomas's Church.
+Vor der Kirche steht ein Denkmal für Johann Sebastian Bach. | In front of the church there is a monument to Johann Sebastian Bach.
+Mittags können Sie in einem Café am Markt essen. | At midday you can eat in a café on the market square.
+Am Nachmittag ist der Zoo sehr schön, besonders mit Kindern. | In the afternoon the zoo is lovely, especially with children.
+Am Abend gehen Sie ins Konzert. | In the evening go to a concert.
+Mein Tipp: Nehmen Sie das Fahrrad. In der Stadt gibt es viele Parks! | My tip: take a bike. There are many parks in the city!
+? mc: Was ist heute im Alten Rathaus? | *ein Museum | ein Café | eine Kirche
+? mc: Wo steht das Denkmal für Bach? | *vor der Kirche | hinter der Kirche | am Marktplatz
+? tf: Der Zoo ist gut für Familien. | richtig
+--- phrases
+Entschuldigung, wie komme ich zum Bahnhof? | Excuse me, how do I get to the station? | ببخشید، چطور به ایستگاه بروم؟
+Gibt es hier in der Nähe eine Apotheke? | Is there a pharmacy near here? | این نزدیکی داروخانه هست؟
+Gehen Sie geradeaus. | Go straight on. | مستقیم بروید.
+Biegen Sie links ab. | Turn left. | به چپ بپیچید.
+Nehmen Sie die zweite Straße rechts. | Take the second street on the right. | خیابان دوم سمت راست بروید.
+Das ist gleich um die Ecke. | It's just around the corner. | همین سرِ نبش است.
+Ich habe mich verlaufen. | I'm lost. | گم شده‌ام.
+Ich bin auch nicht von hier. | I'm not from here either. | من هم اهل اینجا نیستم.
+--- write Der Weg zu mir | 35
+task: A friend is visiting you. Write how to get from the station (or bus stop) to your home.
+point: Where to start
+point: Two or three directions in the imperative
+point: Where your house is (next to / opposite …)
+model: Liebe Olena, nimm am Bahnhof den Bus Nummer 5. Steig am Marktplatz aus. Geh geradeaus und dann die erste Straße links. Mein Haus ist neben der Apotheke. Bis Samstag! Mina
+--- speak Nach dem Weg fragen
+q: Entschuldigung, wo ist hier eine Bank? | Excuse me, where is there a bank here? | Gehen Sie geradeaus. Die Bank ist neben der Post.
+q: Wie komme ich zum Supermarkt? | How do I get to the supermarket? | Gehen Sie nach links und dann die zweite Straße rechts.
+q: Ist es weit? | Is it far? | Nein, nur fünf Minuten zu Fuß.
+q: Wo wohnen Sie? | Where do you live? | Ich wohne in der Goethestraße, neben dem Park.
+
+=== 10 | A1 | Unterwegs | Transport and tickets | حمل‌ونقل | 43
+goal: buy tickets and understand announcements
+goal: talk about how you travel
+goal: use the prepositions that always take dative or accusative
+--- gram datprep | Prepositions with the dative | حرف‌اضافه‌های داتیو
+p: Nine everyday prepositions are **always** followed by the dative: **aus, außer, bei, gegenüber, mit, nach, seit, von, zu**.
+fa: این حرف‌اضافه‌ها همیشه داتیو می‌گیرند. شعر حفظی: «aus, bei, mit, nach, von, seit, zu – immer mit dem Dativ, du!»
+t: Preposition | Meaning | Example
+t: aus | out of, from (origin) | aus der Türkei
+t: bei | at someone's, near, with | bei meiner Tante, beim Arzt
+t: mit | with, by (transport) | mit dem Zug, mit einer Freundin
+t: nach | after; to (cities, countries) | nach dem Kurs, nach Berlin
+t: seit | since, for (still going on) | seit einem Jahr
+t: von | from, of | von der Arbeit, vom Chef
+t: zu | to (people, places) | zum Bahnhof, zur Schule
+p: Short forms: *zu dem = **zum**, zu der = **zur**, von dem = **vom**, bei dem = **beim***.
+ex: Ich fahre mit dem Bus. | I go by bus.
+ex: Wie komme ich zum Flughafen? | How do I get to the airport?
+ex: Seit einem Monat lerne ich Deutsch. | I've been learning German for a month.
+ex: Heute bin ich beim Arzt. | Today I'm at the doctor's.
+warn: *Seit* goes with the **present** tense: "I have lived here for two years" = *Ich **wohne** seit zwei Jahren hier*.
+? gap: Ich fahre mit ___ Zug. (der) | dem
+? gap: Wir fahren mit ___ Straßenbahn. (die) | der
+? gap: Wie komme ich ___ Bahnhof? (zu dem) | zum
+? gap: Ich gehe ___ Post. (zu der) | zur
+? gap: Er wohnt bei ___ Eltern. (seine, plural) | seinen >> dative plural → -en
+? gap: Nach ___ Kurs trinken wir Kaffee. (der) | dem
+? mc: Ich wohne ___ drei Jahren hier. | *seit | vor | nach >> still going on → seit
+? mc: Morgen fahre ich ___ Berlin. | *nach | zu | in >> cities and countries without article → nach
+? mc: Ich komme gerade ___ Arbeit. | *von der | vom | aus dem
+? mc: Heute Nachmittag bin ich ___ Zahnarzt. | *beim | zum | am
+? tr: I go to work by bus. | Ich fahre mit dem Bus zur Arbeit.
+? tr: I have been living here for a year. | Ich wohne seit einem Jahr hier. | Ich lebe seit einem Jahr hier. | Seit einem Jahr wohne ich hier.
+--- gram akkprep | Prepositions with the accusative | حرف‌اضافه‌های آکوزاتیو
+p: Five prepositions are always followed by the accusative: **durch, für, gegen, ohne, um** (memory word: **DOGFU**).
+fa: این پنج‌تا همیشه آکوزاتیو می‌گیرند: durch، ohne، gegen، für، um (کلمهٔ کمکی: DOGFU).
+t: Preposition | Meaning | Example
+t: durch | through | durch den Park
+t: ohne | without | ohne meinen Pass
+t: gegen | against; around (time) | gegen den Verkehr, gegen acht Uhr
+t: für | for | für dich, für meinen Bruder
+t: um | around; at (clock) | um die Ecke, um neun Uhr
+ex: Die Fahrkarte ist für meine Schwester. | The ticket is for my sister.
+ex: Wir laufen durch den Park. | We walk through the park.
+ex: Ohne Fahrkarte darf man nicht fahren. | You're not allowed to travel without a ticket.
+ex: Der Kiosk ist gleich um die Ecke. | The kiosk is just around the corner.
+? gap: Das Geschenk ist für ___ Bruder. (mein) | meinen
+? gap: Wir gehen durch ___ Park. (der) | den
+? gap: Ich fahre nicht ohne ___. (du) | dich
+? gap: Das Auto fährt gegen ___ Baum. (ein, der Baum) | einen
+? gap: Die Bank ist um ___ Ecke. (die) | die
+? mc: Which preposition takes the accusative? | *ohne | mit | bei
+? mc: Which preposition takes the dative? | *seit | für | um
+? mc: Ist der Kaffee für ___? | *mich | mir | ich
+? tr: The ticket is for my father. | Die Fahrkarte ist für meinen Vater. | Das Ticket ist für meinen Vater.
+? ord: Ich fahre nie ohne Fahrkarte. | I never travel without a ticket.
+--- dialog Am Fahrkartenschalter | Carlos wants to go to Dresden.
+m Carlos: Guten Tag! Ich möchte eine Fahrkarte nach Dresden. | Hello! I'd like a ticket to Dresden.
+f Beamtin: Einfach oder hin und zurück? | Single or return?
+m Carlos: Hin und zurück, bitte. Zweite Klasse. | Return, please. Second class.
+f Beamtin: Wann möchten Sie fahren? | When do you want to travel?
+m Carlos: Morgen früh, so gegen neun Uhr. | Tomorrow morning, around nine.
+f Beamtin: Es gibt einen Zug um 9 Uhr 14. | There's a train at 9:14.
+m Carlos: Muss ich umsteigen? | Do I have to change?
+f Beamtin: Nein, der Zug fährt direkt. Ankunft 10 Uhr 28. | No, the train goes direct. Arrival 10:28.
+m Carlos: Gut. Von welchem Gleis fährt der Zug ab? | Good. Which platform does the train leave from?
+f Beamtin: Von Gleis elf. Das macht 54 Euro. | From platform eleven. That's 54 euros.
+? mc: Was für eine Fahrkarte kauft Carlos? | *hin und zurück | nur hin | eine Monatskarte
+? mc: Wann kommt der Zug an? | *um 10:28 Uhr | um 9:14 Uhr | um 10:18 Uhr
+? tf: Carlos muss umsteigen. | falsch >> Der Zug fährt direkt.
+--- read Mein Weg zur Arbeit | 
+Jonas arbeitet bei einer Firma im Süden von Leipzig. | Jonas works for a company in the south of Leipzig.
+Meistens fährt er mit dem Fahrrad zur Arbeit. | He mostly cycles to work.
+Er fährt durch den Park und braucht zwanzig Minuten. | He rides through the park and needs twenty minutes.
+Bei Regen nimmt er die Straßenbahn. | When it rains he takes the tram.
+Die Haltestelle ist gleich um die Ecke. | The stop is just around the corner.
+Er steigt am Hauptbahnhof um. | He changes at the main station.
+Mit der Straßenbahn dauert es eine halbe Stunde. | By tram it takes half an hour.
+Seit einem Jahr hat er kein Auto mehr. | He hasn't had a car for a year.
+Er sagt: „Ohne Auto lebe ich besser und spare viel Geld.“ | He says: "I live better without a car and save a lot of money."
+? mc: Wie fährt Jonas meistens zur Arbeit? | *mit dem Fahrrad | mit dem Auto | mit der Straßenbahn
+? mc: Wie lange dauert es mit der Straßenbahn? | *30 Minuten | 20 Minuten | 15 Minuten
+? tf: Jonas hat ein Auto. | falsch >> Er hat seit einem Jahr kein Auto mehr.
+? tf: Mit der Straßenbahn muss er umsteigen. | richtig
+--- phrases
+Einmal nach Dresden, bitte. | One ticket to Dresden, please. | یک بلیت به درسدن لطفاً.
+Hin und zurück, bitte. | Return, please. | رفت و برگشت لطفاً.
+Wann fährt der nächste Zug? | When does the next train leave? | قطار بعدی کی حرکت می‌کند؟
+Muss ich umsteigen? | Do I have to change? | باید خط عوض کنم؟
+Von welchem Gleis fährt der Zug? | Which platform does the train leave from? | قطار از کدام سکو می‌رود؟
+Der Zug hat zehn Minuten Verspätung. | The train is ten minutes late. | قطار ده دقیقه تأخیر دارد.
+Ist dieser Platz noch frei? | Is this seat free? | این صندلی خالی است؟
+Wo muss ich aussteigen? | Where do I have to get off? | کجا باید پیاده شوم؟
+Vorsicht an der Bahnsteigkante! | Stand clear of the platform edge! | مراقب لبهٔ سکو باشید!
+--- write Ich komme später | 25
+task: Your train is late. Write a message to a friend who is waiting.
+point: Say where you are
+point: Say what the problem is
+point: Say when you will arrive
+model: Hallo Carlos! Ich bin noch am Bahnhof in Dresden. Mein Zug hat dreißig Minuten Verspätung. Ich komme erst um halb sieben an. Bitte warte auf mich! Bis gleich! Mina
+--- speak Unterwegs
+q: Wie kommen Sie zur Arbeit? | How do you get to work? | Ich fahre mit dem Bus zur Arbeit.
+q: Wie lange dauert das? | How long does it take? | Das dauert ungefähr eine halbe Stunde.
+q: Einfach oder hin und zurück? | Single or return? | Hin und zurück, bitte.
+q: Haben Sie ein Auto? | Do you have a car? | Nein, ich fahre lieber mit dem Fahrrad.
+
+=== 11 | A1 | Freizeit | Hobbies and plans | اوقات فراغت | 48
+goal: talk about hobbies and abilities
+goal: make, accept and refuse suggestions
+goal: use modal verbs and connect sentences
+--- gram modals | Modal verbs | فعل‌های کمکی وجهی
+p: Six modal verbs say how you relate to an action: can, must, may, want, should. The modal is in **position 2** and the other verb goes to the **end** in the infinitive. Together they hold the sentence like a bracket.
+fa: فعل وجهی جای دوم و فعل اصلی به شکل مصدر آخر جمله: Ich kann heute nicht kommen. برخلاف فارسی، فعل دوم صرف نمی‌شود. شکل ich و er همیشه یکی است و -t ندارد.
+t: | können (can) | müssen (must) | dürfen (may) | wollen (want) | sollen (should)
+t: ich | kann | muss | darf | will | soll
+t: du | kannst | musst | darfst | willst | sollst
+t: er / sie / es | kann | muss | darf | will | soll
+t: wir | können | müssen | dürfen | wollen | sollen
+t: ihr | könnt | müsst | dürft | wollt | sollt
+t: sie / Sie | können | müssen | dürfen | wollen | sollen
+ex: Ich kann gut schwimmen. | I can swim well.
+ex: Heute muss ich lange arbeiten. | Today I have to work late.
+ex: Hier darf man nicht rauchen. | You're not allowed to smoke here.
+ex: Willst du mitkommen? | Do you want to come along?
+ex: Du sollst deine Mutter anrufen. | You're supposed to call your mother.
+warn: *Ich muss nicht* = "I don't have to". "You must not" is *Du **darfst nicht***. And *ich will* means "I want", not "I will".
+? gap: ___ du Gitarre spielen? (können) | Kannst
+? gap: Ich ___ heute nicht kommen. (können) | kann
+? gap: Jonas ___ am Samstag arbeiten. (müssen) | muss
+? gap: Hier ___ man nicht parken. (dürfen) | darf
+? gap: Was ___ ihr am Wochenende machen? (wollen) | wollt
+? gap: Wir ___ jetzt gehen. (müssen) | müssen
+? mc: "You must not swim here." | *Hier darf man nicht schwimmen. | Hier muss man nicht schwimmen. | Hier will man nicht schwimmen.
+? mc: "I don't have to work today." | *Ich muss heute nicht arbeiten. | Ich darf heute nicht arbeiten. | Ich will heute nicht arbeiten.
+? ord: Ich muss heute lange arbeiten. // Heute muss ich lange arbeiten. | I have to work late today.
+? ord: Kannst du mir bitte helfen? // Kannst du mir helfen, bitte? | Can you help me, please?
+? tr: I can't come today. | Ich kann heute nicht kommen. | Heute kann ich nicht kommen.
+? tr: Do you want to go to the cinema? (du) | Willst du ins Kino gehen? | Möchtest du ins Kino gehen?
+--- gram connectors1 | *und, aber, oder, denn, sondern* | حروف ربط ساده
+p: These five little words join two main sentences. They sit in **position 0**: they don't count, so the word order after them stays normal: subject, then verb.
+fa: این پنج کلمه جای فعل را عوض نمی‌کنند (جای صفر). aber = اما، denn = چون، sondern = بلکه (فقط بعد از جملهٔ منفی).
+t: Word | Meaning | Example
+t: und | and | Ich koche und Lea deckt den Tisch.
+t: aber | but | Ich habe Zeit, aber kein Geld.
+t: oder | or | Kommst du mit oder bleibst du hier?
+t: denn | because | Ich bleibe hier, denn ich bin müde.
+t: sondern | but rather (after a negative) | Ich fahre nicht nach Köln, sondern nach Bonn.
+p: Put a comma before *aber, denn* and *sondern*.
+ex: Ich spiele Tennis und mein Bruder spielt Fußball. | I play tennis and my brother plays football.
+ex: Das ist kein Hobby, sondern Arbeit. | That isn't a hobby, it's work.
+ex: Er kommt nicht, denn er ist krank. | He isn't coming because he's ill.
+? mc: Ich möchte kommen, ___ ich habe keine Zeit. | *aber | sondern | oder
+? mc: Möchtest du Tee ___ Kaffee? | *oder | aber | denn
+? mc: Ich bleibe zu Hause, ___ es regnet. | *denn | aber | oder
+? mc: Sie kommt nicht aus Italien, ___ aus Spanien. | *sondern | aber | denn >> not A but B → sondern
+? mc: Er ist müde, ___ er arbeitet weiter. | *aber | sondern | oder
+? mc: Which is correct? | *Ich lerne Deutsch, denn ich möchte hier arbeiten. | Ich lerne Deutsch, denn ich hier arbeiten möchte. | Ich lerne Deutsch, denn möchte ich hier arbeiten. >> normal word order after denn
+? gap: Das ist nicht mein Buch, ___ dein Buch. | sondern
+? ord: Ich habe Zeit, aber ich habe kein Geld. | I have time but I have no money.
+? tr: I'm staying at home because I'm tired. (use denn) | Ich bleibe zu Hause, denn ich bin müde.
+--- dialog Was machen wir am Wochenende? | Carlos makes a suggestion.
+m Carlos: Hallo Mina! Was machst du am Samstag? | Hi Mina! What are you doing on Saturday?
+f Mina: Noch nichts. Warum? | Nothing yet. Why?
+m Carlos: Wollen wir zusammen schwimmen gehen? | Shall we go swimming together?
+f Mina: Schwimmen? Ich kann leider nicht so gut schwimmen. | Swimming? I'm afraid I can't swim very well.
+m Carlos: Kein Problem! Wir können auch wandern oder ins Kino gehen. | No problem! We can also go hiking or to the cinema.
+f Mina: Ins Kino? Ja, gern! Welcher Film läuft denn? | The cinema? Yes, gladly! What's on?
+m Carlos: Eine Komödie. Sie fängt um Viertel nach sieben an. | A comedy. It starts at quarter past seven.
+f Mina: Das passt gut. Darf ich Olena mitbringen? | That suits me. May I bring Olena?
+m Carlos: Natürlich! Wir treffen uns um sieben vor dem Kino. | Of course! We'll meet at seven in front of the cinema.
+f Mina: Super, ich freue mich! | Great, I'm looking forward to it!
+? mc: Was machen sie am Samstag? | *Sie gehen ins Kino. | Sie gehen schwimmen. | Sie wandern.
+? mc: Wann treffen sie sich? | *um 19:00 Uhr | um 19:15 Uhr | um 18:45 Uhr
+? mc: Wer kommt auch mit? | *Olena | Jonas | Lea
+--- read Unsere Hobbys | 
+In meinem Kurs haben alle andere Hobbys. | In my class everyone has different hobbies.
+Carlos spielt gern Fußball und kann sehr gut kochen. | Carlos likes playing football and can cook very well.
+Er spielt jeden Sonntag in einem Verein. | He plays in a club every Sunday.
+Olena singt in einem Chor und will Klavier lernen. | Olena sings in a choir and wants to learn the piano.
+Lea fotografiert gern, aber ihre Kamera ist kaputt. | Lea likes taking photos, but her camera is broken.
+Jonas macht keinen Sport, sondern sieht lieber Sport im Fernsehen! | Jonas doesn't do sport; he prefers watching sport on TV!
+Ich lese gern und gehe viel spazieren. | I like reading and go for a lot of walks.
+Leider muss ich im Moment viel lernen. | Unfortunately I have to study a lot at the moment.
+Aber am Wochenende will ich Freunde treffen. | But at the weekend I want to meet friends.
+? mc: Wer kann gut kochen? | *Carlos | Jonas | Olena
+? mc: Was will Olena lernen? | *Klavier | Kochen | Singen
+? tf: Jonas macht viel Sport. | falsch >> Er sieht lieber Sport im Fernsehen.
+? mc: Was ist Leas Problem? | *Ihre Kamera ist kaputt. | Sie hat keine Zeit. | Sie ist krank.
+--- phrases
+Was machst du in deiner Freizeit? | What do you do in your free time? | در اوقات فراغتت چه می‌کنی؟
+Hast du Lust auf Kino? | Do you fancy going to the cinema? | حوصلهٔ سینما داری؟
+Wollen wir uns am Samstag treffen? | Shall we meet on Saturday? | شنبه همدیگر را ببینیم؟
+Ja, gern! Gute Idee! | Yes, gladly! Good idea! | بله، با کمال میل! فکر خوبی است!
+Leider kann ich nicht. | Unfortunately I can't. | متأسفانه نمی‌توانم.
+Vielleicht ein anderes Mal. | Maybe another time. | شاید یک وقت دیگر.
+Wann und wo treffen wir uns? | When and where shall we meet? | کی و کجا همدیگر را ببینیم؟
+Ich freue mich! | I'm looking forward to it! | خوشحال می‌شوم! مشتاقم!
+--- write Eine Absage | 30
+task: A friend invites you to go hiking on Saturday, but you can't. Answer.
+point: Thank your friend
+point: Say you can't come and why (denn …)
+point: Suggest another day
+model: Hallo Carlos, vielen Dank für die Einladung! Leider kann ich am Samstag nicht kommen, denn ich muss arbeiten. Können wir am Sonntag wandern gehen? Ich habe den ganzen Tag Zeit. Liebe Grüße, Mina
+--- speak Freizeit
+q: Was machen Sie gern in Ihrer Freizeit? | What do you like doing in your free time? | Ich lese gern und gehe oft spazieren.
+q: Können Sie schwimmen? | Can you swim? | Ja, ich kann ganz gut schwimmen.
+q: Wollen wir morgen ins Kino gehen? | Shall we go to the cinema tomorrow? | Ja, gern! Um wie viel Uhr?
+q: Was müssen Sie am Wochenende machen? | What do you have to do at the weekend? | Ich muss einkaufen und die Wohnung putzen.
+
+=== 12 | A1 | Gute Besserung! | Health and the body | سلامتی و بدن | 36
+goal: say what hurts and since when
+goal: understand a doctor's advice
+goal: talk about what happened (the perfect tense)
+--- gram datpron | Dative pronouns, *wehtun* and *sollen* | ضمیر داتیو
+p: The dative also answers **wem?** (to whom?). Some verbs always want a dative person: *helfen, gefallen, schmecken, gehören, danken, antworten, passen, wehtun*.
+fa: داتیو یعنی «به کسی / برای کسی». «سرم درد می‌کند» = Der Kopf tut mir weh (سر به من درد می‌کند). helfen هم داتیو می‌گیرد: Ich helfe dir، نه dich.
+t: Nominative | ich | du | er / es | sie | wir | ihr | sie / Sie
+t: Dative | mir | dir | ihm | ihr | uns | euch | ihnen / **Ihnen**
+ex: Mir ist kalt. | I'm cold. (literally: to me it is cold)
+ex: Der Rücken tut mir weh. | My back hurts.
+ex: Wie geht es Ihnen? | How are you?
+ex: Kann ich dir helfen? | Can I help you?
+ex: Der Film gefällt ihr. | She likes the film.
+p: **sollen** passes on somebody else's advice: *Der Arzt sagt, ich **soll** viel trinken* = the doctor says I should drink a lot.
+? gap: Wie geht es ___? (du) | dir
+? gap: Der Kopf tut ___ weh. (ich) | mir
+? gap: Kannst du ___ helfen? (wir) | uns
+? gap: Frau Berger ist krank. Es geht ___ nicht gut. | ihr >> sie → ihr
+? gap: Das Buch gehört ___. (er) | ihm
+? mc: Die Suppe schmeckt ___ gut. | *mir | mich | ich
+? mc: Ich danke ___ für die Hilfe, Herr Doktor. | *Ihnen | Sie | Ihr
+? mc: Jonas hat Fieber. Der Arzt sagt, er ___ im Bett bleiben. | *soll | will | darf nicht
+? mc: Mir ___ die Füße weh. | *tun | tut | tue >> plural subject: die Füße tun weh
+? tr: Can I help you? (Sie) | Kann ich Ihnen helfen?
+? tr: My back hurts. | Mein Rücken tut weh. | Der Rücken tut mir weh. | Mir tut der Rücken weh.
+--- gram perfekt1 | The perfect tense 1: with *haben* | ماضی نقلی با haben
+p: To talk about the past, Germans use the **Perfekt**: *haben* in position 2 and the **past participle** at the very end. It covers both "I did" and "I have done".
+fa: برای گذشته در گفتگو از Perfekt استفاده می‌شود: haben جای دوم + اسم مفعول آخر جمله: Ich habe Tabletten genommen. هم «خوردم» است و هم «خورده‌ام».
+t: Type | Pattern | Examples
+t: regular | ge- … -t | machen → gemacht, kaufen → gekauft
+t: stem in -t, -d | ge- … -et | arbeiten → gearbeitet
+t: irregular | ge- … -en | essen → gegessen, schlafen → geschlafen
+t: separable | prefix + ge | einkaufen → eingekauft, aufräumen → aufgeräumt
+t: be-, ver-, er- … | no ge- | bezahlen → bezahlt, verstehen → verstanden
+t: verbs in -ieren | no ge- | telefonieren → telefoniert
+ex: Was hast du gestern gemacht? | What did you do yesterday?
+ex: Ich habe schlecht geschlafen. | I slept badly.
+ex: Der Arzt hat mich untersucht. | The doctor examined me.
+ex: Hast du schon etwas gegessen? | Have you eaten anything yet?
+? gap: Ich habe zu Hause ___. (arbeiten) | gearbeitet
+? gap: Was hast du ___? (machen) | gemacht
+? gap: Mina ___ schlecht geschlafen. (haben) | hat
+? gap: Wir haben Tee ___. (trinken) | getrunken
+? gap: Haben Sie die Tabletten ___? (nehmen) | genommen
+? gap: Er hat mit dem Arzt ___. (telefonieren) | telefoniert >> -ieren → no ge-
+? gap: Ich habe gestern ___. (einkaufen) | eingekauft
+? mc: Participle of *verstehen* | *verstanden | geverstanden | verstehen >> ver- → no ge-
+? mc: Participle of *kaufen* | *gekauft | gekaufen | kauft
+? ord: Ich habe gestern nichts gegessen. // Gestern habe ich nichts gegessen. | I ate nothing yesterday.
+? tr: I slept well. | Ich habe gut geschlafen.
+? tr: Did you buy bread? (du) | Hast du Brot gekauft?
+--- dialog Beim Arzt | Mina has an appointment with Dr Hoffmann.
+m Dr. Hoffmann: Guten Morgen, Frau Karimi. Was fehlt Ihnen? | Good morning, Ms Karimi. What's the matter?
+f Mina: Mir geht es nicht gut. Ich habe Halsschmerzen und Husten. | I don't feel well. I have a sore throat and a cough.
+m Dr. Hoffmann: Seit wann haben Sie die Beschwerden? | How long have you had these symptoms?
+f Mina: Seit drei Tagen. Gestern habe ich auch Fieber gemessen: 38,5. | For three days. Yesterday I also took my temperature: 38.5.
+m Dr. Hoffmann: Haben Sie schon Medikamente genommen? | Have you taken any medicine?
+f Mina: Nein, ich habe nur Tee getrunken und viel geschlafen. | No, I've only drunk tea and slept a lot.
+m Dr. Hoffmann: Bitte machen Sie den Mund auf. Ja, der Hals ist rot. | Please open your mouth. Yes, your throat is red.
+m Dr. Hoffmann: Ich verschreibe Ihnen Tabletten. Nehmen Sie sie dreimal am Tag nach dem Essen. | I'll prescribe you some tablets. Take them three times a day after meals.
+f Mina: Darf ich arbeiten? | Am I allowed to work?
+m Dr. Hoffmann: Nein, Sie sollen drei Tage zu Hause bleiben. Gute Besserung! | No, you should stay at home for three days. Get well soon!
+? mc: Seit wann ist Mina krank? | *seit drei Tagen | seit gestern | seit einer Woche
+? mc: Wann soll sie die Tabletten nehmen? | *nach dem Essen | vor dem Essen | nur am Abend
+? tf: Mina darf arbeiten. | falsch >> Sie soll drei Tage zu Hause bleiben.
+--- read Drei Tage im Bett | 
+Letzte Woche habe ich drei Tage im Bett gelegen. | Last week I lay in bed for three days.
+Ich habe viel geschlafen und wenig gegessen. | I slept a lot and ate little.
+Lea hat mir Suppe gekocht. | Lea made me soup.
+Jonas hat die Tabletten aus der Apotheke geholt. | Jonas got the tablets from the pharmacy.
+Frau Berger hat angerufen und „Gute Besserung“ gesagt. | Ms Berger called and said "Get well soon".
+Ich habe auch ein deutsches Buch gelesen, aber nicht alles verstanden. | I also read a German book but didn't understand everything.
+Am Donnerstag hat mein Hals noch ein bisschen wehgetan. | On Thursday my throat still hurt a little.
+Heute geht es mir wieder gut. | Today I'm well again.
+Ich habe wirklich nette Freunde! | I really have nice friends!
+? mc: Wer hat Suppe gekocht? | *Lea | Jonas | Frau Berger
+? mc: Wo hat Jonas die Tabletten geholt? | *in der Apotheke | beim Arzt | im Supermarkt
+? tf: Mina hat das ganze Buch verstanden. | falsch >> Sie hat nicht alles verstanden.
+? tf: Heute ist Mina wieder gesund. | richtig
+--- phrases
+Mir geht es nicht gut. | I don't feel well. | حالم خوب نیست.
+Mein Kopf tut weh. | My head hurts. | سرم درد می‌کند.
+Ich habe Fieber und Husten. | I have a fever and a cough. | تب و سرفه دارم.
+Seit wann haben Sie die Schmerzen? | How long have you had the pain? | از کی درد دارید؟
+Ich brauche einen Termin beim Arzt. | I need a doctor's appointment. | به وقت دکتر نیاز دارم.
+Ich bin gegen Nüsse allergisch. | I'm allergic to nuts. | به مغزها (آجیل) حساسیت دارم.
+Nehmen Sie dreimal täglich eine Tablette. | Take one tablet three times a day. | روزی سه بار یک قرص بخورید.
+Gute Besserung! | Get well soon! | زود خوب شوید!
+Rufen Sie einen Krankenwagen! | Call an ambulance! | آمبولانس خبر کنید!
+--- write Krank! | 30
+task: You are ill and can't go to your German class. Write to your teacher.
+point: Formal greeting (Sehr geehrte Frau …)
+point: Say you are ill and what you have
+point: Say how long you must stay at home
+point: Ask about the homework, and close formally
+model: Sehr geehrte Frau Berger, leider kann ich heute nicht zum Kurs kommen. Ich bin krank und habe Fieber. Der Arzt sagt, ich soll drei Tage zu Hause bleiben. Können Sie mir bitte die Hausaufgaben schicken? Mit freundlichen Grüßen, Mina Karimi
+--- speak Beim Arzt
+q: Was fehlt Ihnen? | What's the matter? | Ich habe Kopfschmerzen und Fieber.
+q: Seit wann haben Sie die Schmerzen? | How long have you had the pain? | Seit zwei Tagen.
+q: Haben Sie schon Medikamente genommen? | Have you taken any medicine? | Ja, ich habe eine Tablette genommen.
+q: Sind Sie gegen etwas allergisch? | Are you allergic to anything? | Nein, ich habe keine Allergie.

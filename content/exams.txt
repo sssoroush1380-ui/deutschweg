@@ -1,0 +1,232 @@
+=== a1 | A1 | A1 checkpoint exam | Original practice test in the style of the common A1 exams: short everyday texts, short recordings, one form and one message.
+--- lesen | Lesen Teil 1 | Read the two messages. Are the statements true (richtig) or false (falsch)? | 8
+text: Hallo Olena, ich komme heute leider später. Der Bus hat dreißig Minuten Verspätung. Kannst du schon Brot und Milch kaufen? Ich bringe das Gemüse und den Kuchen mit. Wir kochen dann um sieben. Bis gleich! Carlos
+? tf: Carlos kommt pünktlich. | falsch >> „Ich komme heute leider später.“
+? tf: Olena soll Brot kaufen. | richtig
+? tf: Carlos hat keinen Kuchen. | falsch >> „Ich bringe … den Kuchen mit.“
+text: Liebe Frau Karimi, der Deutschkurs am Donnerstag findet nicht statt, denn ich bin krank. Wir machen den Kurs am Samstag um 10 Uhr. Bitte lernen Sie bis dann die Wörter auf Seite 24. Viele Grüße, S. Berger
+? tf: Am Donnerstag ist kein Kurs. | richtig
+? tf: Der Kurs am Samstag beginnt am Abend. | falsch >> um 10 Uhr
+--- lesen | Lesen Teil 2 | Which advert fits? Choose A or B. | 8
+text: A · Zimmer frei! 16 m², möbliert, WG mit zwei Studentinnen, 5 Minuten zur Universität. 310 € warm. | B · Schöne 3-Zimmer-Wohnung, Balkon, ruhig, am Stadtrand. 890 € warm. Keine Haustiere.
+? mc: Amir studiert und braucht ein billiges Zimmer mit Möbeln. | *A | B
+? mc: Familie Kaya hat zwei Kinder und möchte einen Balkon. | *B | A
+text: A · Restaurant Sonne: Mo–Fr 11–15 Uhr, Tagesgericht 8 €. Abends geschlossen. | B · Pizzeria Roma: täglich 17–23 Uhr. Auch vegetarisch!
+? mc: Sie möchten am Samstagabend essen gehen. | *B | A
+? mc: Sie suchen am Mittwoch ein günstiges Mittagessen. | *A | B
+? mc: Ihre Freundin isst kein Fleisch und hat nur abends Zeit. | *B | A
+--- lesen | Lesen Teil 3 | Read the signs. True or false? | 5
+text: An der Tür der Arztpraxis: „Die Praxis ist vom 1. bis 14. August geschlossen. Bitte gehen Sie zu Dr. Klein, Marktstraße 5.“
+? tf: Am 10. August ist die Praxis offen. | falsch
+text: Im Kaufhaus: „Kinderkleidung jetzt im 2. Stock.“
+? tf: Im zweiten Stock gibt es Kleidung für Kinder. | richtig
+text: Am Bahnhof: „Heute fahren die Züge nach Halle von Gleis 9.“
+? tf: Sie möchten nach Halle fahren. Sie gehen zu Gleis 9. | richtig
+text: Im Park: „Hunde bitte an die Leine! Fahrrad fahren verboten.“
+? tf: Man darf hier Rad fahren. | falsch
+text: An der Schule: „Anmeldung für Deutschkurse: Dienstag und Donnerstag 14–18 Uhr, Zimmer 12.“
+? tf: Sie können sich am Mittwoch anmelden. | falsch
+--- hoeren | Hören Teil 1 | Listen to each conversation twice. Choose the right answer. | 7
+audio: f: Entschuldigung, was kostet der Pullover? | m: Der blaue hier? Neunundzwanzig Euro. | f: Und der rote? | m: Der kostet nur neunzehn.
+? mc: Was kostet der rote Pullover? | *19 € | 29 € | 90 €
+audio: m: Entschuldigung, wo ist die Apotheke? | f: Gehen Sie geradeaus und dann links. Sie ist neben der Post. | m: Vielen Dank!
+? mc: Wo ist die Apotheke? | *neben der Post | neben der Schule | am Bahnhof
+audio: f: Wann treffen wir uns morgen? | m: Um halb acht? | f: Das ist mir zu früh. Geht auch Viertel nach acht? | m: Ja, gut.
+? mc: Wann treffen sie sich? | *8:15 Uhr | 7:30 Uhr | 8:30 Uhr
+audio: m: Was möchten Sie trinken? | f: Einen Kaffee, bitte. | m: Kaffee haben wir leider nicht mehr. Vielleicht einen Tee? | f: Dann nehme ich ein Wasser.
+? mc: Was trinkt die Frau? | *Wasser | Kaffee | Tee
+audio: f: Kommst du mit dem Auto, Jonas? | m: Nein, das ist in der Werkstatt. Ich nehme die Straßenbahn. | f: Fahr doch mit dem Rad! | m: Bei dem Regen? Nein, danke.
+? mc: Wie fährt Jonas? | *mit der Straßenbahn | mit dem Auto | mit dem Fahrrad
+--- hoeren | Hören Teil 2 | Listen to the announcements once. True or false? | 4
+audio: m: Liebe Kundinnen und Kunden, heute im Angebot: ein Kilo Äpfel für nur einen Euro neunundneunzig. Unser Markt schließt heute um achtzehn Uhr.
+? tf: Der Supermarkt ist heute bis 20 Uhr geöffnet. | falsch
+audio: f: Achtung an Gleis vier: Der Zug nach Berlin fährt heute zehn Minuten später ab. Wir bitten um Entschuldigung.
+? tf: Der Zug nach Berlin hat Verspätung. | richtig
+audio: m: Frau Karimi, bitte kommen Sie in Zimmer drei. Frau Karimi, bitte, Zimmer drei.
+? tf: Frau Karimi soll in Zimmer drei gehen. | richtig
+--- hoeren | Hören Teil 3 | Listen to the phone messages twice. Choose the right answer. | 5
+audio: f: Hallo Carlos, hier ist Lea. Ich kann heute nicht ins Kino gehen, ich habe Kopfschmerzen. Gehen wir am Sonntag? Ruf mich bitte an!
+? mc: Warum geht Lea nicht ins Kino? | *Sie ist krank. | Sie muss arbeiten. | Sie hat kein Geld.
+audio: m: Guten Tag, hier ist die Firma Lange. Ihr Kühlschrank ist fertig. Sie können ihn morgen ab neun Uhr abholen.
+? mc: Wann kann man den Kühlschrank abholen? | *morgen ab 9 Uhr | heute ab 9 Uhr | morgen ab 19 Uhr
+audio: f: Praxis Doktor Hoffmann, guten Tag. Ihr Termin am Montag geht leider nicht. Können Sie am Dienstag um elf Uhr kommen? Unsere Nummer ist sechs sieben null zwei drei.
+? mc: Wie ist die Nummer der Praxis? | *67023 | 76023 | 67032
+--- schreiben | Schreiben Teil 1 | Fill in the form for your friend: Reza Ahmadi, from Iran, born on 5 May 1996, lives at Parkstraße 8, 04109 Leipzig. He is single and pays by card. | 7
+? gap: Vorname: ___ | Reza
+? gap: Straße, Hausnummer: ___ | Parkstraße 8 | Parkstrasse 8
+? gap: Postleitzahl: ___ | 04109
+? gap: Geburtsdatum: ___ | 05.05.1996 | 5.5.1996 | 5. Mai 1996
+? gap: Familienstand: ___ | ledig
+--- schreiben | Schreiben Teil 2 | Write a message of about 30 words. | 13
+write: You want to visit your friend Olena in Berlin. Write her: why you are writing; when you are coming; ask about a place to sleep or the weather. | 30 | Liebe Olena, ich habe nächste Woche frei und möchte dich in Berlin besuchen. Ich komme am Freitag um 16 Uhr mit dem Zug. Kann ich bei dir schlafen? Wie ist das Wetter in Berlin? Viele Grüße, Mina
+--- sprechen | Sprechen Teil 1 | Introduce yourself. Say your name, age, country, city, languages, job and hobby. Then spell your name and say your phone number. | 4
+speak: Stellen Sie sich bitte vor. | Please introduce yourself. | Guten Tag! Ich heiße Mina Karimi. Ich bin 28 Jahre alt und komme aus dem Iran. Ich wohne in Leipzig. Ich spreche Persisch, Englisch und ein bisschen Deutsch. Ich bin Ärztin. Mein Hobby ist Lesen.
+speak: Wie schreibt man Ihren Familiennamen? | How do you spell your surname? | K, A, R, I, M, I.
+--- sprechen | Sprechen Teil 2 | Ask a question with the word on the card, then answer the question. | 5
+speak: Karte: „Frühstück“ | Card: breakfast | Was essen Sie zum Frühstück? – Ich esse Brot mit Käse.
+speak: Karte: „Sonntag“ | Card: Sunday | Was machen Sie am Sonntag? – Am Sonntag schlafe ich lange.
+speak: Karte: „Familie“ | Card: family | Haben Sie eine große Familie? – Ja, ich habe drei Geschwister.
+--- sprechen | Sprechen Teil 3 | Make a polite request for the thing on the card, then answer it. | 4
+speak: Karte: ein Glas Wasser | Card: a glass of water | Kann ich bitte ein Glas Wasser haben? – Ja, natürlich. Hier, bitte.
+speak: Karte: ein Stift | Card: a pen | Haben Sie bitte einen Stift für mich? – Ja, gern.
+speak: Karte: das Fenster | Card: the window | Können Sie bitte das Fenster schließen? – Natürlich, kein Problem.
+=== a2-1 | A2 | A2 mock exam 1 | Original full-length practice test in the four-skill A2 format.
+--- lesen | Lesen Teil 1 | Read the newspaper article. Choose the right answer. | 8
+text: **Die Bäckerin mit dem Bus** Seit zwei Jahren fährt Marlene Vogel jeden Morgen mit einem alten gelben Bus durch die Dörfer bei Bautzen. In dem Bus gibt es aber keine Fahrgäste, sondern Brot, Brötchen und Kuchen. „In unseren Dörfern hat ein Geschäft nach dem anderen geschlossen“, erzählt die 41-Jährige. „Ältere Leute ohne Auto konnten kein frisches Brot mehr kaufen.“ Früher hat Marlene in einer Bank gearbeitet. Das Backen hat sie von ihrem Großvater gelernt. Den Bus hat sie im Internet gefunden und mit ihrem Bruder ein halbes Jahr lang repariert. Jeden Tag steht sie um zwei Uhr nachts auf und backt. Um sieben fährt sie los. In jedem Dorf hält sie zwanzig Minuten. „Die Leute kaufen nicht nur ein“, sagt sie, „sie treffen sich auch und erzählen. Das ist für viele wichtiger als das Brot.“ Im nächsten Jahr möchte Marlene auch Kaffee verkaufen und kleine Tische vor den Bus stellen.
+? mc: Marlene Vogel … | *verkauft Brot in einem Bus. | bringt Leute mit dem Bus in die Stadt. | hat ein Geschäft im Dorf.
+? mc: Was war das Problem in den Dörfern? | *Es gab keine Geschäfte mehr. | Es gab keine Busse mehr. | Das Brot war zu teuer.
+? mc: Wo hat Marlene früher gearbeitet? | *in einer Bank | in einer Bäckerei | bei ihrem Großvater
+? mc: Den Bus hat sie … | *mit ihrem Bruder repariert. | von ihrem Bruder bekommen. | neu gekauft.
+? mc: Was plant Marlene für das nächste Jahr? | *Sie will auch Kaffee anbieten. | Sie will ein Café im Dorf kaufen. | Sie will später aufstehen.
+--- lesen | Lesen Teil 2 | Read the information board of the shopping centre. Which floor? | 6
+text: **Einkaufszentrum am Ring** | **3. Stock:** Restaurant „Panorama“, Friseur, Spielwaren, Kinderkleidung, Toiletten | **2. Stock:** Herrenmode, Sportkleidung, Schuhe, Koffer und Taschen, Reisebüro | **1. Stock:** Damenmode, Schmuck, Kosmetik, Bücher, Schreibwaren | **Erdgeschoss:** Supermarkt, Bäckerei, Blumen, Apotheke, Information, Geldautomat | **Untergeschoss:** Elektrogeräte, Computer und Handys, Lampen, Haushaltswaren, Parkhaus
+? mc: Sie möchten einen Roman kaufen. | *1. Stock | 3. Stock | anderer Stock
+? mc: Ihr Neffe wird drei Jahre alt. Sie suchen ein Geschenk. | *3. Stock | 1. Stock | anderer Stock
+? mc: Sie brauchen Tabletten gegen Kopfschmerzen. | *Erdgeschoss | 2. Stock | anderer Stock
+? mc: Sie brauchen ein Ladegerät für Ihr Smartphone. | *Untergeschoss | Erdgeschoss | anderer Stock
+? mc: Sie möchten eine Reise nach Griechenland buchen. | *anderer Stock | 1. Stock | 3. Stock >> Das Reisebüro ist im 2. Stock.
+--- lesen | Lesen Teil 3 | Read the email. Choose the right answer. | 8
+text: Liebe Sofia, vielen Dank für deine lange Mail! Entschuldige, dass ich erst jetzt antworte. Ich bin vor drei Wochen umgezogen und hatte in der neuen Wohnung bis gestern kein Internet. Die Wohnung ist nicht größer als die alte, aber sie liegt viel zentraler. Zur Arbeit brauche ich jetzt nur noch zehn Minuten mit dem Rad. Leider ist die Straße abends ziemlich laut, deshalb schlafe ich mit geschlossenem Fenster. Meine Nachbarn sind sehr nett. Eine Nachbarin hat mir sogar einen Kuchen gebracht! Du hast gefragt, ob du mich im Mai besuchen kannst. Natürlich! In der ersten Maiwoche muss ich aber arbeiten. Am besten kommst du ab dem 10. Mai, dann habe ich Urlaub. Wir könnten ein paar Tage an die Ostsee fahren. Meine Tante hat dort eine Ferienwohnung und wir müssen nichts bezahlen. Bring bitte warme Sachen mit, denn im Mai ist es am Meer oft noch kühl. Schreib mir bald! Deine Hannah
+? mc: Warum hat Hannah nicht früher geschrieben? | *Sie hatte kein Internet. | Sie war im Urlaub. | Sie war krank.
+? mc: Die neue Wohnung ist … | *näher an der Arbeit. | größer als die alte. | ruhiger als die alte.
+? mc: Was hat eine Nachbarin gemacht? | *Sie hat Hannah einen Kuchen gebracht. | Sie hat beim Umzug geholfen. | Sie hat laut Musik gehört.
+? mc: Wann soll Sofia kommen? | *nach dem 10. Mai | Anfang Mai | im Juni
+? mc: Die Ferienwohnung … | *kostet nichts. | gehört Hannah. | ist in den Bergen.
+--- lesen | Lesen Teil 4 | Six adverts, five people. Which advert fits? For one person there is no solution (X). | 8
+text: **a** **Lauftreff Leipzig** – Wir laufen jeden Mittwochabend im Park, auch Anfänger. Kostenlos! | **b** **Kochen mit Paolo** – Italienisch kochen lernen: Kurse am Wochenende, 45 € mit Essen und Getränken. | **c** **Musikschule Klang** – Klavier- und Gitarrenunterricht für Kinder von 6 bis 14 Jahren. | **d** **Sprachcafé Global** – Deutsch sprechen, Leute kennenlernen. Jeden Dienstag ab 18 Uhr. | **e** **Radfit** – Wir reparieren Ihr Fahrrad in 24 Stunden. Auch Verkauf von gebrauchten Rädern. | **f** **Tanzhaus Ost** – Salsa und Tango für Paare. Neue Kurse ab September.
+? mc: Tom möchte Sport machen, aber kein Geld ausgeben. | *a | f | e | X
+? mc: Leyla sucht eine Gruppe, denn sie möchte mehr Deutsch sprechen. | *d | b | c | X
+? mc: Herr und Frau Roth möchten zusammen etwas Neues lernen, am liebsten mit Musik. | *f | c | b | X
+? mc: Julia, 35, möchte Gitarre lernen. | *X | c | f | d >> Die Musikschule ist nur für Kinder.
+? mc: Enes braucht ein billiges Fahrrad. | *e | a | d | X
+--- hoeren | Hören Teil 1 | Five short texts from the radio, phone and loudspeakers. Listen twice. | 8
+audio: f: Und nun das Wetter für das Wochenende: Am Samstag scheint noch die Sonne bei zweiundzwanzig Grad. Am Sonntag regnet es im ganzen Land, und es wird deutlich kühler.
+? mc: Wie wird das Wetter am Sonntag? | *regnerisch und kühler | sonnig und warm | windig und trocken
+audio: m: Hallo Lena, hier ist Papa. Ich stehe vor deiner Tür, aber du bist nicht da. Ich lege den Schlüssel bei Frau Kaiser im ersten Stock ab. Hol ihn dort bitte heute Abend ab. Tschüss!
+? mc: Wo ist der Schlüssel? | *bei der Nachbarin | vor der Tür | beim Vater
+audio: f: Liebe Fahrgäste, wegen einer Baustelle hält die Straßenbahn Linie elf heute nicht am Rathaus. Bitte steigen Sie am Markt aus und gehen Sie zu Fuß weiter.
+? mc: Was ist heute anders? | *Die Bahn hält nicht am Rathaus. | Die Bahn fährt heute nicht. | Die Bahn hält nicht am Markt.
+audio: m: Guten Tag, hier ist die Autowerkstatt Brandt. Ihr Auto ist leider erst am Donnerstag fertig, weil uns ein Teil fehlt. Die Reparatur kostet zweihundertvierzig Euro.
+? mc: Warum ist das Auto noch nicht fertig? | *Ein Teil fehlt. | Der Mechaniker ist krank. | Es ist zu teuer.
+audio: f: Suchen Sie noch ein Hobby? Im Schwimmbad West beginnen am Montag neue Kurse für Erwachsene. Wer sich bis Freitag anmeldet, bezahlt nur die Hälfte. Rufen Sie an!
+? mc: Wer bekommt einen billigeren Preis? | *Wer sich bis Freitag anmeldet. | Wer am Montag kommt. | Wer Kinder hat.
+--- hoeren | Hören Teil 2 | A conversation. What does Olena do on which day? Listen once. | 6
+audio: m: Olena, du hast diese Woche Urlaub, oder? Was machst du denn? | f: Ganz viel! Am Montag habe ich endlich die Wohnung geputzt. | m: Und gestern, am Dienstag? Da habe ich dich angerufen. | f: Da war ich beim Zahnarzt. Heute, am Mittwoch, gehe ich noch schwimmen. | m: Bei dem Wetter? | f: Ins Hallenbad natürlich! Und morgen fahre ich nach Dresden zu meiner Freundin. | m: Oh, schön. Bleibst du dort? | f: Nein, nur den Donnerstag. Am Freitag möchte ich im Garten arbeiten. | m: Und am Samstag kommst du zu meiner Party? | f: Klar, ich backe am Samstag noch einen Kuchen für dich!
+? mc: Montag | *putzen | Zahnarzt | schwimmen | Garten
+? mc: Dienstag | *Zahnarzt | putzen | Dresden | einkaufen
+? mc: Mittwoch | *schwimmen | Garten | Zahnarzt | Kuchen backen
+? mc: Donnerstag | *Dresden | Garten | schwimmen | putzen
+? mc: Freitag | *Garten | Dresden | Kuchen backen | Party
+--- hoeren | Hören Teil 3 | Five short conversations. Listen once. | 8
+audio: f: Was nehmen wir Jonas zum Geburtstag mit? Ein Buch? | m: Er liest doch nie. Vielleicht eine Pflanze? | f: Die vergisst er zu gießen. Ich weiß was: Karten für ein Fußballspiel! | m: Super Idee!
+? mc: Was schenken sie Jonas? | *Karten für ein Fußballspiel | ein Buch | eine Pflanze
+audio: m: Wo hast du denn deine Brille? Auf dem Schreibtisch ist sie nicht. | f: In der Tasche habe ich auch schon gesucht. | m: Schau mal, da liegt sie doch, unter dem Sofa!
+? mc: Wo ist die Brille? | *unter dem Sofa | auf dem Schreibtisch | in der Tasche
+audio: f: Wie bist du heute zur Arbeit gekommen? Dein Fahrrad steht ja noch hier. | m: Der Bus ist nicht gekommen, da bin ich zu Fuß gegangen. | f: So weit!
+? mc: Wie ist der Mann zur Arbeit gekommen? | *zu Fuß | mit dem Bus | mit dem Fahrrad
+audio: m: Was fehlt Ihnen? | f: Letzte Woche hatte ich Halsschmerzen, die sind jetzt weg. Aber mein Ohr tut furchtbar weh. | m: Und Fieber? | f: Nein, Fieber habe ich nicht.
+? mc: Was tut der Frau heute weh? | *das Ohr | der Hals | der Kopf
+audio: f: Möchten Sie die schwarze Hose nehmen? | m: Die ist mir zu eng. Die graue passt gut, aber sie ist zu teuer. | f: Dann vielleicht die blaue? Sie kostet nur vierzig Euro. | m: Ja, die nehme ich.
+? mc: Welche Hose kauft der Mann? | *die blaue | die schwarze | die graue
+--- hoeren | Hören Teil 4 | An interview on the radio. Yes or no? Listen twice. | 8
+audio: f: Heute ist bei uns im Studio Herr Amini. Er ist Busfahrer in Leipzig. Herr Amini, seit wann fahren Sie Bus? | m: Seit sechs Jahren. Vorher habe ich als Koch gearbeitet, aber ich wollte am Abend bei meiner Familie sein. | f: War es schwer, den Beruf zu wechseln? | m: Die Prüfung war nicht leicht, weil mein Deutsch noch nicht so gut war. Aber meine Kollegen haben mir viel geholfen. | f: Was gefällt Ihnen an der Arbeit? | m: Die Menschen! Jeden Morgen sehe ich die gleichen Gesichter. Eine alte Dame bringt mir manchmal Kekse mit. | f: Und was gefällt Ihnen nicht? | m: Das frühe Aufstehen. Ich muss um halb vier aus dem Bett. | f: Was machen Sie nach der Arbeit? | m: Ich schlafe eine Stunde, und dann hole ich meine Kinder von der Schule ab.
+? tf: Herr Amini war früher Koch. | richtig
+? tf: Die Prüfung war für ihn einfach. | falsch
+? tf: Er findet den Kontakt mit den Fahrgästen schön. | richtig
+? tf: Er steht gern früh auf. | falsch
+? tf: Nach der Arbeit holt er seine Kinder ab. | richtig
+--- schreiben | Schreiben Teil 1 | Write an SMS of 20–30 words. | 12
+write: You are on your way to your friend Paul but you will be late. Write him an SMS: apologise for being late; say why; name a new place and time to meet. | 25 | Lieber Paul, es tut mir leid, ich komme zu spät. Mein Zug hatte eine Stunde Verspätung. Können wir uns um 18 Uhr im Café am Markt treffen? Bis dann, Mina
+--- schreiben | Schreiben Teil 2 | Write an email of 30–40 words. | 18
+write: Your boss, Frau Schulz, has invited you to a summer party. Write to her: thank her and say you are coming; say that you would like to bring someone; ask how to get there. | 35 | Sehr geehrte Frau Schulz, vielen Dank für die Einladung zum Sommerfest. Ich komme sehr gern. Darf ich meine Schwester mitbringen? Sie ist gerade zu Besuch. Können Sie mir bitte auch schreiben, wie ich zum Park komme? Mit freundlichen Grüßen, Mina Karimi
+--- sprechen | Sprechen Teil 1 | Ask and answer personal questions. Form a question with each card, then answer it yourself. | 3
+speak: Karte: „Geburtstag?“ | Card: birthday | Wann haben Sie Geburtstag? – Ich habe am 12. Juli Geburtstag.
+speak: Karte: „Wohnort?“ | Card: place you live | Wo wohnen Sie? – Ich wohne in Leipzig, in der Goethestraße.
+speak: Karte: „Beruf?“ | Card: job | Was sind Sie von Beruf? – Ich bin Ärztin.
+speak: Karte: „Hobby?“ | Card: hobby | Was machen Sie gern in Ihrer Freizeit? – Ich lese gern und gehe oft wandern.
+--- sprechen | Sprechen Teil 2 | Talk about yourself for one or two minutes: What do you do with your money? (clothes, travel, food, saving) | 5
+speak: Was machen Sie mit Ihrem Geld? | What do you do with your money? | Das meiste Geld brauche ich für die Miete und das Essen. Ich koche oft zu Hause, weil Restaurants teuer sind. Für Kleidung gebe ich nicht so viel aus. Ich kaufe lieber gute Schuhe als viele billige Sachen. Jeden Monat spare ich hundert Euro, denn im Sommer möchte ich in den Iran fliegen.
+--- sprechen | Sprechen Teil 3 | Plan something together: you want to buy a birthday present for a friend on Saturday. Find a time. You: 9–11 sport, 14–16 work. Your partner: 11–12:30 doctor, 17 cinema. | 5
+speak: Wann wollen wir das Geschenk kaufen? Hast du um zehn Uhr Zeit? | When shall we buy the present? Are you free at ten? | Um zehn Uhr kann ich leider nicht, da mache ich Sport. Geht es bei dir um elf?
+speak: Um elf muss ich zum Arzt. Und am Nachmittag um drei? | At eleven I have to go to the doctor. And at three in the afternoon? | Da muss ich arbeiten. Wie wäre es um halb eins? Dann bist du fertig.
+speak: Ja, um halb eins geht es. Wo treffen wir uns? | Yes, half past twelve works. Where shall we meet? | Treffen wir uns doch vor dem Einkaufszentrum. Danach können wir noch einen Kaffee trinken!
+=== a2-2 | A2 | A2 mock exam 2 | A second original full-length test. Take it about a week before a real exam.
+--- lesen | Lesen Teil 1 | Read the newspaper article. Choose the right answer. | 8
+text: **Schule mit siebzig** Wenn Karl Brenner morgens in die Klasse kommt, denken viele zuerst, dass er der Lehrer ist. Aber der 70-Jährige setzt sich in die letzte Reihe, denn er ist Schüler. „Ich musste mit fünfzehn von der Schule gehen und auf dem Bauernhof von meinen Eltern helfen“, erzählt er. „Das hat mich immer geärgert.“ Als seine Frau vor drei Jahren starb, wollte er nicht allein zu Hause sitzen. Seine Enkelin hatte die Idee: „Opa, mach doch das Abitur!“ Seitdem lernt Karl jeden Tag. Mathematik findet er leicht, aber Englisch ist schwer für ihn. „Die jungen Leute helfen mir mit dem Computer, und ich bringe ihnen bei, wie man richtig kocht“, sagt er und lacht. Im Sommer sind die Prüfungen. Und danach? „Vielleicht studiere ich Geschichte“, sagt Karl. „Zeit habe ich ja genug!“
+? mc: Karl Brenner ist … | *Schüler. | Lehrer. | Student.
+? mc: Warum ist Karl mit fünfzehn von der Schule gegangen? | *Er musste seinen Eltern helfen. | Er mochte die Schule nicht. | Er war krank.
+? mc: Wer hatte die Idee mit dem Abitur? | *seine Enkelin | seine Frau | seine Lehrerin
+? mc: Welches Fach ist schwer für ihn? | *Englisch | Mathematik | Geschichte
+? mc: Was lernen die jungen Leute von Karl? | *kochen | Englisch | mit dem Computer arbeiten
+--- lesen | Lesen Teil 2 | Read the programme of the adult education centre. Which room? | 6
+text: **Volkshochschule – Tag der offenen Tür** | **Raum 101:** 10–12 Uhr Erste Hilfe für Eltern · 14–16 Uhr Gesund kochen | **Raum 102:** 10–12 Uhr Fotografieren mit dem Handy · 14–16 Uhr E-Mail und Internet für Senioren | **Raum 201:** 10–12 Uhr Spanisch für Anfänger · 14–16 Uhr Deutsch-Test mit Beratung | **Raum 202:** 10–12 Uhr Yoga · 14–16 Uhr Rückengymnastik | **Halle:** 10–16 Uhr Information, Anmeldung, Café
+? mc: Ihre Großmutter möchte lernen, wie man Mails schreibt. | *Raum 102 | Raum 201 | anderer Raum
+? mc: Sie möchten wissen, welcher Deutschkurs für Sie richtig ist. | *Raum 201 | Raum 101 | anderer Raum
+? mc: Ihr Freund sitzt viel und hat Rückenschmerzen. | *Raum 202 | Raum 101 | anderer Raum
+? mc: Sie haben ein Baby und wollen wissen, was man bei einem Unfall macht. | *Raum 101 | Raum 202 | anderer Raum
+? mc: Sie möchten sich für einen Kurs anmelden. | *anderer Raum | Raum 201 | Raum 102 >> Die Anmeldung ist in der Halle.
+--- lesen | Lesen Teil 3 | Read the email. Choose the right answer. | 8
+text: Hallo Emre, wie geht es dir in München? Ich wollte dir schon lange von meiner neuen Arbeit erzählen. Seit März arbeite ich in einem Hotel am Hafen, an der Rezeption. Zuerst hatte ich ein bisschen Angst, weil viele Gäste nur Englisch sprechen. Aber jetzt macht es mir großen Spaß. Meine Chefin ist streng, aber fair. Nur die Arbeitszeiten sind nicht so toll: Jede zweite Woche muss ich nachts arbeiten. Dafür habe ich dann vier Tage frei. An einem freien Tag war ich letzte Woche auf einer Insel in der Nordsee. Leider habe ich dort mein Handy verloren! Ein Kind hat es am Strand gefunden und seine Mutter hat meine Schwester angerufen. War das nicht nett? Übrigens: Am 20. Juni spielt deine Lieblingsband hier in Hamburg. Sollen wir zusammen hingehen? Du könntest bei mir wohnen. Ich muss die Karten aber schon bis Sonntag kaufen, also antworte bitte schnell. Viele Grüße, David
+? mc: Wo arbeitet David? | *in einem Hotel | auf einem Schiff | in einem Restaurant
+? mc: Was gefällt David nicht so gut? | *die Arbeit in der Nacht | die Chefin | die Gäste
+? mc: Was ist auf der Insel passiert? | *David hat sein Handy verloren. | David hat ein Handy gefunden. | David hat seine Schwester getroffen.
+? mc: Was schlägt David vor? | *Sie gehen zusammen in ein Konzert. | Sie fahren zusammen auf die Insel. | Emre soll in Hamburg arbeiten.
+? mc: Warum soll Emre schnell antworten? | *David muss die Karten kaufen. | David fährt am Sonntag weg. | Das Konzert ist am Sonntag.
+--- lesen | Lesen Teil 4 | Six adverts, five people. Which advert fits? For one person there is no solution (X). | 8
+text: **a** **Umzug Flott** – Wir packen, tragen und fahren. Auch am Wochenende. Preise am Telefon. | **b** **Möbel aus zweiter Hand** – Gebrauchte Tische, Schränke und Betten. Kein Transport. | **c** **Putzfee Leipzig** – Wir putzen Ihre Wohnung, wöchentlich oder einmal, ab 25 € pro Stunde. | **d** **Zimmer auf Zeit** – Möblierte Zimmer für 1 bis 6 Monate, ohne Kaution. | **e** **Gartenfreunde Süd** – Kleiner Garten frei! Mit Haus und Obstbäumen, 30 € im Monat. | **f** **Handwerker Schnell** – Heizung kaputt? Wasser im Bad? Wir kommen in zwei Stunden, Tag und Nacht.
+? mc: Nina macht drei Monate ein Praktikum und braucht ein Zimmer. | *d | b | e | X
+? mc: Herr Sauer zieht am Samstag um und hat Rückenprobleme. | *a | b | c | X
+? mc: Bei Familie Lehmann funktioniert die Dusche nicht mehr. | *f | c | a | X
+? mc: Ali braucht einen billigen Schrank und jemanden, der ihn nach Hause bringt. | *X | b | a | d >> „Kein Transport“, und a verkauft keine Möbel.
+? mc: Frau Ott wohnt in der Stadt und möchte gern eigenes Obst haben. | *e | d | c | X
+--- hoeren | Hören Teil 1 | Five short texts from the radio, phone and loudspeakers. Listen twice. | 8
+audio: m: Achtung, eine Durchsage: Der kleine Ben, vier Jahre alt, sucht seine Mutter. Er trägt eine rote Jacke und eine blaue Mütze. Bitte kommen Sie zur Information im Erdgeschoss.
+? mc: Was soll die Mutter machen? | *zur Information kommen | anrufen | eine Jacke kaufen
+audio: f: Hallo Herr Weber, hier ist die Zahnarztpraxis Dr. Lind. Sie haben morgen um vierzehn Uhr einen Termin. Leider ist Frau Doktor Lind krank. Können Sie nächsten Dienstag zur gleichen Zeit kommen?
+? mc: Wann ist der neue Termin? | *Dienstag, 14 Uhr | morgen, 14 Uhr | Dienstag, 4 Uhr
+audio: m: Hier ist Radio Elbe mit den Verkehrsnachrichten. Auf der A 14 gibt es nach einem Unfall sieben Kilometer Stau. Fahren Sie bitte langsam und nehmen Sie, wenn möglich, die Bahn.
+? mc: Warum gibt es Stau? | *Es gab einen Unfall. | Es gibt eine Baustelle. | Es schneit.
+audio: f: Hi Mina, hier ist Lea. Ich bin gerade im Supermarkt. Tomaten und Käse habe ich schon. Haben wir noch Eier? Wenn nicht, ruf mich bitte in den nächsten zehn Minuten an.
+? mc: Was möchte Lea wissen? | *ob es noch Eier gibt | ob Mina Käse mag | wo der Supermarkt ist
+audio: m: Unser Museum schließt in dreißig Minuten. Das Café im Erdgeschoss bleibt noch bis neunzehn Uhr für Sie geöffnet. Morgen, am Montag, ist das Museum geschlossen.
+? mc: Was ist noch bis 19 Uhr offen? | *das Café | das Museum | der Museumsladen
+--- hoeren | Hören Teil 2 | A conversation. Who brings what to the picnic? Listen once. | 6
+audio: f: So, am Sonntag machen wir das Picknick. Wer bringt was mit? | m: Ich mache einen Kartoffelsalat, den kann ich gut. | f: Super, Jonas. Mina hat gesagt, sie bringt Tee mit, in einer großen Kanne. | m: Und Carlos? Bringt er wieder Kuchen mit? | f: Nein, diesmal kauft er Obst auf dem Markt. Den Kuchen macht Olena. | m: Lecker! Und Paul? | f: Paul kann nicht kochen, aber er hat zwei große Decken. | m: Gut, dann müssen wir nicht im Gras sitzen. Und du, Lea? | f: Ich bringe Teller und Gläser mit. Und natürlich gute Laune!
+? mc: Mina | *Tee | Kuchen | Obst | Decken
+? mc: Carlos | *Obst | Kuchen | Salat | Tee
+? mc: Olena | *Kuchen | Obst | Teller | Salat
+? mc: Paul | *Decken | Gläser | Tee | Kuchen
+? mc: Lea | *Teller und Gläser | Salat | Obst | Decken
+--- hoeren | Hören Teil 3 | Five short conversations. Listen once. | 8
+audio: f: Entschuldigung, fährt hier der Zug nach Halle ab? | m: Nein, heute nicht von Gleis drei. Er fährt von Gleis acht, gleich hier rechts. | f: Oh, dann muss ich mich beeilen!
+? mc: Von welchem Gleis fährt der Zug? | *Gleis 8 | Gleis 3 | Gleis 18
+audio: m: Wie war dein Wochenende? Warst du wandern? | f: Nein, es hat ja nur geregnet. Ich wollte ins Museum, aber dann bin ich einfach zu Hause geblieben und habe gelesen.
+? mc: Was hat die Frau am Wochenende gemacht? | *gelesen | gewandert | ein Museum besucht
+audio: f: Was möchtest du werden, Tim? Arzt wie dein Vater? | m: Nein, ich kann kein Blut sehen. Früher wollte ich Pilot werden. Aber jetzt möchte ich mit Kindern arbeiten, am liebsten als Lehrer.
+? mc: Was möchte Tim heute werden? | *Lehrer | Pilot | Arzt
+audio: m: Haben Sie das Zimmer noch? | f: Das große mit Balkon ist leider schon weg. Aber wir haben noch ein kleines im vierten Stock, ohne Balkon, aber mit einem schönen Blick auf den See.
+? mc: Welches Zimmer ist noch frei? | *das kleine mit Seeblick | das große mit Balkon | das kleine mit Balkon
+audio: f: Bezahlen Sie bar? | m: Nein, mit Karte, bitte. Oh, die liegt zu Hause. Kann ich auch mit dem Handy bezahlen? | f: Ja, natürlich. Halten Sie es bitte hier hin.
+? mc: Wie bezahlt der Mann? | *mit dem Handy | mit der Karte | bar
+--- hoeren | Hören Teil 4 | An interview on the radio. Yes or no? Listen twice. | 8
+audio: m: Guten Morgen bei Radio Elbe! Heute sprechen wir mit Frau Doktor Karimi. Sie kommt aus dem Iran und arbeitet seit Kurzem in einer Klinik in Leipzig. Frau Karimi, wie war der Anfang in Deutschland? | f: Am Anfang war es nicht leicht. Ich habe die Leute nicht verstanden, weil sie so schnell gesprochen haben. | m: Wie haben Sie Deutsch gelernt? | f: Ich habe einen Kurs am Abend gemacht. Aber am meisten habe ich mit meinen Mitbewohnern gelernt. Wir haben jeden Abend zusammen gekocht und geredet. | m: Haben Sie manchmal Heimweh? | f: Ja, besonders an Nouruz, das ist unser Neujahr. Dann lade ich meine Freunde ein und koche für alle. | m: Gefällt Ihnen das deutsche Essen? | f: Das Brot liebe ich! Aber das Abendessen ist mir zu kalt. Ich brauche abends etwas Warmes. | m: Und was sind Ihre Pläne? | f: Ich möchte die Prüfung für Ärzte machen und in Leipzig bleiben.
+? tf: Frau Karimi konnte die Leute am Anfang gut verstehen. | falsch
+? tf: Sie hat viel Deutsch mit ihren Mitbewohnern gelernt. | richtig
+? tf: An Nouruz fährt sie immer in den Iran. | falsch
+? tf: Sie isst abends gern warm. | richtig
+? tf: Sie möchte in eine andere Stadt umziehen. | falsch
+--- schreiben | Schreiben Teil 1 | Write an SMS of 20–30 words. | 12
+write: You are at the supermarket and have found that your friend Lea has a birthday today. Write an SMS to your friend Jonas: say it is Lea's birthday; suggest a present; ask him to do something. | 25 | Hallo Jonas, Lea hat heute Geburtstag! Ich kaufe ihr Blumen und eine Tafel Schokolade. Kannst du bitte einen Kuchen backen? Wir feiern um 19 Uhr. Bis später, Mina
+--- schreiben | Schreiben Teil 2 | Write an email of 30–40 words. | 18
+write: You have a German course with Frau Berger but you can't come this week. Write to her: apologise; give the reason; ask for the homework. | 35 | Sehr geehrte Frau Berger, leider kann ich diese Woche nicht zum Kurs kommen. Es tut mir leid. Ich muss jeden Abend arbeiten, weil eine Kollegin krank ist. Könnten Sie mir bitte die Hausaufgaben per E-Mail schicken? Vielen Dank und freundliche Grüße, Mina Karimi
+--- sprechen | Sprechen Teil 1 | Ask and answer personal questions. Form a question with each card, then answer it yourself. | 3
+speak: Karte: „Sprachen?“ | Card: languages | Welche Sprachen sprechen Sie? – Ich spreche Persisch, Englisch und Deutsch.
+speak: Karte: „Lieblingsessen?“ | Card: favourite food | Was ist Ihr Lieblingsessen? – Mein Lieblingsessen ist Reis mit Lamm.
+speak: Karte: „Familie?“ | Card: family | Haben Sie Geschwister? – Ja, ich habe einen Bruder und eine Schwester.
+speak: Karte: „Urlaub?“ | Card: holiday | Wohin fahren Sie gern in den Urlaub? – Ich fahre gern ans Meer.
+--- sprechen | Sprechen Teil 2 | Talk about yourself for one or two minutes: What do you do at the weekend? (friends, sport, housework, going out) | 5
+speak: Was machen Sie am Wochenende? | What do you do at the weekend? | Am Samstag schlafe ich lange, weil ich in der Woche früh aufstehen muss. Danach kaufe ich ein und putze die Wohnung. Am Nachmittag treffe ich oft Freunde. Wenn das Wetter schön ist, fahren wir Rad. Am Abend gehen wir manchmal ins Kino. Am Sonntag rufe ich immer meine Familie an.
+--- sprechen | Sprechen Teil 3 | Plan something together: you want to visit a friend in hospital. Find a time and decide what to bring. | 5
+speak: Wann besuchen wir Paul im Krankenhaus? Kannst du am Samstagvormittag? | When shall we visit Paul in hospital? Can you do Saturday morning? | Am Vormittag kann ich leider nicht, weil ich zum Friseur gehe. Hast du am Nachmittag Zeit?
+speak: Ja, ab drei Uhr. Was bringen wir ihm mit? | Yes, from three. What shall we bring him? | Vielleicht ein Buch oder Obst. Blumen findet er langweilig.
+speak: Gute Idee. Wie kommen wir dorthin? | Good idea. How do we get there? | Wir könnten mit der Straßenbahn fahren. Treffen wir uns um drei am Markt?

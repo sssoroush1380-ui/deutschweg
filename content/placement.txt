@@ -1,0 +1,49 @@
+# unit | question. Two per unit, ordered by difficulty. Two wrong units in a row end the test.
+1 | mc: Ich ___ Anna. | *bin | ist | bist
+1 | mc: Wie ___ du? | *heißt | heiße | heißen
+2 | mc: Er ___ aus Spanien. | *kommt | komme | kommen
+2 | mc: ___ wohnst du? – In Köln. | *Wo | Woher | Wer
+3 | mc: Der Kurs beginnt ___ neun Uhr. | *um | am | im
+3 | mc: halb acht = | *7:30 | 8:30 | 8:15
+4 | mc: Das ist ___ Schwester. | *meine | mein | meinen
+4 | mc: ein Kind, zwei ___ | *Kinder | Kinds | Kinden
+5 | mc: Ich kaufe ___ Apfel. | *einen | ein | eine
+5 | mc: Ich habe ___ Zeit. | *keine | nicht | kein
+6 | mc: Lea ___ kein Fleisch. | *isst | esst | essen
+6 | mc: „I like cooking“ = | *Ich koche gern. | Ich mag kochen gern. | Ich möchte koche.
+7 | mc: Der Tisch ist schön. Ich kaufe ___. | *ihn | er | es
+7 | mc: Hier gibt es ___ Balkon. | *einen | ein | einem
+8 | mc: Ich stehe um sieben Uhr ___. | *auf | an | aus
+8 | mc: Morgens ___ Kaffee. | *trinke ich | ich trinke | trinken ich
+9 | mc: ___ Sie bitte geradeaus! | *Gehen | Geht | Geh
+9 | mc: Die Bank ist neben ___ Post. | *der | die | dem
+10 | mc: Ich fahre mit ___ Bus. | *dem | den | der
+10 | mc: Das Geschenk ist für ___ Bruder. | *meinen | meinem | mein
+11 | mc: Ich kann heute nicht ___. | *kommen | komme | gekommen
+11 | mc: Nicht aus Italien, ___ aus Spanien. | *sondern | aber | denn
+12 | mc: Der Kopf tut ___ weh. | *mir | mich | ich
+12 | mc: Ich habe schlecht ___. | *geschlafen | schlafen | geschlaft
+13 | mc: Wir ___ nach Berlin gefahren. | *sind | haben | hatten
+13 | mc: Gestern ___ ich keine Zeit. | *hatte | habe | war
+14 | mc: Ich suche einen ___ Mantel. | *warmen | warmer | warme
+14 | mc: ___ Rock gefällt dir? | *Welcher | Welchen | Welches
+15 | mc: Ich gehe in ___ Küche. | *die | der | den
+15 | mc: Das Buch ___ auf dem Tisch. | *liegt | legt | stellt
+16 | mc: Berlin ist größer ___ Köln. | *als | wie | so
+16 | mc: Im Sommer fahren wir ___ Meer. | *ans | ins | nach
+17 | mc: Ich bleibe hier, weil ich müde ___. | *bin | ist | sein
+17 | mc: Wenn es regnet, ___ zu Hause. | *bleiben wir | wir bleiben | wir bleibt
+18 | mc: Ich glaube, ___ er recht hat. | *dass | das | ob
+18 | mc: Wissen Sie, ___ der Kurs heute stattfindet? | *ob | wenn | dass
+19 | mc: Ich interessiere ___ für Musik. | *mich | mir | sich
+19 | mc: Wir haben ___ gestern getroffen. | *uns | sich | wir
+20 | mc: ___ Sie mir bitte helfen? (polite) | *Könnten | Konnten | Kannten
+20 | mc: Es ist wichtig, viel ___. | *zu üben | üben | geübt
+21 | mc: Ich schenke ___ Mutter Blumen. | *meiner | meine | meinen
+21 | mc: Heute ist der ___ Mai. | *dritte | dritten | drei
+22 | mc: Ich warte ___ den Bus. | *auf | für | an
+22 | mc: Er ist krank, ___ arbeitet er. | *trotzdem | obwohl | weil
+23 | mc: ___ ich klein war, hatte ich einen Hund. | *Als | Wenn | Wann
+23 | mc: Morgen ___ es regnen. | *wird | will | wurde
+24 | mc: Der Mann, ___ ich gesehen habe, … | *den | der | dem
+24 | mc: Hier ___ Deutsch gesprochen. | *wird | hat | ist
